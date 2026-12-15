@@ -24,6 +24,10 @@ Honesty notes:
   * A token DexScreener no longer lists at a checkpoint is recorded as 0 (gone/rugged).
   * Returns ignore slippage, fees and your reaction delay. On thin meme coins those are real,
     so treat these numbers as an upper bound.
+  * Peak/low and the first-time-crossed markers (+50%, +100%, -30%, -50%) come from price samples
+    taken only when a scan runs. Moves between scans are invisible: peaks are understated and a
+    stop can be jumped over, so the paper exit-rule results lean optimistic. Rows logged before
+    this tracking existed have no path data and are left out of those tables.
 """
 import csv
 import os
@@ -36,8 +40,14 @@ LOG = "candidates_log.csv"
 SUMMARY = "summary.md"
 FIELDS = ["ts", "chain", "address", "symbol", "score", "alerted", "safety", "safety_notes",
           "entry_price", "liq_usd", "fdv_usd", "chg_1h", "chg_6h", "chg_24h",
-          "buy_sell_1h", "vol_accel", "age_h", "p1h", "p6h", "p24h", "url"]
+          "buy_sell_1h", "vol_accel", "age_h", "p1h", "p6h", "p24h",
+          "peak_price", "low_price", "t_up50", "t_up100", "t_dn30", "t_dn50", "url"]
 HORIZONS = [("p1h", 3600), ("p6h", 6 * 3600), ("p24h", 24 * 3600)]
+TRACK_S = 24 * 3600  # how long each row's price path is sampled
+# First sample at or beyond each threshold (vs entry price) is stored as "unix_ts@price".
+HITS = [("t_up50", 1.5), ("t_up100", 2.0), ("t_dn30", 0.7), ("t_dn50", 0.5)]
+RULES = [("hold", "Hold 24h"), ("stop", "Stop at -30%"), ("target", "Take profit at +100%"),
+         ("both", "Stop -30% + take profit +100%")]
 DEDUPE_S = 24 * 3600
 
 
@@ -60,6 +70,15 @@ def _save(rows):
             w.writerow({k: r.get(k, "") for k in FIELDS})
 
 
+def _start_price(p):
+    """Entry price as a string if it is a usable positive number, else "" (row is not path-tracked)."""
+    try:
+        v = float(p.get("priceUsd"))
+    except (TypeError, ValueError):
+        return ""
+    return repr(v) if v > 0 else ""
+
+
 def _row(entry, now):
     p = entry["pair"]
     pc = p.get("priceChange") or {}
@@ -68,6 +87,7 @@ def _row(entry, now):
     vol = p.get("volume") or {}
     vol24, vol1 = vol.get("h24") or 0, vol.get("h1") or 0
     created = p.get("pairCreatedAt")
+    start = _start_price(p)
     return {
         "ts": int(now),
         "chain": p["chainId"],
@@ -85,6 +105,8 @@ def _row(entry, now):
         "vol_accel": round(vol1 * 24 / vol24, 3) if vol24 else "",
         "age_h": round((now * 1000 - created) / 3.6e6, 1) if created else "",
         "p1h": "", "p6h": "", "p24h": "",
+        "peak_price": start, "low_price": start,
+        "t_up50": "", "t_up100": "", "t_dn30": "", "t_dn50": "",
         "url": p.get("url", ""),
     }
 
@@ -132,8 +154,82 @@ def _fetch_prices(wanted):
     return out
 
 
+def _tracking(r, now):
+    """True while a row's first 24h are running and it was set up for peak/low sampling.
+    Rows logged before this feature existed have no peak_price and are never tracked."""
+    try:
+        return r.get("peak_price", "") != "" and now - int(r["ts"]) <= TRACK_S
+    except ValueError:
+        return False
+
+
+def _complete(r, now):
+    """Row was path-tracked from the start and its full 24h window has passed."""
+    try:
+        return r.get("peak_price", "") != "" and now - int(r["ts"]) >= TRACK_S
+    except ValueError:
+        return False
+
+
+def _sample(r, price, now):
+    """Fold one fresh price sample into a row's peak, low and first-hit markers."""
+    try:
+        entry = float(r["entry_price"])
+        peak, low = float(r["peak_price"]), float(r["low_price"])
+    except (ValueError, TypeError, KeyError):
+        return
+    if entry <= 0 or price <= 0:  # 0 means "not listed right now"; checkpoints cover that case
+        return
+    r["peak_price"], r["low_price"] = repr(max(peak, price)), repr(min(low, price))
+    ratio = price / entry
+    for col, mult in HITS:
+        crossed = ratio >= mult if mult > 1 else ratio <= mult
+        if crossed and not r.get(col):
+            r[col] = f"{int(now)}@{price!r}"
+
+
+def _hit(r, col):
+    """(timestamp, price) of the first sample that crossed a threshold, or None."""
+    v = r.get(col, "")
+    if "@" not in v:
+        return None
+    try:
+        t, p = v.split("@")
+        return int(t), float(p)
+    except ValueError:
+        return None
+
+
+def _sim(r, rule):
+    """Paper-trade one row under an exit rule; returns the return as a fraction, or None.
+    Every rule needs the 24h price, so all rules are scored on the same rows."""
+    try:
+        entry, last = float(r["entry_price"]), float(r["p24h"])
+    except (ValueError, TypeError, KeyError):
+        return None
+    if entry <= 0 or r.get("peak_price", "") == "":
+        return None
+    hold = last / entry - 1
+    stop, tgt = _hit(r, "t_dn30"), _hit(r, "t_up100")
+    stop_ret = (stop[1] / entry - 1) if stop else None  # filled at the price seen, not the line
+    if rule == "hold":
+        return hold
+    if rule == "stop":
+        return stop_ret if stop else hold
+    if rule == "target":
+        return 1.0 if tgt else hold
+    if rule == "both":
+        if stop and tgt:
+            return stop_ret if stop[0] <= tgt[0] else 1.0
+        if stop:
+            return stop_ret
+        return 1.0 if tgt else hold
+    return None
+
+
 def update_outcomes(now=None):
-    """Fill in any checkpoints that have come due, then rewrite the summary."""
+    """Fill in any checkpoints that have come due, sample prices for peak/low tracking,
+    then rewrite the summary."""
     now = now or time.time()
     rows = _load()
     if not rows:
@@ -141,9 +237,9 @@ def update_outcomes(now=None):
     wanted = {}
     for r in rows:
         ts = int(r["ts"])
-        for col, h in HORIZONS:
-            if r[col] == "" and ts + h <= now <= ts + h + _tolerance(h):
-                wanted.setdefault(r["chain"], set()).add(r["address"])
+        due = any(r[col] == "" and ts + h <= now <= ts + h + _tolerance(h) for col, h in HORIZONS)
+        if due or _tracking(r, now):
+            wanted.setdefault(r["chain"], set()).add(r["address"])
     prices = _fetch_prices(wanted) if wanted else {}
     for r in rows:
         ts = int(r["ts"])
@@ -156,8 +252,12 @@ def update_outcomes(now=None):
                 key = (r["chain"], r["address"].lower())
                 if key in prices:
                     r[col] = repr(prices[key])
+        if _tracking(r, now):
+            price = prices.get((r["chain"], r["address"].lower()))
+            if price is not None:
+                _sample(r, price, now)
     _save(rows)
-    write_summary(rows)
+    write_summary(rows, now)
 
 
 def _rets(rows, col):
@@ -188,7 +288,53 @@ def _table(groups):
     return lines
 
 
-def write_summary(rows=None):
+def _path_table(groups, now):
+    lines = ["| Group | Rows (24h done) | Median best point | Median worst point | "
+             "Hit +50% | Hit +100% | Hit -30% | Hit -50% |",
+             "|---|---|---|---|---|---|---|---|"]
+    for name, rows in groups:
+        ok, best, worst = [], [], []
+        for r in rows:
+            if not _complete(r, now):
+                continue
+            try:
+                e, pk, lo = float(r["entry_price"]), float(r["peak_price"]), float(r["low_price"])
+            except (ValueError, TypeError, KeyError):
+                continue
+            if e > 0:
+                ok.append(r)
+                best.append(pk / e - 1)
+                worst.append(lo / e - 1)
+        if not ok:
+            lines.append(f"| {name} | 0 | - | - | - | - | - | - |")
+            continue
+
+        def share(col):
+            return f"{sum(1 for r in ok if r.get(col)) / len(ok) * 100:.0f}%"
+
+        lines.append(f"| {name} | {len(ok)} | {statistics.median(best) * 100:+.0f}% | "
+                     f"{statistics.median(worst) * 100:+.0f}% | {share('t_up50')} | {share('t_up100')} | "
+                     f"{share('t_dn30')} | {share('t_dn50')} |")
+    return lines
+
+
+def _sim_table(groups, now):
+    lines = ["| Group | Exit rule (paper) | Rows | Median | Mean | Worst |",
+             "|---|---|---|---|---|---|"]
+    for name, rows in groups:
+        done = [r for r in rows if _complete(r, now)]
+        for key, label in RULES:
+            rets = [x for x in (_sim(r, key) for r in done) if x is not None]
+            if not rets:
+                lines.append(f"| {name} | {label} | 0 | - | - | - |")
+            else:
+                lines.append(f"| {name} | {label} | {len(rets)} | {statistics.median(rets) * 100:+.0f}% | "
+                             f"{statistics.mean(rets) * 100:+.0f}% | {min(rets) * 100:+.0f}% |")
+    return lines
+
+
+def write_summary(rows=None, now=None):
+    now = now or time.time()
     rows = rows if rows is not None else _load()
     alerted = [r for r in rows if r["alerted"] == "1"]
     failed = [r for r in rows if r["alerted"] != "1" and r["safety"] == "fail"]
@@ -218,6 +364,18 @@ def write_summary(rows=None):
              "## 2. Does a higher score mean better outcomes?",
              *_table([("Score under 40", bucket(0, 40)), ("Score 40-60", bucket(40, 60)),
                       ("Score 60+", bucket(60, 1000))]), "",
+             "## 3. Price path and paper exit rules",
+             "How far coins ran and sagged during their first 24h, and what simple exit rules "
+             "would have returned on paper. Only rows logged since path tracking began, and only "
+             "once their 24h window is complete.", "",
+             *_path_table([("Alerted (passed safety)", alerted),
+                           ("Other candidates (not alerted)", other)], now), "",
+             *_sim_table([("Alerted (passed safety)", alerted),
+                          ("Other candidates (not alerted)", other)], now), "",
+             "Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are "
+             "missed. Peaks are understated and a stop can be jumped over, so these results lean "
+             "optimistic. Stops fill at the price first seen beyond the line, not at the line; "
+             "take-profits fill at exactly +100%. Costs and slippage are ignored.", "",
              "## Safety check coverage",
              f"Of {len(checked)} high-scoring tokens checked: {n['pass']} passed, "
              f"{n['fail']} failed, {n['unknown']} could not be checked "
