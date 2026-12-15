@@ -2,7 +2,7 @@ name: meme-screener
 
 on:
   schedule:
-    - cron: "*/5 * * * *"   # GitHub's minimum; runs can be delayed several minutes
+    - cron: "3-59/5 * * * *"   # every 5 min at :03, :08, :13... (off-peak minutes fire more reliably than :00/:05)
   workflow_dispatch:         # lets you tap "Run workflow" manually
     inputs:
       send_test:
