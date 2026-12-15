@@ -1,19 +1,40 @@
 # Screener results
-_Updated 2026-12-15 22:58 UTC. 13 candidates logged, 5 alerted._
+_Updated 2026-12-15 23:52 UTC. 13 candidates logged, 5 alerted._
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Alerted (passed safety) | 5 | -4% (3) | -27% (2) | - (0) | - | - |
 | Failed safety (not alerted) | 0 | - (0) | - (0) | - (0) | - | - |
-| Other candidates (not alerted) | 8 | -3% (3) | -6% (5) | - (0) | - | - |
+| Other candidates (not alerted) | 8 | -3% (3) | -3% (6) | - (0) | - | - |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Score under 40 | 2 | -13% (1) | -7% (1) | - (0) | - | - |
-| Score 40-60 | 5 | +3% (2) | -1% (3) | - (0) | - | - |
+| Score 40-60 | 5 | +3% (2) | +13% (4) | - (0) | - | - |
 | Score 60+ | 6 | -4% (3) | -6% (3) | - (0) | - | - |
+
+## 3. Price path and paper exit rules
+How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
+
+| Group | Rows (24h done) | Median best point | Median worst point | Hit +50% | Hit +100% | Hit -30% | Hit -50% |
+|---|---|---|---|---|---|---|---|
+| Alerted (passed safety) | 0 | - | - | - | - | - | - |
+| Other candidates (not alerted) | 0 | - | - | - | - | - | - |
+
+| Group | Exit rule (paper) | Rows | Median | Mean | Worst |
+|---|---|---|---|---|---|
+| Alerted (passed safety) | Hold 24h | 0 | - | - | - |
+| Alerted (passed safety) | Stop at -30% | 0 | - | - | - |
+| Alerted (passed safety) | Take profit at +100% | 0 | - | - | - |
+| Alerted (passed safety) | Stop -30% + take profit +100% | 0 | - | - | - |
+| Other candidates (not alerted) | Hold 24h | 0 | - | - | - |
+| Other candidates (not alerted) | Stop at -30% | 0 | - | - | - |
+| Other candidates (not alerted) | Take profit at +100% | 0 | - | - | - |
+| Other candidates (not alerted) | Stop -30% + take profit +100% | 0 | - | - | - |
+
+Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are missed. Peaks are understated and a stop can be jumped over, so these results lean optimistic. Stops fill at the price first seen beyond the line, not at the line; take-profits fill at exactly +100%. Costs and slippage are ignored.
 
 ## Safety check coverage
 Of 6 high-scoring tokens checked: 5 passed, 0 failed, 1 could not be checked (API down, unsupported chain, or token too new). A big 'could not be checked' share means those tokens are being skipped, not approved.
