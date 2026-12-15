@@ -1,0 +1,5 @@
+ts,chain,address,symbol,score,alerted,safety,safety_notes,entry_price,liq_usd,fdv_usd,chg_1h,chg_6h,chg_24h,buy_sell_1h,vol_accel,age_h,p1h,p6h,p24h,url
+1797326950,bsc,0xeb0d17d1f21D22a68Bfd3f0Ed7FEB84442a79999,FISTKING,70.3,0,unknown,goplus: token not indexed or unexpected response,0.004756,196837.42,4752220,-1.51,8.61,-4.2,1.938,0.912,192.7,,,,https://dexscreener.com/bsc/0xcb37a7f70da9fc39252adf60a51363cd930312ea
+1797326950,solana,61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4,ZOGE,70.0,1,pass,rugcheck: no danger flags,0.001343,68971.54,1343249,4.38,25.1,1.56,2.947,0.41,179.0,,,,https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
+1797326950,solana,6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8,Poppy,45.0,0,unchecked,,0.0001711,33925.22,171101,0.12,-17.55,-25.32,1.69,0.379,186.1,,,,https://dexscreener.com/solana/gr2fb1rpzx6xqwfex1tf3hnauckdhxvg21vqf2ynz5jl
+1797326950,solana,jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY,CLANKER,39.8,0,unchecked,,0.0003222,38987.52,322271,30.91,8.19,526,0.867,0.789,16.7,,,,https://dexscreener.com/solana/f1r3oqnaeteaqgrrsyyzenhexf8nqwtqhyhkwgdmphne
