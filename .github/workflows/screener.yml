@@ -1,0 +1,36 @@
+name: meme-screener
+
+on:
+  # The schedule is OFF until the first manual run is confirmed working.
+  # To turn it on, remove the leading "#" from the two lines below.
+  # schedule:
+  #   - cron: "*/5 * * * *"   # GitHub's minimum; runs can be delayed several minutes
+  workflow_dispatch: {}      # lets you tap "Run workflow" manually
+
+permissions:
+  contents: write
+
+concurrency:
+  group: meme-screener
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scan and alert
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          MIN_SCORE: "60"
+        run: python3 alert_runner.py
+      - name: Save state
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "screener-bot@users.noreply.github.com"
+          for f in seen.json safety_cache.json candidates_log.csv summary.md; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet || (git commit -m "update seen" && git push)
