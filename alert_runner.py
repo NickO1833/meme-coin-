@@ -53,6 +53,10 @@ def notify(topic, title, body, url):
 def main():
     topic = os.environ.get("NTFY_TOPIC")
     if not topic:
+        if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+            # Quietly skip scheduled runs until the secret exists (avoids failure emails).
+            print("NTFY_TOPIC secret is not set yet; skipping this scheduled run.")
+            sys.exit(0)
         sys.exit("Set NTFY_TOPIC")
     if os.environ.get("SEND_TEST") == "1":
         try:
