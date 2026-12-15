@@ -54,6 +54,12 @@ def main():
     topic = os.environ.get("NTFY_TOPIC")
     if not topic:
         sys.exit("Set NTFY_TOPIC")
+    if os.environ.get("SEND_TEST") == "1":
+        try:
+            notify(topic, "Screener test", "If you can read this, phone alerts work.", "https://github.com")
+            print("test notification sent")
+        except Exception as e:
+            sys.exit(f"test notification failed: {e}")
     min_score = float(os.environ.get("MIN_SCORE", "60"))
     chain = os.environ.get("CHAIN") or None
     require_safety = os.environ.get("REQUIRE_SAFETY", "1") != "0"
