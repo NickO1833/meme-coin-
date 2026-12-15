@@ -68,9 +68,16 @@ def _solana(addr):
 def _evm(chain, addr):
     cid = GOPLUS_CHAIN_IDS[chain]
     data = get(f"https://api.gopluslabs.io/api/v1/token_security/{cid}?contract_addresses={addr}")
-    t = ((data or {}).get("result") or {}).get(addr.lower())
+    data = data if isinstance(data, dict) else {}
+    code = data.get("code")
+    if code not in (1, "1"):
+        return _unknown(f"goplus error code {code}: {str(data.get('message', ''))[:40]}")
+    result = data.get("result") or {}
+    t = result.get(addr.lower())
+    if t is None:
+        return _unknown("goplus: token not indexed")
     if not isinstance(t, dict) or "is_honeypot" not in t:
-        return _unknown("goplus: token not indexed or unexpected response")
+        return _unknown("goplus: response missing expected fields")
     fails = []
     if t.get("is_honeypot") == "1":
         fails.append("honeypot")
@@ -127,7 +134,8 @@ def check(chain, addr):
     try:
         r = _solana(addr) if chain == "solana" else _evm(chain, addr)
     except Exception as e:
-        r = _unknown(f"check failed: {type(e).__name__}")
+        status = getattr(e, "code", None)  # HTTP status for urllib errors (404, 429, ...)
+        r = _unknown(f"check failed: {type(e).__name__}" + (f" {status}" if status else ""))
     if r["status"] != "unknown":
         cache[key] = {"t": now, "r": r}
         _save(cache)
