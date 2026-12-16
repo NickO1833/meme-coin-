@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-16 18:10 UTC. 27 candidates logged, 10 alerted._
+_Updated 2026-12-16 18:15 UTC. 27 candidates logged, 10 alerted._
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
