@@ -1,10 +1,10 @@
 # Screener results
-_Updated 2026-12-16 14:20 UTC. 25 candidates logged, 9 alerted._
+_Updated 2026-12-16 14:25 UTC. 25 candidates logged, 9 alerted._
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 9 | +5% (7) | -2% (7) | -17% (1) | 0% | 0 |
+| Alerted (passed safety) | 9 | +5% (7) | -2% (7) | -46% (2) | 0% | 0 |
 | Failed safety (not alerted) | 0 | - (0) | - (0) | - (0) | - | - |
 | Other candidates (not alerted) | 16 | +7% (9) | +13% (10) | +3% (5) | 60% | 1 |
 
@@ -13,7 +13,7 @@ _Updated 2026-12-16 14:20 UTC. 25 candidates logged, 9 alerted._
 |---|---|---|---|---|---|---|
 | Score under 40 | 4 | +29% (2) | -7% (3) | -15% (1) | 0% | 0 |
 | Score 40-60 | 11 | +7% (7) | +29% (6) | +4% (3) | 67% | 1 |
-| Score 60+ | 10 | +5% (7) | -2% (8) | -7% (2) | 50% | 0 |
+| Score 60+ | 10 | +5% (7) | -2% (8) | -17% (3) | 33% | 0 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
