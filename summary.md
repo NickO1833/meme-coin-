@@ -1,18 +1,18 @@
 # Screener results
-_Updated 2026-12-17 09:50 UTC. 38 candidates logged, 14 alerted._
+_Updated 2026-12-17 09:55 UTC. 39 candidates logged, 14 alerted._
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Alerted (passed safety) | 14 | +3% (12) | -0% (13) | -7% (8) | 50% | 0 |
 | Failed safety (not alerted) | 0 | - (0) | - (0) | - (0) | - | - |
-| Other candidates (not alerted) | 24 | +0% (18) | -2% (22) | +3% (12) | 67% | 1 |
+| Other candidates (not alerted) | 25 | -1% (19) | -2% (22) | +3% (12) | 67% | 1 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 8 | +3% (6) | -7% (7) | -15% (3) | 33% | 0 |
-| Score 40-60 | 14 | -1% (11) | +9% (13) | +7% (8) | 75% | 1 |
+| Score under 40 | 8 | +2% (7) | -7% (7) | -15% (3) | 33% | 0 |
+| Score 40-60 | 15 | -1% (11) | +9% (13) | +7% (8) | 75% | 1 |
 | Score 60+ | 16 | +1% (13) | -1% (15) | +1% (9) | 56% | 0 |
 
 ## 3. Price path and paper exit rules
