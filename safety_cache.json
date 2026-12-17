@@ -1,1 +1,1 @@
-{"solana:85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg": {"t": 1797467115.9737937, "r": {"status": "pass", "notes": ["rugcheck: no danger flags", "warnings: Mutable metadata"]}}, "solana:DuQSvqMLJr19fkhzr6w9UGGbSjpizKZ3N4bW3fdVpump": {"t": 1797483624.1497848, "r": {"status": "pass", "notes": ["rugcheck: no danger flags", "warnings: High holder correlation"]}}}
+{"solana:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": {"t": 1797510626.0679934, "r": {"status": "pass", "notes": ["rugcheck: no danger flags"]}}}
