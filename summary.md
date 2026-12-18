@@ -1,18 +1,18 @@
 # Screener results
-_Updated 2026-12-18 06:45 UTC. 50 candidates logged, 17 alerted._
+_Updated 2026-12-18 06:50 UTC. 50 candidates logged, 17 alerted._
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Alerted (passed safety) | 17 | +3% (15) | +2% (17) | -1% (14) | 50% | 1 |
 | Failed safety (not alerted) | 1 | +6% (1) | -9% (1) | - (0) | - | - |
-| Other candidates (not alerted) | 32 | -0% (27) | -2% (30) | +2% (22) | 55% | 2 |
+| Other candidates (not alerted) | 32 | -0% (27) | -2% (30) | +2% (23) | 52% | 2 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Score under 40 | 12 | +5% (11) | -7% (11) | -14% (7) | 43% | 0 |
-| Score 40-60 | 18 | -1% (15) | +5% (17) | +4% (13) | 62% | 2 |
+| Score 40-60 | 18 | -1% (15) | +5% (17) | +3% (14) | 57% | 2 |
 | Score 60+ | 20 | +3% (17) | +0% (20) | -1% (16) | 50% | 1 |
 
 ## 3. Price path and paper exit rules
@@ -21,7 +21,7 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Group | Rows (24h done) | Median best point | Median worst point | Hit +50% | Hit +100% | Hit -30% | Hit -50% |
 |---|---|---|---|---|---|---|---|
 | Alerted (passed safety) | 9 | +29% | -4% | 22% | 11% | 33% | 22% |
-| Other candidates (not alerted) | 14 | +28% | -18% | 43% | 29% | 29% | 14% |
+| Other candidates (not alerted) | 15 | +29% | -21% | 40% | 27% | 27% | 13% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
 |---|---|---|---|---|---|
@@ -29,10 +29,10 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Alerted (passed safety) | Stop at -30% | 9 | +1% | -4% | -46% |
 | Alerted (passed safety) | Take profit at +100% | 9 | +8% | -1% | -100% |
 | Alerted (passed safety) | Stop -30% + take profit +100% | 9 | +8% | +7% | -46% |
-| Other candidates (not alerted) | Hold 24h | 14 | -2% | +19% | -91% |
-| Other candidates (not alerted) | Stop at -30% | 14 | -2% | +25% | -59% |
-| Other candidates (not alerted) | Take profit at +100% | 14 | -2% | +13% | -91% |
-| Other candidates (not alerted) | Stop -30% + take profit +100% | 14 | -2% | +20% | -59% |
+| Other candidates (not alerted) | Hold 24h | 15 | -2% | +17% | -91% |
+| Other candidates (not alerted) | Stop at -30% | 15 | -2% | +23% | -59% |
+| Other candidates (not alerted) | Take profit at +100% | 15 | -2% | +12% | -91% |
+| Other candidates (not alerted) | Stop -30% + take profit +100% | 15 | -2% | +18% | -59% |
 
 Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are missed. Peaks are understated and a stop can be jumped over, so these results lean optimistic. Stops fill at the price first seen beyond the line, not at the line; take-profits fill at exactly +100%. Costs and slippage are ignored.
 
