@@ -1,1 +1,1 @@
-{"solana:EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid": {"t": 1797589634.7767882, "r": {"status": "pass", "notes": ["rugcheck: no danger flags", "warnings: Mutable metadata"]}}}
+{"solana:EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid": {"t": 1797589634.7767882, "r": {"status": "pass", "notes": ["rugcheck: no danger flags", "warnings: Mutable metadata"]}}, "solana:HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump": {"t": 1797598826.6688082, "r": {"status": "pass", "notes": ["rugcheck: no danger flags"]}}}
