@@ -1,10 +1,10 @@
 # Screener results
-_Updated 2026-12-19 08:00 UTC. 68 candidates logged, 25 alerted._
+_Updated 2026-12-19 08:05 UTC. 69 candidates logged, 26 alerted._
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 25 | +3% (23) | +3% (24) | +1% (17) | 53% | 1 |
+| Alerted (passed safety) | 26 | +3% (23) | +3% (24) | +1% (17) | 53% | 1 |
 | Failed safety (not alerted) | 1 | +6% (1) | -9% (1) | +20% (1) | 100% | 0 |
 | Other candidates (not alerted) | 42 | -0% (37) | -2% (40) | -0% (32) | 50% | 4 |
 
@@ -13,7 +13,7 @@ _Updated 2026-12-19 08:00 UTC. 68 candidates logged, 25 alerted._
 |---|---|---|---|---|---|---|
 | Score under 40 | 15 | +3% (14) | -8% (15) | -15% (12) | 42% | 1 |
 | Score 40-60 | 24 | -1% (21) | +9% (22) | +3% (18) | 56% | 3 |
-| Score 60+ | 29 | +2% (26) | +2% (28) | +2% (20) | 55% | 1 |
+| Score 60+ | 30 | +2% (26) | +2% (28) | +2% (20) | 55% | 1 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
@@ -37,6 +37,6 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are missed. Peaks are understated and a stop can be jumped over, so these results lean optimistic. Stops fill at the price first seen beyond the line, not at the line; take-profits fill at exactly +100%. Costs and slippage are ignored.
 
 ## Safety check coverage
-Of 29 high-scoring tokens checked: 25 passed, 1 failed, 3 could not be checked (API down, unsupported chain, or token too new). A big 'could not be checked' share means those tokens are being skipped, not approved.
+Of 30 high-scoring tokens checked: 26 passed, 1 failed, 3 could not be checked (API down, unsupported chain, or token too new). A big 'could not be checked' share means those tokens are being skipped, not approved.
 
 **How to read this:** you need well over 30-50 measured rows per group before it means much. Compare medians and the 'lost 80%+' column; a mean can be driven by one freak winner. Alerted coins only prove anything if they beat 'Other candidates' and the score buckets rise from low to high. Returns ignore slippage, fees and your reaction delay, so real results will be worse.
