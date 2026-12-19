@@ -79,6 +79,17 @@ def main():
     now = time.time()
     seen = {k: t for k, t in seen.items() if now - t < REALERT_AFTER_S}
 
+    # When was each coin first alerted? (seen.json forgets after 24h; the log does not.)
+    first_alert = {}
+    try:
+        for r in tracker._load():
+            if r.get("alerted") == "1":
+                k, t = f"{r['chain']}:{r['address']}", int(r["ts"])
+                if k not in first_alert or t < first_alert[k]:
+                    first_alert[k] = t
+    except Exception as e:
+        print(f"could not read alert history: {e}", file=sys.stderr)
+
     cands = []
     for p in fetch_pairs(candidate_tokens(chain)):
         ev = evaluate(p, args)
@@ -106,8 +117,10 @@ def main():
 
         sym = p["baseToken"]["symbol"].encode("ascii", "ignore").decode() or "TOKEN"
         label = "safety pass" if res["status"] == "pass" else "SAFETY UNCHECKED"
-        title = f"{sym} on {p['chainId']} - score {score:.0f} ({label})"
-        body = (" | ".join(why) + "\n" + "; ".join(res["notes"]) +
+        prior = first_alert.get(key)
+        title = f"{'REPEAT ' if prior else ''}{sym} on {p['chainId']} - score {score:.0f} ({label})"
+        body = ((f"Repeat alert: first alerted {(now - prior) / 3600:.0f}h ago.\n" if prior else "") +
+                " | ".join(why) + "\n" + "; ".join(res["notes"]) +
                 "\nScreener hit, not a prediction. Size small.")
         try:
             notify(topic, title, body, p["url"])

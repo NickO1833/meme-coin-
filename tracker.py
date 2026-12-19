@@ -333,10 +333,24 @@ def _sim_table(groups, now):
     return lines
 
 
+def _first_alerts(rows):
+    """Alerted rows that are the first alert for their coin. A later alert on the same coin is a
+    repeat: it is not an independent result, so it is reported separately."""
+    first = {}
+    for r in rows:
+        if r["alerted"] == "1":
+            k, t = (r["chain"], r["address"].lower()), int(r["ts"])
+            if k not in first or t < first[k]:
+                first[k] = t
+    return [r for r in rows
+            if r["alerted"] == "1" and int(r["ts"]) == first[(r["chain"], r["address"].lower())]]
+
+
 def write_summary(rows=None, now=None):
     now = now or time.time()
     rows = rows if rows is not None else _load()
     alerted = [r for r in rows if r["alerted"] == "1"]
+    first = _first_alerts(rows)
     failed = [r for r in rows if r["alerted"] != "1" and r["safety"] == "fail"]
     other = [r for r in rows if r["alerted"] != "1" and r["safety"] != "fail"]
 
@@ -356,9 +370,11 @@ def write_summary(rows=None, now=None):
 
     lines = ["# Screener results",
              f"_Updated {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}. "
-             f"{len(rows)} candidates logged, {len(alerted)} alerted._", "",
+             f"{len(rows)} candidates logged, {len(alerted)} alerted "
+             f"({len(first)} distinct coins, {len(alerted) - len(first)} repeats)._", "",
              "## 1. Did alerted coins beat the rest, and did safety checks help?",
              *_table([("Alerted (passed safety)", alerted),
+                      ("Alerted, first alert per coin only", first),
                       ("Failed safety (not alerted)", failed),
                       ("Other candidates (not alerted)", other)]), "",
              "## 2. Does a higher score mean better outcomes?",
@@ -369,8 +385,10 @@ def write_summary(rows=None, now=None):
              "would have returned on paper. Only rows logged since path tracking began, and only "
              "once their 24h window is complete.", "",
              *_path_table([("Alerted (passed safety)", alerted),
+                           ("Alerted, first alert per coin only", first),
                            ("Other candidates (not alerted)", other)], now), "",
              *_sim_table([("Alerted (passed safety)", alerted),
+                          ("Alerted, first alert per coin only", first),
                           ("Other candidates (not alerted)", other)], now), "",
              "Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are "
              "missed. Peaks are understated and a stop can be jumped over, so these results lean "
@@ -385,7 +403,9 @@ def write_summary(rows=None, now=None):
              "it means much. Compare medians and the 'lost 80%+' column; a mean can be driven "
              "by one freak winner. Alerted coins only prove anything if they beat 'Other "
              "candidates' and the score buckets rise from low to high. Returns ignore "
-             "slippage, fees and your reaction delay, so real results will be worse."]
+             "slippage, fees and your reaction delay, so real results will be worse. A coin "
+             "alerted again a day or more later is a repeat, not a new independent result, so "
+             "lean on the 'first alert per coin' rows."]
     with open(SUMMARY, "w") as f:
         f.write("\n".join(lines) + "\n")
 
