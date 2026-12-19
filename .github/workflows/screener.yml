@@ -39,4 +39,12 @@ jobs:
           git config user.name "screener-bot"
           git config user.email "screener-bot@users.noreply.github.com"
           for f in seen.json safety_cache.json candidates_log.csv summary.md; do [ -f "$f" ] && git add "$f"; done
-          git diff --cached --quiet || (git commit -m "update seen" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "update seen"
+            ok=0
+            for i in 1 2 3; do
+              if git push; then ok=1; break; fi
+              echo "push failed (attempt $i), retrying"; sleep 5
+            done
+            [ "$ok" = 1 ]   # fail the step if all three attempts failed
+          fi
