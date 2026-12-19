@@ -6,12 +6,12 @@ _Updated 2026-12-19 14:20 UTC. 75 candidates logged, 27 alerted._
 |---|---|---|---|---|---|---|
 | Alerted (passed safety) | 27 | +4% (25) | +3% (26) | -3% (19) | 47% | 1 |
 | Failed safety (not alerted) | 1 | +6% (1) | -9% (1) | +20% (1) | 100% | 0 |
-| Other candidates (not alerted) | 47 | -0% (41) | -3% (43) | -2% (35) | 49% | 4 |
+| Other candidates (not alerted) | 47 | -0% (42) | -3% (43) | -2% (35) | 49% | 4 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 17 | +5% (15) | -10% (16) | -15% (14) | 36% | 1 |
+| Score under 40 | 17 | +5% (16) | -10% (16) | -15% (14) | 36% | 1 |
 | Score 40-60 | 26 | -1% (23) | +8% (24) | +4% (19) | 58% | 3 |
 | Score 60+ | 32 | +3% (29) | +2% (30) | -1% (22) | 50% | 1 |
 
