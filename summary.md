@@ -1,10 +1,11 @@
 # Screener results
-_Updated 2026-12-19 23:40 UTC. 91 candidates logged, 34 alerted._
+_Updated 2026-12-19 23:45 UTC. 91 candidates logged, 34 alerted (20 distinct coins, 14 repeats)._
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Alerted (passed safety) | 34 | +3% (32) | +3% (28) | +3% (24) | 54% | 1 |
+| Alerted, first alert per coin only | 20 | +4% (18) | +3% (18) | +1% (16) | 50% | 1 |
 | Failed safety (not alerted) | 1 | +6% (1) | -9% (1) | +20% (1) | 100% | 0 |
 | Other candidates (not alerted) | 56 | -0% (51) | -4% (49) | -3% (40) | 48% | 4 |
 
@@ -21,6 +22,7 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Group | Rows (24h done) | Median best point | Median worst point | Hit +50% | Hit +100% | Hit -30% | Hit -50% |
 |---|---|---|---|---|---|---|---|
 | Alerted (passed safety) | 19 | +29% | -10% | 32% | 11% | 26% | 11% |
+| Alerted, first alert per coin only | 11 | +49% | -7% | 45% | 18% | 36% | 18% |
 | Other candidates (not alerted) | 32 | +31% | -24% | 44% | 25% | 38% | 25% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
@@ -29,6 +31,10 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Alerted (passed safety) | Stop at -30% | 19 | +8% | +2% | -46% |
 | Alerted (passed safety) | Take profit at +100% | 19 | +9% | +4% | -100% |
 | Alerted (passed safety) | Stop -30% + take profit +100% | 19 | +9% | +6% | -46% |
+| Alerted, first alert per coin only | Hold 24h | 11 | +8% | -0% | -100% |
+| Alerted, first alert per coin only | Stop at -30% | 11 | +8% | +6% | -46% |
+| Alerted, first alert per coin only | Take profit at +100% | 11 | +9% | +6% | -100% |
+| Alerted, first alert per coin only | Stop -30% + take profit +100% | 11 | +9% | +12% | -46% |
 | Other candidates (not alerted) | Hold 24h | 32 | -4% | +5% | -99% |
 | Other candidates (not alerted) | Stop at -30% | 32 | -14% | +5% | -59% |
 | Other candidates (not alerted) | Take profit at +100% | 32 | +1% | +14% | -91% |
@@ -39,4 +45,4 @@ Caveat: prices are sampled only when a scan runs, so peaks and dips between scan
 ## Safety check coverage
 Of 40 high-scoring tokens checked: 34 passed, 1 failed, 5 could not be checked (API down, unsupported chain, or token too new). A big 'could not be checked' share means those tokens are being skipped, not approved.
 
-**How to read this:** you need well over 30-50 measured rows per group before it means much. Compare medians and the 'lost 80%+' column; a mean can be driven by one freak winner. Alerted coins only prove anything if they beat 'Other candidates' and the score buckets rise from low to high. Returns ignore slippage, fees and your reaction delay, so real results will be worse.
+**How to read this:** you need well over 30-50 measured rows per group before it means much. Compare medians and the 'lost 80%+' column; a mean can be driven by one freak winner. Alerted coins only prove anything if they beat 'Other candidates' and the score buckets rise from low to high. Returns ignore slippage, fees and your reaction delay, so real results will be worse. A coin alerted again a day or more later is a repeat, not a new independent result, so lean on the 'first alert per coin' rows.
