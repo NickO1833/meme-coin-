@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-20 06:00 UTC. 93 candidates logged, 35 alerted (20 distinct coins, 15 repeats)._
+_Updated 2026-12-20 06:05 UTC. 93 candidates logged, 35 alerted (20 distinct coins, 15 repeats)._
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
@@ -7,12 +7,12 @@ _Updated 2026-12-20 06:00 UTC. 93 candidates logged, 35 alerted (20 distinct coi
 | Alerted (passed safety) | 35 | +3% (33) | +3% (34) | +1% (25) | 52% | 1 |
 | Alerted, first alert per coin only | 20 | +4% (18) | +2% (20) | -3% (17) | 47% | 1 |
 | Failed safety (not alerted) | 1 | +6% (1) | -9% (1) | +20% (1) | 100% | 0 |
-| Other candidates (not alerted) | 57 | -1% (52) | -5% (56) | -3% (42) | 48% | 4 |
+| Other candidates (not alerted) | 57 | -1% (52) | -6% (57) | -3% (42) | 48% | 4 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 21 | +5% (20) | -8% (20) | -15% (15) | 33% | 1 |
+| Score under 40 | 21 | +5% (20) | -8% (21) | -15% (15) | 33% | 1 |
 | Score 40-60 | 31 | -1% (28) | +2% (31) | +4% (24) | 58% | 3 |
 | Score 60+ | 41 | +2% (38) | +1% (40) | +1% (29) | 52% | 1 |
 
