@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-20 13:25 UTC. 97 candidates logged, 36 alerted (20 distinct coins, 16 repeats)._
+_Updated 2026-12-20 13:30 UTC. 97 candidates logged, 36 alerted (20 distinct coins, 16 repeats)._
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
