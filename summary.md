@@ -1,5 +1,29 @@
 # Screener results
-_Updated 2026-12-20 20:00 UTC. 97 candidates logged, 36 alerted (20 distinct coins, 16 repeats)._
+_Updated 2026-12-20 20:02 UTC. 97 candidates logged, 36 alerted (20 distinct coins, 16 repeats)._
+
+## Paper trades: $10 on every coin
+Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
+
+| Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
+|---|---|---|---|---|---|---|---|---|
+| Alerted, all alerts | 26 | 13 | 50% | +$1.02 | +$0.04 | +$10.00 | -$4.61 | 5 |
+| Alerted, first alert per coin only | 14 | 7 | 50% | +$9.83 | +$0.70 | +$10.00 | -$4.61 | 1 |
+| Other candidates (not alerted) | 47 | 16 | 34% | +$2.47 | +$0.05 | +$10.00 | -$5.91 | 6 |
+
+Last 10 closed trades (all of them are in paper_trades.csv):
+
+| Closed (UTC) | Coin | Group | Exit | Held | P&L |
+|---|---|---|---|---|---|
+| 2026-12-20 18:55 | WASTED | alerted | time | 24.0h | -$1.15 |
+| 2026-12-20 18:05 | Jesus | not alerted | stop | 20.5h | -$3.27 |
+| 2026-12-20 17:35 | SVAG | not alerted | time | 24.0h | -$2.09 |
+| 2026-12-20 17:05 | GOAT | repeat alert | stop | 7.0h | -$3.38 |
+| 2026-12-20 16:20 | Rizzmas | repeat alert | time | 24.0h | -$0.86 |
+| 2026-12-20 13:20 | Rizzmas | not alerted | time | 24.0h | -$0.30 |
+| 2026-12-20 12:40 | RATS | alerted | time | 24.0h | -$1.05 |
+| 2026-12-20 12:11 | RATS | not alerted | time | 24.0h | -$1.02 |
+| 2026-12-20 11:20 | INKX | not alerted | stop | 11.3h | -$3.18 |
+| 2026-12-20 09:20 | Donut | not alerted | stop | 13.3h | -$3.03 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
@@ -41,6 +65,15 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Other candidates (not alerted) | Stop -30% + take profit +100% | 41 | -14% | +4% | -59% |
 
 Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are missed. Peaks are understated and a stop can be jumped over, so these results lean optimistic. Stops fill at the price first seen beyond the line, not at the line; take-profits fill at exactly +100%. Costs and slippage are ignored.
+
+## 4. Where candidates come from
+Whether coins found through GeckoTerminal's trending lists behave differently from DexScreener's. Rows logged before the second source existed count as DexScreener.
+
+| Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
+|---|---|---|---|---|---|---|
+| DexScreener lists | 97 | 36 | 79 | -4% | -3% | 46% |
+| GeckoTerminal trending only | 0 | 0 | 0 | - | - | - |
+| Found by both | 0 | 0 | 0 | - | - | - |
 
 ## Safety check coverage
 Of 42 high-scoring tokens checked: 36 passed, 1 failed, 5 could not be checked (API down, unsupported chain, or token too new). A big 'could not be checked' share means those tokens are being skipped, not approved.

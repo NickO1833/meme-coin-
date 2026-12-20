@@ -1,0 +1,74 @@
+closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-20 18:55,2026-12-19 18:55,WASTED,solana,alerted,0.0003308,time,0.0002928,24.0,-1.15,no,https://dexscreener.com/solana/tt7dks9yjjzj1fwmgopmkbmdrezzymamrhodcgdfwqn
+2026-12-20 18:05,2026-12-19 21:37,Jesus,solana,not alerted,0.0001838,stop,0.0001237,20.5,-3.27,no,https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby
+2026-12-20 17:35,2026-12-19 17:35,SVAG,base,not alerted,0.0001143,time,9.038e-05,24.0,-2.09,no,https://dexscreener.com/base/0xfc93768ac628364eaec1494d560f4749b20576165c18bdde9c61f623abdef66b
+2026-12-20 17:05,2026-12-20 10:05,GOAT,bsc,repeat alert,0.0001174,stop,7.773e-05,7.0,-3.38,no,https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9
+2026-12-20 16:20,2026-12-19 16:20,Rizzmas,solana,repeat alert,0.0000007950,time,7.27e-07,24.0,-0.86,no,https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy
+2026-12-20 13:20,2026-12-19 13:20,Rizzmas,solana,not alerted,0.0000007570,time,7.341e-07,24.0,-0.30,no,https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy
+2026-12-20 12:40,2026-12-19 12:40,RATS,bsc,alerted,0.000000001880,time,1.683e-09,24.0,-1.05,no,https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461
+2026-12-20 12:11,2026-12-19 12:11,RATS,bsc,not alerted,0.000000001875,time,1.683e-09,24.0,-1.02,no,https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461
+2026-12-20 11:20,2026-12-20 00:00,INKX,ink,not alerted,0.00009088,stop,6.199e-05,11.3,-3.18,no,https://dexscreener.com/ink/0xb8bf31b4630e827d1fb346ab1e008a85d09f2854a84301de92ca6d6281db3bde
+2026-12-20 09:20,2026-12-19 20:04,Donut,solana,not alerted,0.0001471,stop,0.0001025,13.3,-3.03,no,https://dexscreener.com/solana/6x8rjyhh3qnjjhgoscyvqyk6f7spwj7gv3rpiemglrvo
+2026-12-20 08:20,2026-12-19 08:20,BAWK,solana,not alerted,0.0002342,time,0.0002698,24.0,1.52,yes,https://dexscreener.com/solana/6w2rcgghgs9xdfp6p3uwcjk2q5zvceysvjj8kq9keei2
+2026-12-20 08:00,2026-12-19 08:00,GOAT,bsc,repeat alert,0.00009373,time,0.0001018,24.0,0.86,yes,https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9
+2026-12-20 07:38,2026-12-20 07:15,喜羊羊,bsc,not alerted,0.0001587,stop,0.0001087,0.4,-3.15,no,https://dexscreener.com/bsc/0xb035a7e210cc24c4cb8003a2d645a12bb29f7640
+2026-12-20 06:45,2026-12-19 21:35,three,solana,repeat alert,0.001105,stop,0.0007706,9.2,-3.03,no,https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z
+2026-12-20 05:20,2026-12-19 05:20,Achi,solana,alerted,0.0001803,time,0.0001527,24.0,-1.53,no,https://dexscreener.com/solana/fxkt46s6or8y9ugfoebchnfrzzh5rqgzfcwmgcmewthw
+2026-12-20 04:55,2026-12-19 22:00,e/opt,solana,not alerted,0.0001335,stop,9.252e-05,6.9,-3.07,no,https://dexscreener.com/solana/epz1ptjzqcvd9d2regbem4tp8c9v7yk9ifbt1u2xawsp
+2026-12-20 04:00,2026-12-19 04:00,Achi,solana,not alerted,0.0001745,time,0.0001507,24.0,-1.36,no,https://dexscreener.com/solana/fxkt46s6or8y9ugfoebchnfrzzh5rqgzfcwmgcmewthw
+2026-12-20 03:40,2026-12-19 03:40,GOAT,bsc,not alerted,0.00009859,time,0.000121,24.0,2.27,yes,https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9
+2026-12-19 20:50,2026-12-18 20:50,JIMMY,solana,alerted,0.0002212,time,0.0002413,24.0,0.91,yes,https://dexscreener.com/solana/fnhwfv49ywctgcdtyf34avn8bixxcgxukqlctkrkp1gq
+2026-12-19 20:35,2026-12-18 20:35,CBUCKS,solana,repeat alert,0.002718,time,0.003287,24.0,2.09,yes,https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb
+2026-12-19 19:30,2026-12-18 19:30,Pnut,robinhood,not alerted,0.009193,time,0.007863,24.0,-1.45,no,https://dexscreener.com/robinhood/0x4ceea6a552ed791e496d287fe07176130ccc92660260b2920ed4ad423d9f0f6c
+2026-12-19 19:25,2026-12-18 19:25,FINE,solana,alerted,0.0006454,time,0.0007152,24.0,1.08,yes,https://dexscreener.com/solana/fwreh7h9yepbjvtqah2o9j7vk3d8uukbp8ucim6u11dw
+2026-12-19 16:40,2026-12-18 16:40,ZOGE,solana,repeat alert,0.001121,time,0.0007484,24.0,-3.32,no,https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
+2026-12-19 16:10,2026-12-18 16:10,ZOGE,solana,not alerted,0.001090,time,0.0008431,24.0,-2.27,no,https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
+2026-12-19 14:50,2026-12-19 11:25,HI,base,not alerted,0.0001801,stop,0.0001255,3.4,-3.03,no,https://dexscreener.com/base/0x2c6274afc0c5f02753edb06f8db3666f589529ec5d466dda006c2b4fedd9565d
+2026-12-19 14:40,2026-12-19 14:35,千金羊,bsc,not alerted,0.0001189,stop,7.291e-05,0.1,-3.87,no,https://dexscreener.com/bsc/0xb485a75b9e921e87e02b532dcb725265c49a159c
+2026-12-19 14:20,2026-12-19 12:05,WOOFAGENT,base,not alerted,0.00005105,stop,3.53e-05,2.3,-3.09,no,https://dexscreener.com/base/0xe650f6ed3d879ed86e481fcb9e0e2c7e201ada2d3757aaf911bf14d718013aa2
+2026-12-19 12:50,2026-12-18 12:50,MVON,robinhood,not alerted,0.04874,time,0.04694,24.0,-0.37,no,https://dexscreener.com/robinhood/0x763bd8abdf45a004e39177aa996790283baae31a
+2026-12-19 10:27,2026-12-18 10:27,DSP,solana,repeat alert,0.001651,time,0.001454,24.0,-1.19,no,https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx
+2026-12-19 09:25,2026-12-18 09:25,LEND,pulsechain,not alerted,0.001061,time,0.001498,24.0,4.12,yes,https://dexscreener.com/pulsechain/0xef282c3af101cb68265e86a4cb48a3713116840e
+2026-12-19 06:05,2026-12-18 20:55,three,solana,alerted,0.0003491,target,0.0006982,9.2,10.00,yes,https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z
+2026-12-18 23:30,2026-12-18 19:30,BlackRock,base,not alerted,0.00006224,stop,4.257e-05,4.0,-3.16,no,https://dexscreener.com/base/0xf18f66d647d64ad84f58c310c00d821ceeb8fe48ba6ce927ab08caa69b67ef93
+2026-12-18 22:40,2026-12-18 13:00,SLUSH,solana,alerted,0.0008755,stop,0.0006033,9.7,-3.11,no,https://dexscreener.com/solana/4mcphhrr2d2zpjevd17k4sxjfmj8gpfj7mlnvjramlvt
+2026-12-18 21:40,2026-12-17 21:40,ODALL,solana,failed safety,0.0006667,time,0.0008024,24.0,2.04,yes,https://dexscreener.com/solana/8mdkzjhmrtpwa5u1wfskkpfquw7gvozw4cwyecdzqenb
+2026-12-18 21:40,2026-12-18 17:00,JIMMY,solana,not alerted,0.0001452,target,0.0002904,4.7,10.00,yes,https://dexscreener.com/solana/fnhwfv49ywctgcdtyf34avn8bixxcgxukqlctkrkp1gq
+2026-12-18 20:25,2026-12-17 20:25,CBUCKS,solana,repeat alert,0.002521,time,0.002769,24.0,0.98,yes,https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb
+2026-12-18 19:55,2026-12-17 19:55,CBUCKS,solana,not alerted,0.002560,time,0.002719,24.0,0.62,yes,https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb
+2026-12-18 19:00,2026-12-18 18:50,KRAKT,ink,not alerted,0.0001351,stop,7.786e-05,0.2,-4.24,no,https://dexscreener.com/ink/0x73c562ba2840071659f978edb3d1aedc37cfa42b573c212a0bc0215bf14a8274
+2026-12-18 15:45,2026-12-17 15:45,FBUX,robinhood,not alerted,0.00002883,time,2.769e-05,24.0,-0.40,no,https://dexscreener.com/robinhood/0x8874b88dd8f20172859ff912ef2c024835465840cfb0007b22ed2bffeda87af9
+2026-12-18 13:45,2026-12-18 01:30,DOOM,solana,not alerted,0.0001069,stop,7.319e-05,12.3,-3.15,no,https://dexscreener.com/solana/fnqzfttblr7yucyfozg1jats39mvn6eelxfd47byrfqg
+2026-12-18 12:30,2026-12-17 12:30,Jesus,solana,repeat alert,0.0001936,time,0.0002268,24.0,1.71,yes,https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby
+2026-12-18 12:25,2026-12-18 11:50,EARTH,solana,not alerted,0.0002340,target,0.000468,0.6,10.00,yes,https://dexscreener.com/solana/3ypy2lnzeo4cyhftel8vvxyu8cot2favt3rsdzmghnpa
+2026-12-18 12:05,2026-12-17 12:05,Jesus,solana,not alerted,0.0002032,time,0.0002237,24.0,1.01,yes,https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby
+2026-12-18 10:10,2026-12-18 05:30,BITCAT,solana,not alerted,0.0001828,stop,0.0001264,4.7,-3.09,no,https://dexscreener.com/solana/bhdg5ugfq8tknjxffq2dqg2zzh1gz68txb7brvyzswge
+2026-12-18 08:55,2026-12-17 08:55,SPACECHIP,robinhood,not alerted,0.00004791,time,6.341e-05,24.0,3.24,yes,https://dexscreener.com/robinhood/0xe4a574cc4f5500d12d28bf168b1ac7ad1dd0629d87ee0f0c8081070b909934e7
+2026-12-18 06:50,2026-12-17 06:50,NANA,robinhood,not alerted,0.000001650,time,1.61e-06,24.0,-0.24,no,https://dexscreener.com/robinhood/0xbb28952f37eadec7459374413558666b5688a789
+2026-12-18 00:25,2026-12-17 00:25,Rizzmas,solana,alerted,0.0000006954,time,8.366e-07,24.0,2.03,yes,https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy
+2026-12-18 00:05,2026-12-17 00:05,FINE,solana,not alerted,0.0006683,time,0.0005731,24.0,-1.42,no,https://dexscreener.com/solana/fwreh7h9yepbjvtqah2o9j7vk3d8uukbp8ucim6u11dw
+2026-12-17 23:44,2026-12-17 10:42,ETHER,ethereum,not alerted,0.00008817,stop,6.052e-05,13.0,-3.14,no,https://dexscreener.com/ethereum/0x146efaf1c8c824227c45a58bb9b609774f33e88db6a6de6f3eba712dd6e15de3
+2026-12-17 20:15,2026-12-17 09:50,ZOGE,solana,not alerted,0.001247,stop,0.0006753,10.4,-4.58,no,https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
+2026-12-17 20:15,2026-12-17 16:09,ZOGE,solana,repeat alert,0.001251,stop,0.0006753,4.1,-4.60,no,https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
+2026-12-17 19:55,2026-12-16 19:55,CBUCKS,solana,repeat alert,0.002166,time,0.00256,24.0,1.82,yes,https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb
+2026-12-17 19:45,2026-12-16 19:45,DEGO,solana,alerted,0.002407,time,0.003037,24.0,2.62,yes,https://dexscreener.com/solana/82g6mib9zrkujtt1itenfjru5h6pbrrpr452bqxmaqdw
+2026-12-17 19:45,2026-12-16 19:45,NOTHING,base,not alerted,0.00003348,time,2.67e-05,24.0,-2.03,no,https://dexscreener.com/base/0xdc2d18b866da9dbd6c5537367b22425db1366603f9ab18d1998f0bc3517c318c
+2026-12-17 19:35,2026-12-16 19:55,SNIBBU,solana,not alerted,0.0002078,target,0.0004156,23.7,10.00,yes,https://dexscreener.com/solana/2ikfomiwlqeqthqya9ax68retwrkfwtgdneq4sah8ogq
+2026-12-17 13:45,2026-12-16 13:45,Rizzmas,solana,not alerted,0.0000007523,time,8.486e-07,24.0,1.28,yes,https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy
+2026-12-17 13:10,2026-12-16 13:10,DEGO,solana,not alerted,0.001762,time,0.002966,24.0,6.83,yes,https://dexscreener.com/solana/82g6mib9zrkujtt1itenfjru5h6pbrrpr452bqxmaqdw
+2026-12-17 12:20,2026-12-17 11:40,ASSTRA,solana,not alerted,0.0003094,stop,0.0002032,0.7,-3.43,no,https://dexscreener.com/solana/4sjtpnb8yqthaaq3ixm3fxohg71kytbb6bf1nrwlr2mi
+2026-12-17 12:10,2026-12-17 05:00,MCU,solana,alerted,0.003059,stop,0.00165,7.2,-4.61,no,https://dexscreener.com/solana/6qfgjr1fappucd8zq5oazwm5fn4v1vdjjukjnogtfaqq
+2026-12-17 10:20,2026-12-17 01:50,骑士小猫,bsc,not alerted,0.0003679,stop,0.0002447,8.5,-3.35,no,https://dexscreener.com/bsc/0x35043cc770bf19d3b36be96d5258f06059cdb7c1
+2026-12-17 09:50,2026-12-16 09:50,ZOGE,solana,repeat alert,0.001235,time,0.001247,24.0,0.10,yes,https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
+2026-12-17 09:45,2026-12-16 09:45,COWORKER,solana,not alerted,0.00009096,time,7.274e-05,24.0,-2.00,no,https://dexscreener.com/solana/gbekpehcmdkkvrzhjcjhzmg74gzhu1xtcpa3rfjd2a8d
+2026-12-17 09:30,2026-12-16 09:30,ZOGE,solana,not alerted,0.001121,time,0.001234,24.0,1.01,yes,https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
+2026-12-17 01:13,2026-12-16 01:13,Jesus,solana,alerted,0.0001704,time,0.0001845,24.0,0.83,yes,https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby
+2026-12-16 22:20,2026-12-16 13:25,GOAT,bsc,not alerted,0.0001070,stop,7.363e-05,8.9,-3.12,no,https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9
+2026-12-16 21:30,2026-12-16 15:20,GOAT,bsc,alerted,0.0001173,stop,8.134e-05,6.2,-3.07,no,https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9
+2026-12-16 21:23,2026-12-16 20:40,ELF,robinhood,not alerted,0.0001116,stop,4.568e-05,0.7,-5.91,no,https://dexscreener.com/robinhood/0x0ee808299918807a739b16c9e570edcb97ee757e239f6b2f68668471801f40e1
+2026-12-16 19:10,2026-12-16 16:00,QUOTA,solana,not alerted,0.0001914,target,0.0003828,3.2,10.00,yes,https://dexscreener.com/solana/xpl9wddmf9gb8h94jphrjchhh1ljdkovbbeen9udkw7
+2026-12-16 15:45,2026-12-16 05:00,UNCLEMILO,solana,alerted,0.0003645,stop,0.0002504,10.7,-3.13,no,https://dexscreener.com/solana/89zsmf6k8jjtw1hvqpdq38ssdzfwtgqrud7kjh9pkr4w
+2026-12-16 14:35,2026-12-16 13:05,wifmas,solana,not alerted,0.0001644,stop,0.0001042,1.5,-3.66,no,https://dexscreener.com/solana/3jbduph8wq8un8d7aqdqi8xpnwnzze8eu4qzuj66qtrg
+2026-12-16 14:30,2026-12-16 06:40,DEX,pulsechain,not alerted,0.001024,target,0.002048,7.8,10.00,yes,https://dexscreener.com/pulsechain/0x55adbe4e17e24e3fb374d7be7a13681b64b780ce
+2026-12-16 13:15,2026-12-16 10:15,COWORKER,solana,alerted,0.00007482,target,0.00014964,3.0,10.00,yes,https://dexscreener.com/solana/gbekpehcmdkkvrzhjcjhzmg74gzhu1xtcpa3rfjd2a8d
+2026-12-16 06:10,2026-12-16 04:50,QUADRA,base,not alerted,0.00009570,target,0.0001914,1.3,10.00,yes,https://dexscreener.com/base/0x171f3d70f40311ba100de002fdc7a62cdbc04451b3d87f0f65a0217fc20f0393
