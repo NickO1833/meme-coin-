@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-20 17:35 UTC. 97 candidates logged, 36 alerted (20 distinct coins, 16 repeats)._
+_Updated 2026-12-20 17:40 UTC. 97 candidates logged, 36 alerted (20 distinct coins, 16 repeats)._
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
@@ -7,14 +7,14 @@ _Updated 2026-12-20 17:35 UTC. 97 candidates logged, 36 alerted (20 distinct coi
 | Alerted (passed safety) | 36 | +2% (34) | +3% (36) | -1% (28) | 50% | 1 |
 | Alerted, first alert per coin only | 20 | +4% (18) | +2% (20) | -7% (18) | 44% | 1 |
 | Failed safety (not alerted) | 1 | +6% (1) | -9% (1) | +20% (1) | 100% | 0 |
-| Other candidates (not alerted) | 60 | -1% (55) | -6% (60) | -4% (48) | 44% | 5 |
+| Other candidates (not alerted) | 60 | -1% (55) | -6% (60) | -4% (49) | 43% | 5 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Score under 40 | 22 | +5% (21) | -10% (22) | -15% (18) | 33% | 2 |
 | Score 40-60 | 33 | -1% (30) | +2% (33) | +3% (26) | 54% | 3 |
-| Score 60+ | 42 | +1% (39) | +1% (42) | -3% (33) | 48% | 1 |
+| Score 60+ | 42 | +1% (39) | +1% (42) | -6% (34) | 47% | 1 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
@@ -23,7 +23,7 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 |---|---|---|---|---|---|---|---|
 | Alerted (passed safety) | 23 | +29% | -11% | 26% | 9% | 22% | 9% |
 | Alerted, first alert per coin only | 13 | +49% | -15% | 38% | 15% | 31% | 15% |
-| Other candidates (not alerted) | 40 | +29% | -26% | 40% | 20% | 38% | 25% |
+| Other candidates (not alerted) | 41 | +29% | -25% | 39% | 20% | 37% | 24% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
 |---|---|---|---|---|---|
@@ -35,10 +35,10 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Alerted, first alert per coin only | Stop at -30% | 13 | -3% | +3% | -46% |
 | Alerted, first alert per coin only | Take profit at +100% | 13 | +8% | +3% | -100% |
 | Alerted, first alert per coin only | Stop -30% + take profit +100% | 13 | +8% | +8% | -46% |
-| Other candidates (not alerted) | Hold 24h | 40 | -7% | +0% | -99% |
-| Other candidates (not alerted) | Stop at -30% | 40 | -14% | +2% | -59% |
-| Other candidates (not alerted) | Take profit at +100% | 40 | -3% | +7% | -98% |
-| Other candidates (not alerted) | Stop -30% + take profit +100% | 40 | -12% | +5% | -59% |
+| Other candidates (not alerted) | Hold 24h | 41 | -10% | -0% | -99% |
+| Other candidates (not alerted) | Stop at -30% | 41 | -14% | +1% | -59% |
+| Other candidates (not alerted) | Take profit at +100% | 41 | -4% | +7% | -98% |
+| Other candidates (not alerted) | Stop -30% + take profit +100% | 41 | -14% | +4% | -59% |
 
 Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are missed. Peaks are understated and a stop can be jumped over, so these results lean optimistic. Stops fill at the price first seen beyond the line, not at the line; take-profits fill at exactly +100%. Costs and slippage are ignored.
 
