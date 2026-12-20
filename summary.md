@@ -1,19 +1,20 @@
 # Screener results
-_Updated 2026-12-20 21:40 UTC. 118 candidates logged, 43 alerted (27 distinct coins, 16 repeats)._
+_Updated 2026-12-20 21:45 UTC. 118 candidates logged, 43 alerted (27 distinct coins, 16 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 28 | 14 | 50% | +$0.65 | +$0.02 | +$10.00 | -$4.61 | 10 |
-| Alerted, first alert per coin only | 15 | 8 | 53% | +$10.90 | +$0.73 | +$10.00 | -$4.61 | 7 |
+| Alerted, all alerts | 29 | 14 | 48% | -$2.53 | -$0.09 | +$10.00 | -$4.61 | 9 |
+| Alerted, first alert per coin only | 16 | 8 | 50% | +$7.72 | +$0.48 | +$10.00 | -$4.61 | 6 |
 | Other candidates (not alerted) | 53 | 17 | 32% | -$7.12 | -$0.13 | +$10.00 | -$5.91 | 14 |
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-20 21:45 | ETHER | alerted | stop | 1.7h | -$3.18 |
 | 2026-12-20 21:15 | ZOGE | not alerted | time | 24.0h | +$1.92 |
 | 2026-12-20 21:10 | INSTAR | not alerted | stop | 1.1h | -$3.43 |
 | 2026-12-20 21:05 | JIMMY | repeat alert | time | 24.0h | -$1.44 |
@@ -23,7 +24,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-20 20:50 | JIMMY | not alerted | time | 24.0h | -$1.40 |
 | 2026-12-20 20:35 | CBUCKS | not alerted | time | 24.0h | -$0.68 |
 | 2026-12-20 18:55 | WASTED | alerted | time | 24.0h | -$1.15 |
-| 2026-12-20 18:05 | Jesus | not alerted | stop | 20.5h | -$3.27 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
