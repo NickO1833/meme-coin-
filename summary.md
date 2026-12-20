@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-20 22:50 UTC. 122 candidates logged, 45 alerted (27 distinct coins, 18 repeats)._
+_Updated 2026-12-20 22:55 UTC. 122 candidates logged, 45 alerted (27 distinct coins, 18 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
@@ -8,12 +8,13 @@ Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 32 | 16 | 50% | -$5.08 | -$0.16 | +$10.00 | -$4.61 | 8 |
 | Alerted, first alert per coin only | 17 | 8 | 47% | +$4.31 | +$0.25 | +$10.00 | -$4.61 | 5 |
-| Other candidates (not alerted) | 54 | 17 | 31% | -$10.55 | -$0.20 | +$10.00 | -$5.91 | 15 |
+| Other candidates (not alerted) | 55 | 17 | 31% | -$13.83 | -$0.25 | +$10.00 | -$5.91 | 14 |
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-20 22:55 | LAMPORT | not alerted | stop | 2.9h | -$3.28 |
 | 2026-12-20 22:10 | CBUCKS | repeat alert | time | 24.0h | +$0.37 |
 | 2026-12-20 22:05 | MEH | not alerted | stop | 2.0h | -$3.43 |
 | 2026-12-20 21:56 | MEH | alerted | stop | 0.9h | -$3.41 |
@@ -23,7 +24,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-20 21:10 | INSTAR | not alerted | stop | 1.1h | -$3.43 |
 | 2026-12-20 21:05 | JIMMY | repeat alert | time | 24.0h | -$1.44 |
 | 2026-12-20 21:05 | FLOKIMAS | failed safety | stop | 1.0h | -$3.36 |
-| 2026-12-20 20:55 | ODALL | alerted | time | 24.0h | +$1.07 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
