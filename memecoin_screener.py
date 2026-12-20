@@ -17,6 +17,7 @@ Usage:
 """
 import argparse
 import json
+import os
 import sys
 import time
 import urllib.request
@@ -25,23 +26,81 @@ BASE = "https://api.dexscreener.com"
 HEADERS = {"User-Agent": "memecoin-screener/1.0", "Accept": "application/json"}
 
 
-def get(url):
-    req = urllib.request.Request(url, headers=HEADERS)
+def get(url, accept=None):
+    headers = dict(HEADERS)
+    if accept:
+        headers["Accept"] = accept
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=15) as r:
         return json.loads(r.read().decode())
 
 
+# --- GeckoTerminal (CoinGecko) keyless API: a second source of candidate coins -----------------
+# Its docs say the keyless tier is for light use (about 5 calls/min, shared IP pool, not meant for
+# scheduled polling). So: two calls, once per quarter hour, and any failure is just skipped.
+GECKO = "https://api.geckoterminal.com/api/v2"
+GECKO_ACCEPT = "application/json;version=20230302"
+GECKO_PATHS = ("/networks/trending_pools", "/networks/solana/trending_pools")
+GECKO_CHAINS = {  # GeckoTerminal network id -> DexScreener chain id (chains the safety check covers)
+    "solana": "solana", "eth": "ethereum", "bsc": "bsc", "base": "base", "arbitrum": "arbitrum",
+    "polygon_pos": "polygon", "optimism": "optimism", "avax": "avalanche",
+}
+
+
+def gecko_candidates(chain=None, force=False):
+    """Trending pools -> {(dexscreener_chain_id, base_token_address)}. Empty set when skipped/failed."""
+    force = force or os.environ.get("FORCE_GECKO") == "1"
+    if not force and time.gmtime().tm_min % 15 >= 5:
+        print("geckoterminal: skipped this run (polls once per quarter hour)")
+        return set()
+    out, failed = set(), 0
+    for path in GECKO_PATHS:
+        try:
+            data = get(GECKO + path, accept=GECKO_ACCEPT)
+        except Exception as e:
+            failed += 1
+            print(f"warn: geckoterminal {path} failed: {e}", file=sys.stderr)
+            time.sleep(1.5)
+            continue
+        for item in (data or {}).get("data", []) or []:
+            try:
+                net, addr = item["relationships"]["base_token"]["data"]["id"].rsplit("_", 1)
+            except (KeyError, TypeError, ValueError, AttributeError):
+                continue
+            dex_chain = GECKO_CHAINS.get(net)
+            if dex_chain and (not chain or dex_chain == chain):
+                out.add((dex_chain, addr))
+        time.sleep(1.5)
+    print(f"geckoterminal: {len(out)} tokens ({failed} of {len(GECKO_PATHS)} calls failed)")
+    return out
+
+
 def candidate_tokens(chain):
-    """Latest token profiles + boosted tokens -> {(chain, address)}."""
-    found = set()
+    """Candidate coins -> {(chain, address): source}, source is "dex", "gecko" or "both".
+    DexScreener's latest profiles/boosts, plus GeckoTerminal trending pools (see gecko_candidates)."""
+    found = {}
     for path in ("/token-profiles/latest/v1", "/token-boosts/latest/v1", "/token-boosts/top/v1"):
         try:
             for t in get(BASE + path):
                 if chain and t.get("chainId") != chain:
                     continue
-                found.add((t["chainId"], t["tokenAddress"]))
+                found[(t["chainId"], t["tokenAddress"])] = "dex"
         except Exception as e:
             print(f"warn: {path} failed: {e}", file=sys.stderr)
+    n_dex = len(found)
+    lower = {(c, a.lower()): (c, a) for c, a in found}
+    try:
+        gecko = gecko_candidates(chain)
+    except Exception as e:  # never let the extra source break the scan
+        print(f"warn: geckoterminal source failed: {e}", file=sys.stderr)
+        gecko = set()
+    for c, a in gecko:
+        key = lower.get((c, a.lower()))
+        if key:
+            found[key] = "both"
+        else:
+            found[(c, a)] = "gecko"
+    print(f"candidate sources: dexscreener {n_dex}, geckoterminal {len(gecko)}, combined {len(found)}")
     return found
 
 

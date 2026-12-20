@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "screener-bot"
           git config user.email "screener-bot@users.noreply.github.com"
-          for f in seen.json safety_cache.json candidates_log.csv summary.md; do [ -f "$f" ] && git add "$f"; done
+          for f in seen.json safety_cache.json candidates_log.csv summary.md paper_trades.csv; do [ -f "$f" ] && git add "$f"; done
           if ! git diff --cached --quiet; then
             git commit -m "update seen"
             ok=0

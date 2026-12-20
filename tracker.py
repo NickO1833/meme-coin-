@@ -41,13 +41,21 @@ SUMMARY = "summary.md"
 FIELDS = ["ts", "chain", "address", "symbol", "score", "alerted", "safety", "safety_notes",
           "entry_price", "liq_usd", "fdv_usd", "chg_1h", "chg_6h", "chg_24h",
           "buy_sell_1h", "vol_accel", "age_h", "p1h", "p6h", "p24h",
-          "peak_price", "low_price", "t_up50", "t_up100", "t_dn30", "t_dn50", "url"]
+          "peak_price", "low_price", "t_up50", "t_up100", "t_dn30", "t_dn50", "source", "url"]
 HORIZONS = [("p1h", 3600), ("p6h", 6 * 3600), ("p24h", 24 * 3600)]
 TRACK_S = 24 * 3600  # how long each row's price path is sampled
 # First sample at or beyond each threshold (vs entry price) is stored as "unix_ts@price".
 HITS = [("t_up50", 1.5), ("t_up100", 2.0), ("t_dn30", 0.7), ("t_dn50", 0.5)]
 RULES = [("hold", "Hold 24h"), ("stop", "Stop at -30%"), ("target", "Take profit at +100%"),
          ("both", "Stop -30% + take profit +100%")]
+PT_STAKE = 10.0  # dollars put on every paper trade
+PAPER_LOG = "paper_trades.csv"
+PAPER_FIELDS = ["closed_utc", "opened_utc", "coin", "chain", "group", "entry_price", "exit",
+                "exit_price", "hours_held", "pnl_usd", "profit", "url"]
+PT_RULE = (f"Rule, fixed in advance: buy ${PT_STAKE:.0f} of the coin at the price when it is logged. "
+           "Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the "
+           "price seen on the scan that caught it), or after 24 hours at that price, whichever comes "
+           "first. A win is any trade that ends above $0. No fees or slippage.")
 DEDUPE_S = 24 * 3600
 
 
@@ -107,6 +115,7 @@ def _row(entry, now):
         "p1h": "", "p6h": "", "p24h": "",
         "peak_price": start, "low_price": start,
         "t_up50": "", "t_up100": "", "t_dn30": "", "t_dn50": "",
+        "source": entry.get("source", "dex"),
         "url": p.get("url", ""),
     }
 
@@ -257,6 +266,10 @@ def update_outcomes(now=None):
             if price is not None:
                 _sample(r, price, now)
     _save(rows)
+    try:
+        write_paper_log(rows, now)
+    except Exception as e:  # the log is a convenience; never block the summary
+        print(f"paper log failed: {e}")
     write_summary(rows, now)
 
 
@@ -285,6 +298,126 @@ def _table(groups):
         lost = sum(x <= -0.8 for x in r24) if r24 else "-"
         lines.append(f"| {name} | {len(rows)} | {_med(_rets(rows, 'p1h'))} | "
                      f"{_med(_rets(rows, 'p6h'))} | {_med(r24)} | {up} | {lost} |")
+    return lines
+
+
+def _paper_trade(r, now):
+    """The fixed-rule paper trade for one path-tracked row, or None if the row has no path data.
+    {"status": "open"} until an exit happens, {"status": "n/a"} if the 24h price was missed, else
+    {"status": "closed", reason, exit_ts, exit_price, pnl, hours}."""
+    if r.get("peak_price", "") == "":
+        return None
+    try:
+        entry, ts = float(r["entry_price"]), int(r["ts"])
+    except (ValueError, TypeError, KeyError):
+        return None
+    if entry <= 0:
+        return None
+    events = []
+    stop, tgt = _hit(r, "t_dn30"), _hit(r, "t_up100")
+    if stop:
+        events.append((stop[0], 0, "stop", stop[1]))  # on a tie the stop wins (pessimistic)
+    if tgt:
+        events.append((tgt[0], 1, "target", entry * 2))
+    if events:
+        t, _, reason, px = min(events)
+    else:
+        v = r.get("p24h", "")
+        if now - ts < TRACK_S or v == "":
+            return {"status": "open"}
+        try:
+            px = float(v)
+        except ValueError:
+            return {"status": "n/a"}  # the 24h price was missed
+        t, reason = ts + TRACK_S, "time"
+    return {"status": "closed", "reason": reason, "exit_ts": t, "exit_price": px,
+            "pnl": PT_STAKE * (px / entry - 1), "hours": (t - ts) / 3600}
+
+
+def _pt_group(r, first_ids):
+    if r["alerted"] == "1":
+        return "alerted" if id(r) in first_ids else "repeat alert"
+    return "failed safety" if r["safety"] == "fail" else "not alerted"
+
+
+def _paper_trades(rows, now):
+    """-> (closed trades, newest exit first; group labels of the trades still open)."""
+    first_ids = {id(r) for r in _first_alerts(rows)}
+    closed, open_groups = [], []
+    for r in rows:
+        t = _paper_trade(r, now)
+        if not t:
+            continue
+        g = _pt_group(r, first_ids)
+        if t["status"] == "open":
+            open_groups.append(g)
+        elif t["status"] == "closed":
+            closed.append({**t, "row": r, "group": g})
+    closed.sort(key=lambda t: -t["exit_ts"])
+    return closed, open_groups
+
+
+def _utc(ts):
+    return time.strftime("%Y-%m-%d %H:%M", time.gmtime(ts))
+
+
+def _money(x):
+    return f"{'+' if x >= 0 else '-'}${abs(x):.2f}"
+
+
+def write_paper_log(rows, now):
+    """paper_trades.csv: every closed paper trade, newest exit first."""
+    closed, _ = _paper_trades(rows, now)
+    with open(PAPER_LOG, "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(PAPER_FIELDS)
+        for t in closed:
+            r = t["row"]
+            w.writerow([_utc(t["exit_ts"]), _utc(int(r["ts"])), r["symbol"], r["chain"], t["group"],
+                        r["entry_price"], t["reason"], f"{t['exit_price']:.10g}", f"{t['hours']:.1f}",
+                        f"{t['pnl']:.2f}", "yes" if t["pnl"] > 0 else "no", r.get("url", "")])
+
+
+def _paper_section(rows, now):
+    closed, open_groups = _paper_trades(rows, now)
+    sel = [("Alerted, all alerts", ("alerted", "repeat alert")),
+           ("Alerted, first alert per coin only", ("alerted",)),
+           ("Other candidates (not alerted)", ("not alerted", "failed safety"))]
+    lines = [f"## Paper trades: ${PT_STAKE:.0f} on every coin", PT_RULE, "",
+             "| Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |",
+             "|---|---|---|---|---|---|---|---|---|"]
+    for name, groups in sel:
+        pn = [t["pnl"] for t in closed if t["group"] in groups]
+        n_open = sum(g in groups for g in open_groups)
+        if not pn:
+            lines.append(f"| {name} | 0 | - | - | - | - | - | - | {n_open} |")
+            continue
+        wins = sum(x > 0 for x in pn)
+        lines.append(f"| {name} | {len(pn)} | {wins} | {wins / len(pn) * 100:.0f}% | {_money(sum(pn))} | "
+                     f"{_money(sum(pn) / len(pn))} | {_money(max(pn))} | {_money(min(pn))} | {n_open} |")
+    lines += ["", "Last 10 closed trades (all of them are in paper_trades.csv):", "",
+              "| Closed (UTC) | Coin | Group | Exit | Held | P&L |", "|---|---|---|---|---|---|"]
+    for t in closed[:10]:
+        lines.append(f"| {_utc(t['exit_ts'])} | {t['row']['symbol'].replace('|', '/')} | {t['group']} | "
+                     f"{t['reason']} | {t['hours']:.1f}h | {_money(t['pnl'])} |")
+    if not closed:
+        lines.append("| - | - | - | - | - | - |")
+    return lines + [""]
+
+
+def _source_table(rows):
+    lines = ["| Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |",
+             "|---|---|---|---|---|---|---|"]
+    for key, label in (("dex", "DexScreener lists"), ("gecko", "GeckoTerminal trending only"),
+                       ("both", "Found by both")):
+        grp = [r for r in rows if (r.get("source") or "dex") == key]
+        r24 = _rets(grp, "p24h")
+        al = sum(r["alerted"] == "1" for r in grp)
+        if r24:
+            lines.append(f"| {label} | {len(grp)} | {al} | {len(r24)} | {statistics.median(r24) * 100:+.0f}% | "
+                         f"{statistics.mean(r24) * 100:+.0f}% | {sum(x > 0 for x in r24) / len(r24) * 100:.0f}% |")
+        else:
+            lines.append(f"| {label} | {len(grp)} | {al} | 0 | - | - | - |")
     return lines
 
 
@@ -372,6 +505,7 @@ def write_summary(rows=None, now=None):
              f"_Updated {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}. "
              f"{len(rows)} candidates logged, {len(alerted)} alerted "
              f"({len(first)} distinct coins, {len(alerted) - len(first)} repeats)._", "",
+             *_paper_section(rows, now),
              "## 1. Did alerted coins beat the rest, and did safety checks help?",
              *_table([("Alerted (passed safety)", alerted),
                       ("Alerted, first alert per coin only", first),
@@ -394,6 +528,10 @@ def write_summary(rows=None, now=None):
              "missed. Peaks are understated and a stop can be jumped over, so these results lean "
              "optimistic. Stops fill at the price first seen beyond the line, not at the line; "
              "take-profits fill at exactly +100%. Costs and slippage are ignored.", "",
+             "## 4. Where candidates come from",
+             "Whether coins found through GeckoTerminal's trending lists behave differently from "
+             "DexScreener's. Rows logged before the second source existed count as DexScreener.", "",
+             *_source_table(rows), "",
              "## Safety check coverage",
              f"Of {len(checked)} high-scoring tokens checked: {n['pass']} passed, "
              f"{n['fail']} failed, {n['unknown']} could not be checked "

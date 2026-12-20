@@ -91,7 +91,9 @@ def main():
         print(f"could not read alert history: {e}", file=sys.stderr)
 
     cands = []
-    for p in fetch_pairs(candidate_tokens(chain)):
+    sources = candidate_tokens(chain)
+    src_of = {(c, a.lower()): s for (c, a), s in sources.items()}
+    for p in fetch_pairs(sources):
         ev = evaluate(p, args)
         if ev:
             cands.append((ev[0], ev[1], p))
@@ -136,6 +138,8 @@ def main():
 
     with open(SEEN_FILE, "w") as f:
         json.dump(seen, f)
+    for e in entries:
+        e["source"] = src_of.get((e["pair"]["chainId"], e["pair"]["baseToken"]["address"].lower()), "dex")
     try:
         tracker.log_many(entries, now)
     except Exception as e:
