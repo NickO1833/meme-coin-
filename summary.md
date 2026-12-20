@@ -1,10 +1,10 @@
 # Screener results
-_Updated 2026-12-20 04:05 UTC. 93 candidates logged, 35 alerted (20 distinct coins, 15 repeats)._
+_Updated 2026-12-20 04:10 UTC. 93 candidates logged, 35 alerted (20 distinct coins, 15 repeats)._
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 35 | +3% (33) | +3% (33) | +3% (24) | 54% | 1 |
+| Alerted (passed safety) | 35 | +3% (33) | +3% (34) | +3% (24) | 54% | 1 |
 | Alerted, first alert per coin only | 20 | +4% (18) | +2% (20) | +1% (16) | 50% | 1 |
 | Failed safety (not alerted) | 1 | +6% (1) | -9% (1) | +20% (1) | 100% | 0 |
 | Other candidates (not alerted) | 57 | -1% (52) | -5% (56) | -3% (42) | 48% | 4 |
@@ -14,7 +14,7 @@ _Updated 2026-12-20 04:05 UTC. 93 candidates logged, 35 alerted (20 distinct coi
 |---|---|---|---|---|---|---|
 | Score under 40 | 21 | +5% (20) | -8% (20) | -15% (15) | 33% | 1 |
 | Score 40-60 | 31 | -1% (28) | +2% (31) | +4% (24) | 58% | 3 |
-| Score 60+ | 41 | +2% (38) | +1% (39) | +2% (28) | 54% | 1 |
+| Score 60+ | 41 | +2% (38) | +1% (40) | +2% (28) | 54% | 1 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
