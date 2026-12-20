@@ -1,10 +1,10 @@
 # Screener results
-_Updated 2026-12-20 16:20 UTC. 97 candidates logged, 36 alerted (20 distinct coins, 16 repeats)._
+_Updated 2026-12-20 16:23 UTC. 97 candidates logged, 36 alerted (20 distinct coins, 16 repeats)._
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 36 | +2% (34) | +3% (36) | +1% (27) | 52% | 1 |
+| Alerted (passed safety) | 36 | +2% (34) | +3% (36) | -1% (28) | 50% | 1 |
 | Alerted, first alert per coin only | 20 | +4% (18) | +2% (20) | -7% (18) | 44% | 1 |
 | Failed safety (not alerted) | 1 | +6% (1) | -9% (1) | +20% (1) | 100% | 0 |
 | Other candidates (not alerted) | 60 | -1% (55) | -6% (60) | -4% (48) | 44% | 5 |
@@ -14,23 +14,23 @@ _Updated 2026-12-20 16:20 UTC. 97 candidates logged, 36 alerted (20 distinct coi
 |---|---|---|---|---|---|---|
 | Score under 40 | 22 | +5% (21) | -10% (22) | -15% (18) | 33% | 2 |
 | Score 40-60 | 33 | -1% (30) | +2% (33) | +3% (26) | 54% | 3 |
-| Score 60+ | 42 | +1% (39) | +1% (42) | -1% (32) | 50% | 1 |
+| Score 60+ | 42 | +1% (39) | +1% (42) | -3% (33) | 48% | 1 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
 
 | Group | Rows (24h done) | Median best point | Median worst point | Hit +50% | Hit +100% | Hit -30% | Hit -50% |
 |---|---|---|---|---|---|---|---|
-| Alerted (passed safety) | 22 | +30% | -13% | 27% | 9% | 23% | 9% |
+| Alerted (passed safety) | 23 | +29% | -11% | 26% | 9% | 22% | 9% |
 | Alerted, first alert per coin only | 13 | +49% | -15% | 38% | 15% | 31% | 15% |
 | Other candidates (not alerted) | 40 | +29% | -26% | 40% | 20% | 38% | 25% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
 |---|---|---|---|---|---|
-| Alerted (passed safety) | Hold 24h | 22 | +5% | -1% | -100% |
-| Alerted (passed safety) | Stop at -30% | 22 | +5% | +1% | -46% |
-| Alerted (passed safety) | Take profit at +100% | 22 | +8% | +3% | -100% |
-| Alerted (passed safety) | Stop -30% + take profit +100% | 22 | +8% | +4% | -46% |
+| Alerted (passed safety) | Hold 24h | 23 | +1% | -1% | -100% |
+| Alerted (passed safety) | Stop at -30% | 23 | +1% | +1% | -46% |
+| Alerted (passed safety) | Take profit at +100% | 23 | +8% | +2% | -100% |
+| Alerted (passed safety) | Stop -30% + take profit +100% | 23 | +8% | +4% | -46% |
 | Alerted, first alert per coin only | Hold 24h | 13 | -3% | -2% | -100% |
 | Alerted, first alert per coin only | Stop at -30% | 13 | -3% | +3% | -46% |
 | Alerted, first alert per coin only | Take profit at +100% | 13 | +8% | +3% | -100% |
