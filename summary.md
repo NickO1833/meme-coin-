@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-20 22:00 UTC. 119 candidates logged, 43 alerted (27 distinct coins, 16 repeats)._
+_Updated 2026-12-20 22:05 UTC. 119 candidates logged, 43 alerted (27 distinct coins, 16 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
@@ -8,12 +8,13 @@ Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 31 | 15 | 48% | -$5.46 | -$0.18 | +$10.00 | -$4.61 | 7 |
 | Alerted, first alert per coin only | 17 | 8 | 47% | +$4.31 | +$0.25 | +$10.00 | -$4.61 | 5 |
-| Other candidates (not alerted) | 53 | 17 | 32% | -$7.12 | -$0.13 | +$10.00 | -$5.91 | 15 |
+| Other candidates (not alerted) | 54 | 17 | 31% | -$10.55 | -$0.20 | +$10.00 | -$5.91 | 14 |
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-20 22:05 | MEH | not alerted | stop | 2.0h | -$3.43 |
 | 2026-12-20 21:56 | MEH | alerted | stop | 0.9h | -$3.41 |
 | 2026-12-20 21:55 | ZOGE | repeat alert | time | 24.0h | +$0.49 |
 | 2026-12-20 21:45 | ETHER | alerted | stop | 1.7h | -$3.18 |
@@ -23,7 +24,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-20 21:05 | FLOKIMAS | failed safety | stop | 1.0h | -$3.36 |
 | 2026-12-20 20:55 | ODALL | alerted | time | 24.0h | +$1.07 |
 | 2026-12-20 20:55 | three | not alerted | time | 24.0h | -$2.63 |
-| 2026-12-20 20:50 | JIMMY | not alerted | time | 24.0h | -$1.40 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
