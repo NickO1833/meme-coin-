@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-21 02:50 UTC. 130 candidates logged, 49 alerted (29 distinct coins, 20 repeats)._
+_Updated 2026-12-21 02:55 UTC. 130 candidates logged, 49 alerted (29 distinct coins, 20 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
@@ -8,12 +8,13 @@ Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 33 | 16 | 48% | -$6.95 | -$0.21 | +$10.00 | -$4.61 | 11 |
 | Alerted, first alert per coin only | 17 | 8 | 47% | +$4.31 | +$0.25 | +$10.00 | -$4.61 | 7 |
-| Other candidates (not alerted) | 55 | 17 | 31% | -$13.83 | -$0.25 | +$10.00 | -$5.91 | 18 |
+| Other candidates (not alerted) | 56 | 17 | 30% | -$17.07 | -$0.30 | +$10.00 | -$5.91 | 17 |
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-21 02:55 | PEPEMAS | not alerted | stop | 6.9h | -$3.24 |
 | 2026-12-21 00:35 | Jesus | repeat alert | time | 24.0h | -$1.87 |
 | 2026-12-20 22:55 | LAMPORT | not alerted | stop | 2.9h | -$3.28 |
 | 2026-12-20 22:10 | CBUCKS | repeat alert | time | 24.0h | +$0.37 |
@@ -23,12 +24,11 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-20 21:45 | ETHER | alerted | stop | 1.7h | -$3.18 |
 | 2026-12-20 21:15 | ZOGE | not alerted | time | 24.0h | +$1.92 |
 | 2026-12-20 21:10 | INSTAR | not alerted | stop | 1.1h | -$3.43 |
-| 2026-12-20 21:05 | JIMMY | repeat alert | time | 24.0h | -$1.44 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 49 | +0% (46) | +2% (42) | -3% (35) | 49% | 1 |
+| Alerted (passed safety) | 49 | +0% (47) | +2% (42) | -3% (35) | 49% | 1 |
 | Alerted, first alert per coin only | 29 | +1% (27) | +0% (26) | -7% (20) | 45% | 1 |
 | Failed safety (not alerted) | 2 | -14% (2) | -55% (2) | +20% (1) | 100% | 0 |
 | Other candidates (not alerted) | 79 | -2% (73) | -7% (72) | -10% (57) | 40% | 6 |
@@ -38,7 +38,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 |---|---|---|---|---|---|---|
 | Score under 40 | 30 | -3% (29) | -11% (27) | -15% (21) | 29% | 2 |
 | Score 40-60 | 44 | -1% (40) | +1% (40) | +2% (31) | 52% | 4 |
-| Score 60+ | 56 | -0% (52) | -0% (49) | -9% (41) | 46% | 1 |
+| Score 60+ | 56 | -0% (53) | -0% (49) | -9% (41) | 46% | 1 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
