@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-21 07:45 UTC. 134 candidates logged, 51 alerted (31 distinct coins, 20 repeats)._
+_Updated 2026-12-21 07:48 UTC. 134 candidates logged, 51 alerted (31 distinct coins, 20 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
@@ -8,12 +8,13 @@ Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 33 | 16 | 48% | -$6.95 | -$0.21 | +$10.00 | -$4.61 | 13 |
 | Alerted, first alert per coin only | 17 | 8 | 47% | +$4.31 | +$0.25 | +$10.00 | -$4.61 | 9 |
-| Other candidates (not alerted) | 58 | 17 | 29% | -$23.81 | -$0.41 | +$10.00 | -$5.91 | 17 |
+| Other candidates (not alerted) | 59 | 17 | 29% | -$26.91 | -$0.46 | +$10.00 | -$5.91 | 16 |
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-21 07:48 | e/opt | not alerted | stop | 7.6h | -$3.09 |
 | 2026-12-21 07:05 | SAKURA  | not alerted | stop | 11.0h | -$3.67 |
 | 2026-12-21 05:00 | STEVE | not alerted | stop | 20.4h | -$3.07 |
 | 2026-12-21 02:55 | PEPEMAS | not alerted | stop | 6.9h | -$3.24 |
@@ -23,7 +24,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-20 22:05 | MEH | not alerted | stop | 2.0h | -$3.43 |
 | 2026-12-20 21:56 | MEH | alerted | stop | 0.9h | -$3.41 |
 | 2026-12-20 21:55 | ZOGE | repeat alert | time | 24.0h | +$0.49 |
-| 2026-12-20 21:45 | ETHER | alerted | stop | 1.7h | -$3.18 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
