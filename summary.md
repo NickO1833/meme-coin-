@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-21 01:55 UTC. 129 candidates logged, 49 alerted (29 distinct coins, 20 repeats)._
+_Updated 2026-12-21 02:05 UTC. 129 candidates logged, 49 alerted (29 distinct coins, 20 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
@@ -28,17 +28,17 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 49 | +1% (44) | +3% (36) | -3% (35) | 49% | 1 |
-| Alerted, first alert per coin only | 29 | +1% (26) | +2% (20) | -7% (20) | 45% | 1 |
-| Failed safety (not alerted) | 2 | -14% (2) | -9% (1) | +20% (1) | 100% | 0 |
-| Other candidates (not alerted) | 78 | -1% (72) | -6% (60) | -10% (57) | 40% | 6 |
+| Alerted (passed safety) | 49 | +0% (45) | +2% (41) | -3% (35) | 49% | 1 |
+| Alerted, first alert per coin only | 29 | +1% (27) | -0% (25) | -7% (20) | 45% | 1 |
+| Failed safety (not alerted) | 2 | -14% (2) | -55% (2) | +20% (1) | 100% | 0 |
+| Other candidates (not alerted) | 78 | -1% (72) | -7% (71) | -10% (57) | 40% | 6 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 30 | -1% (28) | -10% (22) | -15% (21) | 29% | 2 |
-| Score 40-60 | 43 | -1% (40) | +2% (33) | +2% (31) | 52% | 4 |
-| Score 60+ | 56 | -0% (50) | +1% (42) | -9% (41) | 46% | 1 |
+| Score under 40 | 30 | -1% (28) | -10% (26) | -15% (21) | 29% | 2 |
+| Score 40-60 | 43 | -1% (40) | +1% (40) | +2% (31) | 52% | 4 |
+| Score 60+ | 56 | -0% (51) | -1% (48) | -9% (41) | 46% | 1 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
