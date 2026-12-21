@@ -1,19 +1,21 @@
 # Screener results
-_Updated 2026-12-21 15:05 UTC. 143 candidates logged, 54 alerted (33 distinct coins, 21 repeats)._
+_Updated 2026-12-21 15:10 UTC. 143 candidates logged, 54 alerted (33 distinct coins, 21 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 35 | 16 | 46% | -$14.61 | -$0.42 | +$10.00 | -$4.62 | 14 |
-| Alerted, first alert per coin only | 19 | 8 | 42% | -$3.35 | -$0.18 | +$10.00 | -$4.62 | 9 |
-| Other candidates (not alerted) | 61 | 18 | 30% | -$29.51 | -$0.48 | +$10.00 | -$5.91 | 20 |
+| Alerted, all alerts | 36 | 16 | 44% | -$19.77 | -$0.55 | +$10.00 | -$5.16 | 13 |
+| Alerted, first alert per coin only | 20 | 8 | 40% | -$8.52 | -$0.43 | +$10.00 | -$5.16 | 8 |
+| Other candidates (not alerted) | 62 | 18 | 29% | -$35.19 | -$0.57 | +$10.00 | -$5.91 | 19 |
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-21 15:10 | WORK | not alerted | stop | 6.4h | -$5.68 |
+| 2026-12-21 15:10 | WORK | alerted | stop | 2.9h | -$5.16 |
 | 2026-12-21 12:55 | MISANTHROPIC | not alerted | stop | 0.2h | -$4.27 |
 | 2026-12-21 10:05 | LAURA | alerted | stop | 14.1h | -$4.62 |
 | 2026-12-21 08:00 | GOAT | not alerted | time | 24.0h | +$1.67 |
@@ -22,8 +24,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-21 07:05 | SAKURA  | not alerted | stop | 11.0h | -$3.67 |
 | 2026-12-21 05:00 | STEVE | not alerted | stop | 20.4h | -$3.07 |
 | 2026-12-21 02:55 | PEPEMAS | not alerted | stop | 6.9h | -$3.24 |
-| 2026-12-21 00:35 | Jesus | repeat alert | time | 24.0h | -$1.87 |
-| 2026-12-20 22:55 | LAMPORT | not alerted | stop | 2.9h | -$3.28 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
