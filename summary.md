@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-21 00:35 UTC. 124 candidates logged, 46 alerted (28 distinct coins, 18 repeats)._
+_Updated 2026-12-21 00:40 UTC. 125 candidates logged, 46 alerted (28 distinct coins, 18 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
@@ -8,7 +8,7 @@ Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 33 | 16 | 48% | -$6.95 | -$0.21 | +$10.00 | -$4.61 | 8 |
 | Alerted, first alert per coin only | 17 | 8 | 47% | +$4.31 | +$0.25 | +$10.00 | -$4.61 | 6 |
-| Other candidates (not alerted) | 55 | 17 | 31% | -$13.83 | -$0.25 | +$10.00 | -$5.91 | 15 |
+| Other candidates (not alerted) | 55 | 17 | 31% | -$13.83 | -$0.25 | +$10.00 | -$5.91 | 16 |
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
@@ -31,12 +31,12 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | Alerted (passed safety) | 46 | +1% (43) | +3% (36) | -3% (35) | 49% | 1 |
 | Alerted, first alert per coin only | 28 | +1% (25) | +2% (20) | -7% (20) | 45% | 1 |
 | Failed safety (not alerted) | 2 | -14% (2) | -9% (1) | +20% (1) | 100% | 0 |
-| Other candidates (not alerted) | 76 | -1% (70) | -6% (60) | -10% (57) | 40% | 6 |
+| Other candidates (not alerted) | 77 | -1% (70) | -6% (60) | -10% (57) | 40% | 6 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 28 | -1% (26) | -10% (22) | -15% (21) | 29% | 2 |
+| Score under 40 | 29 | -1% (26) | -10% (22) | -15% (21) | 29% | 2 |
 | Score 40-60 | 43 | -1% (40) | +2% (33) | +2% (31) | 52% | 4 |
 | Score 60+ | 53 | +0% (49) | +1% (42) | -9% (41) | 46% | 1 |
 
@@ -71,7 +71,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
-| DexScreener lists | 103 | 39 | 93 | -7% | -4% | 44% |
+| DexScreener lists | 104 | 39 | 93 | -7% | -4% | 44% |
 | GeckoTerminal trending only | 21 | 7 | 0 | - | - | - |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
