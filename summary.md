@@ -1,19 +1,20 @@
 # Screener results
-_Updated 2026-12-21 17:25 UTC. 148 candidates logged, 55 alerted (34 distinct coins, 21 repeats)._
+_Updated 2026-12-21 17:30 UTC. 148 candidates logged, 55 alerted (34 distinct coins, 21 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 37 | 16 | 43% | -$22.85 | -$0.62 | +$10.00 | -$5.16 | 13 |
-| Alerted, first alert per coin only | 21 | 8 | 38% | -$11.59 | -$0.55 | +$10.00 | -$5.16 | 8 |
+| Alerted, all alerts | 38 | 16 | 42% | -$25.91 | -$0.68 | +$10.00 | -$5.16 | 12 |
+| Alerted, first alert per coin only | 22 | 8 | 36% | -$14.65 | -$0.67 | +$10.00 | -$5.16 | 7 |
 | Other candidates (not alerted) | 64 | 18 | 28% | -$42.62 | -$0.67 | +$10.00 | -$5.91 | 21 |
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-21 17:30 | SKYAI | alerted | stop | 21.5h | -$3.07 |
 | 2026-12-21 17:25 | Pnut  | alerted | stop | 21.4h | -$3.07 |
 | 2026-12-21 17:00 | SPEPE | not alerted | stop | 1.2h | -$3.82 |
 | 2026-12-21 16:20 | GLUG | not alerted | stop | 0.3h | -$3.61 |
@@ -23,7 +24,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-21 10:05 | LAURA | alerted | stop | 14.1h | -$4.62 |
 | 2026-12-21 08:00 | GOAT | not alerted | time | 24.0h | +$1.67 |
 | 2026-12-21 07:55 | INSTAR | alerted | stop | 3.7h | -$3.05 |
-| 2026-12-21 07:48 | e/opt | not alerted | stop | 7.6h | -$3.09 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
