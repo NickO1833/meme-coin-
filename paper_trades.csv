@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-21 00:35,2026-12-20 00:35,Jesus,solana,repeat alert,0.0001617,time,0.0001315,24.0,-1.87,no,https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby
 2026-12-20 22:55,2026-12-20 20:02,LAMPORT,solana,not alerted,0.0008659,stop,0.0005815,2.9,-3.28,no,https://dexscreener.com/solana/2zjpqenytuge237cs9x5fhprxhpauc6dbx5jlv5fqyv7
 2026-12-20 22:10,2026-12-19 22:10,CBUCKS,solana,repeat alert,0.002901,time,0.003009,24.0,0.37,yes,https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb
 2026-12-20 22:05,2026-12-20 20:02,MEH,ethereum,not alerted,0.004107,stop,0.002698,2.0,-3.43,no,https://dexscreener.com/ethereum/0xfe2bcf62896f50c30b1aaff71262cb102b4c5d08354d3181fc1d68874f51324a
