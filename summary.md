@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-21 12:50 UTC. 141 candidates logged, 53 alerted (32 distinct coins, 21 repeats)._
+_Updated 2026-12-21 12:55 UTC. 141 candidates logged, 53 alerted (32 distinct coins, 21 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
@@ -8,12 +8,13 @@ Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 35 | 16 | 46% | -$14.61 | -$0.42 | +$10.00 | -$4.62 | 13 |
 | Alerted, first alert per coin only | 19 | 8 | 42% | -$3.35 | -$0.18 | +$10.00 | -$4.62 | 8 |
-| Other candidates (not alerted) | 60 | 18 | 30% | -$25.24 | -$0.42 | +$10.00 | -$5.91 | 20 |
+| Other candidates (not alerted) | 61 | 18 | 30% | -$29.51 | -$0.48 | +$10.00 | -$5.91 | 19 |
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-21 12:55 | MISANTHROPIC | not alerted | stop | 0.2h | -$4.27 |
 | 2026-12-21 10:05 | LAURA | alerted | stop | 14.1h | -$4.62 |
 | 2026-12-21 08:00 | GOAT | not alerted | time | 24.0h | +$1.67 |
 | 2026-12-21 07:55 | INSTAR | alerted | stop | 3.7h | -$3.05 |
@@ -23,7 +24,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-21 02:55 | PEPEMAS | not alerted | stop | 6.9h | -$3.24 |
 | 2026-12-21 00:35 | Jesus | repeat alert | time | 24.0h | -$1.87 |
 | 2026-12-20 22:55 | LAMPORT | not alerted | stop | 2.9h | -$3.28 |
-| 2026-12-20 22:10 | CBUCKS | repeat alert | time | 24.0h | +$0.37 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
