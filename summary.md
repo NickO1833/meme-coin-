@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-21 06:15 UTC. 133 candidates logged, 51 alerted (31 distinct coins, 20 repeats)._
+_Updated 2026-12-21 06:20 UTC. 133 candidates logged, 51 alerted (31 distinct coins, 20 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
@@ -28,17 +28,17 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 51 | +0% (49) | +1% (45) | -3% (35) | 49% | 1 |
-| Alerted, first alert per coin only | 31 | +0% (29) | -0% (27) | -7% (20) | 45% | 1 |
+| Alerted (passed safety) | 51 | +0% (49) | +0% (46) | -3% (35) | 49% | 1 |
+| Alerted, first alert per coin only | 31 | +0% (29) | -1% (28) | -7% (20) | 45% | 1 |
 | Failed safety (not alerted) | 2 | -14% (2) | -55% (2) | +20% (1) | 100% | 0 |
-| Other candidates (not alerted) | 80 | -1% (75) | -7% (75) | -10% (57) | 40% | 6 |
+| Other candidates (not alerted) | 80 | -1% (75) | -7% (76) | -10% (57) | 40% | 6 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 30 | -3% (29) | -11% (27) | -15% (21) | 29% | 2 |
+| Score under 40 | 30 | -3% (29) | -11% (28) | -15% (21) | 29% | 2 |
 | Score 40-60 | 45 | -1% (42) | +1% (43) | +2% (31) | 52% | 4 |
-| Score 60+ | 58 | -0% (55) | -1% (52) | -9% (41) | 46% | 1 |
+| Score 60+ | 58 | -0% (55) | -1% (53) | -9% (41) | 46% | 1 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
