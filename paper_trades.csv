@@ -1,4 +1,11 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-21 20:02,2026-12-20 20:02,USELESS,solana,alerted,0.1333,time,0.1181,24.0,-1.14,no,https://dexscreener.com/solana/q2sphpduwfmg7m7wwrqklrn619caucfrsmhvjffodsp
+2026-12-21 20:02,2026-12-20 20:02,TWO,solana,not alerted,0.002162,time,0.001979,24.0,-0.85,no,https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo
+2026-12-21 20:02,2026-12-20 20:02,O,bsc,not alerted,0.4254,time,0.3501,24.0,-1.77,no,https://dexscreener.com/bsc/0x1a9b68ca1dcacb106c4b853e2d9c915f0cfe2e56
+2026-12-21 20:02,2026-12-20 20:02,AgenC,solana,not alerted,0.003322,time,0.002519,24.0,-2.42,no,https://dexscreener.com/solana/bumh6yebpbvah4by4otgjuvzq9cvh6dqpgrzvxfdmwc1
+2026-12-21 20:02,2026-12-20 20:02,JOB,solana,not alerted,0.001331,time,0.001306,24.0,-0.19,no,https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8
+2026-12-21 20:02,2026-12-20 20:02,jellyjelly,solana,not alerted,0.02315,time,0.02318,24.0,0.01,yes,https://dexscreener.com/solana/3bc2e2rxcfvf9op22lvbansvwos2t98q6ercroayqydq
+2026-12-21 20:02,2026-12-20 20:02,Punch,solana,not alerted,0.0009041,time,0.0007603,24.0,-1.59,no,https://dexscreener.com/solana/a6khmifzn9am7vkbtvp4fzny9bco2jp63r9dphaw1vrq
 2026-12-21 17:30,2026-12-20 20:02,SKYAI,bsc,alerted,0.1115,stop,0.07731,21.5,-3.07,no,https://dexscreener.com/bsc/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5
 2026-12-21 17:25,2026-12-20 20:02,Pnut ,solana,alerted,0.007888,stop,0.005466,21.4,-3.07,no,https://dexscreener.com/solana/4azrpnefcj7iw28rju5auyeqhycvdcnm8cswyl51ay9i
 2026-12-21 17:00,2026-12-21 15:45,SPEPE,solana,not alerted,0.0006049,stop,0.0003736,1.2,-3.82,no,https://dexscreener.com/solana/8nn5gztdtkvkqjpaupa6m1qso561ir1perkye9guxtbv
