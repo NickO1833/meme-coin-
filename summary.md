@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-21 16:55 UTC. 147 candidates logged, 55 alerted (34 distinct coins, 21 repeats)._
+_Updated 2026-12-21 17:00 UTC. 147 candidates logged, 55 alerted (34 distinct coins, 21 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
@@ -8,12 +8,13 @@ Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 36 | 16 | 44% | -$19.77 | -$0.55 | +$10.00 | -$5.16 | 14 |
 | Alerted, first alert per coin only | 20 | 8 | 40% | -$8.52 | -$0.43 | +$10.00 | -$5.16 | 9 |
-| Other candidates (not alerted) | 63 | 18 | 29% | -$38.80 | -$0.62 | +$10.00 | -$5.91 | 21 |
+| Other candidates (not alerted) | 64 | 18 | 28% | -$42.62 | -$0.67 | +$10.00 | -$5.91 | 20 |
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-21 17:00 | SPEPE | not alerted | stop | 1.2h | -$3.82 |
 | 2026-12-21 16:20 | GLUG | not alerted | stop | 0.3h | -$3.61 |
 | 2026-12-21 15:10 | WORK | not alerted | stop | 6.4h | -$5.68 |
 | 2026-12-21 15:10 | WORK | alerted | stop | 2.9h | -$5.16 |
@@ -23,7 +24,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-21 07:55 | INSTAR | alerted | stop | 3.7h | -$3.05 |
 | 2026-12-21 07:48 | e/opt | not alerted | stop | 7.6h | -$3.09 |
 | 2026-12-21 07:05 | SAKURA  | not alerted | stop | 11.0h | -$3.67 |
-| 2026-12-21 05:00 | STEVE | not alerted | stop | 20.4h | -$3.07 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
