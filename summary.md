@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-22 04:50 UTC. 182 candidates logged, 68 alerted (40 distinct coins, 28 repeats)._
+_Updated 2026-12-22 04:55 UTC. 182 candidates logged, 68 alerted (40 distinct coins, 28 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -30,7 +30,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 68 | +0% (66) | -2% (59) | -11% (51) | 37% | 3 |
+| Alerted (passed safety) | 68 | +0% (66) | -2% (61) | -11% (51) | 37% | 3 |
 | Alerted, first alert per coin only | 40 | +1% (38) | -3% (36) | -14% (31) | 29% | 3 |
 | Failed safety (not alerted) | 2 | -14% (2) | -55% (2) | -40% (2) | 50% | 1 |
 | Other candidates (not alerted) | 112 | -1% (106) | -6% (103) | -13% (80) | 34% | 9 |
@@ -40,7 +40,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 |---|---|---|---|---|---|---|
 | Score under 40 | 48 | -2% (46) | -11% (43) | -16% (30) | 27% | 3 |
 | Score 40-60 | 57 | -1% (54) | +1% (54) | -7% (45) | 40% | 6 |
-| Score 60+ | 77 | -0% (74) | -2% (67) | -12% (58) | 36% | 4 |
+| Score 60+ | 77 | -0% (74) | -2% (69) | -12% (58) | 36% | 4 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
