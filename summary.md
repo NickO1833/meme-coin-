@@ -1,21 +1,22 @@
 # Screener results
-_Updated 2026-12-22 15:50 UTC. 194 candidates logged, 75 alerted (44 distinct coins, 31 repeats)._
+_Updated 2026-12-22 15:50 UTC. 195 candidates logged, 75 alerted (44 distinct coins, 31 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 53 | 17 | 32% | -$50.29 | -$0.95 | +$15.00 | -$5.16 | 17 |
-| Alerted, first alert per coin only | 32 | 7 | 22% | -$41.10 | -$1.28 | +$15.00 | -$5.16 | 7 |
-| Other candidates (not alerted) | 91 | 22 | 24% | -$79.70 | -$0.88 | +$15.00 | -$5.91 | 20 |
+| Alerted, all alerts | 54 | 17 | 31% | -$53.34 | -$0.99 | +$15.00 | -$5.16 | 16 |
+| Alerted, first alert per coin only | 33 | 7 | 21% | -$44.14 | -$1.34 | +$15.00 | -$5.16 | 6 |
+| Other candidates (not alerted) | 91 | 22 | 24% | -$79.70 | -$0.88 | +$15.00 | -$5.91 | 21 |
 
-Check against the old sell point (+$10): on the 144 trades that are closed under both rules, the current rule made -$129.99 and the old one -$113.41.
+Check against the old sell point (+$10): on the 145 trades that are closed under both rules, the current rule made -$133.03 and the old one -$116.45.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-22 15:50 | testicle | alerted | stop | 18.1h | -$3.04 |
 | 2026-12-22 15:45 | Cheese | alerted | stop | 5.0h | -$3.02 |
 | 2026-12-22 15:40 | LEWT | not alerted | time | 24.0h | +$2.87 |
 | 2026-12-22 15:30 | fomo | not alerted | stop | 2.0h | -$4.40 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-22 13:40 | QRL | not alerted | time | 24.0h | -$1.33 |
 | 2026-12-22 13:15 | CLAUDIA | alerted | time | 24.0h | -$0.67 |
 | 2026-12-22 10:45 | SANTADOGE | alerted | stop | 0.5h | -$3.80 |
-| 2026-12-22 10:35 | BOB | not alerted | time | 24.0h | -$0.59 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
@@ -33,13 +33,13 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | Alerted (passed safety) | 75 | -0% (73) | -2% (70) | -11% (54) | 37% | 4 |
 | Alerted, first alert per coin only | 44 | +0% (42) | -3% (41) | -14% (33) | 27% | 4 |
 | Failed safety (not alerted) | 3 | +2% (3) | -55% (2) | -40% (2) | 50% | 1 |
-| Other candidates (not alerted) | 116 | -1% (111) | -5% (112) | -13% (89) | 31% | 12 |
+| Other candidates (not alerted) | 117 | -1% (111) | -5% (112) | -13% (89) | 31% | 12 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Score under 40 | 49 | -2% (48) | -8% (48) | -19% (34) | 24% | 6 |
-| Score 40-60 | 59 | -0% (56) | +1% (57) | -6% (49) | 37% | 6 |
+| Score 40-60 | 60 | -0% (56) | +1% (57) | -6% (49) | 37% | 6 |
 | Score 60+ | 86 | -0% (83) | -3% (79) | -11% (62) | 37% | 5 |
 
 ## 3. Price path and paper exit rules
@@ -73,7 +73,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
-| DexScreener lists | 130 | 50 | 112 | -9% | -7% | 42% |
+| DexScreener lists | 131 | 50 | 112 | -9% | -7% | 42% |
 | GeckoTerminal trending only | 64 | 25 | 33 | -18% | -39% | 6% |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
