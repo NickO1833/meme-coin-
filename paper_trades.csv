@@ -1,4 +1,6 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-22 22:52,2026-12-21 22:52,ZOGE,solana,repeat alert,0.0008874,time,0.001076,24.0,2.13,yes,https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
+2026-12-22 22:50,2026-12-21 22:50,CBUCKS,solana,repeat alert,0.002584,time,0.003103,24.0,2.01,yes,https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb
 2026-12-22 22:45,2026-12-21 22:45,USELESS,solana,repeat alert,0.1176,time,0.1151,24.0,-0.21,no,https://dexscreener.com/solana/q2sphpduwfmg7m7wwrqklrn619caucfrsmhvjffodsp
 2026-12-22 22:45,2026-12-21 22:45,CBUCKS,solana,not alerted,0.002585,time,0.003062,24.0,1.85,yes,https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb
 2026-12-22 22:35,2026-12-21 22:35,ZOGE,solana,not alerted,0.0008678,time,0.001149,24.0,3.24,yes,https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
