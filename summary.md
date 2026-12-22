@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-22 02:50 UTC. 179 candidates logged, 67 alerted (39 distinct coins, 28 repeats)._
+_Updated 2026-12-22 02:55 UTC. 179 candidates logged, 67 alerted (39 distinct coins, 28 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -30,7 +30,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 67 | +0% (62) | -1% (57) | -11% (49) | 39% | 3 |
+| Alerted (passed safety) | 67 | +0% (63) | -1% (57) | -11% (49) | 39% | 3 |
 | Alerted, first alert per coin only | 39 | +1% (36) | -2% (35) | -12% (29) | 31% | 3 |
 | Failed safety (not alerted) | 2 | -14% (2) | -55% (2) | -40% (2) | 50% | 1 |
 | Other candidates (not alerted) | 110 | -1% (104) | -6% (98) | -14% (79) | 33% | 9 |
@@ -40,7 +40,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 |---|---|---|---|---|---|---|
 | Score under 40 | 47 | -2% (46) | -11% (40) | -16% (30) | 27% | 3 |
 | Score 40-60 | 56 | -0% (53) | +2% (52) | -8% (44) | 39% | 6 |
-| Score 60+ | 76 | -0% (69) | -2% (65) | -11% (56) | 38% | 4 |
+| Score 60+ | 76 | -0% (70) | -2% (65) | -11% (56) | 38% | 4 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
