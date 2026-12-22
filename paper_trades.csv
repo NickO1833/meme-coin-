@@ -1,4 +1,6 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-22 15:45,2026-12-22 10:45,Cheese,solana,alerted,0.0007949,stop,0.0005548,5.0,-3.02,no,https://dexscreener.com/solana/9zqxp6khtp1382ccowmrrup1fiuuen5qqp6sxw51zq5a
+2026-12-22 15:40,2026-12-21 15:40,LEWT,ink,not alerted,0.00004632,time,5.962e-05,24.0,2.87,yes,https://dexscreener.com/ink/0x0608489ebf0bdc82c78120b78622101003a4f88692f246010d9f11b9c217ce8d
 2026-12-22 15:30,2026-12-22 13:30,fomo,solana,not alerted,0.0004145,stop,0.0002323,2.0,-4.40,no,https://dexscreener.com/solana/4ztyvjj88zk6g96zstmprabkgczechx4dxrheejzxg16
 2026-12-22 15:06,2026-12-21 23:15,Rings,solana,not alerted,0.004470,stop,0.003117,15.9,-3.03,no,https://dexscreener.com/solana/8fsuyvnty4r5fzuksjzkexlq2tx96k3updyrvw5xwj9t
 2026-12-22 14:45,2026-12-21 23:30,Rings,solana,alerted,0.004715,stop,0.003208,15.3,-3.20,no,https://dexscreener.com/solana/8fsuyvnty4r5fzuksjzkexlq2tx96k3updyrvw5xwj9t
