@@ -1,13 +1,13 @@
 # Screener results
-_Updated 2026-12-22 10:45 UTC. 189 candidates logged, 73 alerted (43 distinct coins, 30 repeats)._
+_Updated 2026-12-22 10:50 UTC. 190 candidates logged, 74 alerted (44 distinct coins, 30 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 50 | 17 | 34% | -$43.41 | -$0.87 | +$15.00 | -$5.16 | 18 |
-| Alerted, first alert per coin only | 29 | 7 | 24% | -$34.21 | -$1.18 | +$15.00 | -$5.16 | 9 |
+| Alerted, all alerts | 50 | 17 | 34% | -$43.41 | -$0.87 | +$15.00 | -$5.16 | 19 |
+| Alerted, first alert per coin only | 29 | 7 | 24% | -$34.21 | -$1.18 | +$15.00 | -$5.16 | 10 |
 | Other candidates (not alerted) | 86 | 21 | 24% | -$70.77 | -$0.82 | +$15.00 | -$5.91 | 22 |
 
 Check against the old sell point (+$10): on the 136 trades that are closed under both rules, the current rule made -$114.18 and the old one -$97.60.
@@ -30,8 +30,8 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 73 | +0% (68) | -2% (68) | -11% (52) | 38% | 3 |
-| Alerted, first alert per coin only | 43 | +0% (39) | -3% (40) | -14% (31) | 29% | 3 |
+| Alerted (passed safety) | 74 | +0% (68) | -2% (68) | -11% (52) | 38% | 3 |
+| Alerted, first alert per coin only | 44 | +0% (39) | -3% (40) | -14% (31) | 29% | 3 |
 | Failed safety (not alerted) | 3 | -14% (2) | -55% (2) | -40% (2) | 50% | 1 |
 | Other candidates (not alerted) | 113 | -1% (107) | -5% (112) | -12% (85) | 32% | 10 |
 
@@ -40,7 +40,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 |---|---|---|---|---|---|---|
 | Score under 40 | 48 | -2% (47) | -8% (48) | -18% (32) | 25% | 4 |
 | Score 40-60 | 58 | -1% (54) | +1% (57) | -6% (48) | 38% | 6 |
-| Score 60+ | 83 | -0% (76) | -3% (77) | -11% (59) | 37% | 4 |
+| Score 60+ | 84 | -0% (76) | -3% (77) | -11% (59) | 37% | 4 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
@@ -74,10 +74,10 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
 | DexScreener lists | 128 | 50 | 108 | -8% | -5% | 43% |
-| GeckoTerminal trending only | 61 | 23 | 31 | -18% | -38% | 6% |
+| GeckoTerminal trending only | 62 | 24 | 31 | -18% | -38% | 6% |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
 ## Safety check coverage
-Of 83 high-scoring tokens checked: 73 passed, 3 failed, 7 could not be checked (API down, unsupported chain, or token too new). A big 'could not be checked' share means those tokens are being skipped, not approved.
+Of 84 high-scoring tokens checked: 74 passed, 3 failed, 7 could not be checked (API down, unsupported chain, or token too new). A big 'could not be checked' share means those tokens are being skipped, not approved.
 
 **How to read this:** you need well over 30-50 measured rows per group before it means much. Compare medians and the 'lost 80%+' column; a mean can be driven by one freak winner. Alerted coins only prove anything if they beat 'Other candidates' and the score buckets rise from low to high. Returns ignore slippage, fees and your reaction delay, so real results will be worse. A coin alerted again a day or more later is a repeat, not a new independent result, so lean on the 'first alert per coin' rows.
