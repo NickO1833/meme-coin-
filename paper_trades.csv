@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-22 09:00,2026-12-21 09:00,CLAUDIA,solana,not alerted,0.009920,time,0.009604,24.0,-0.32,no,https://dexscreener.com/solana/fe7bpdycs74gqicuf14hwgumtopkv1d9mdyvx5btohfr
 2026-12-22 08:05,2026-12-21 23:15,BANTHROPIC,solana,not alerted,0.001301,stop,0.000797,8.8,-3.87,no,https://dexscreener.com/solana/h6r7sciasx8j79avcy3slk7pnwvjnsn889qzhvoqupqt
 2026-12-22 07:30,2026-12-21 07:30,Surplus,base,not alerted,0.0002360,time,0.0002212,24.0,-0.63,no,https://dexscreener.com/base/0x1af8ef710841b8d18637e3e61b1b0bdda8480c472b7d58bacc7564b48c04e19c
 2026-12-22 05:00,2026-12-22 00:45,Cheese,solana,not alerted,0.0008960,stop,0.0005844,4.3,-3.48,no,https://dexscreener.com/solana/9zqxp6khtp1382ccowmrrup1fiuuen5qqp6sxw51zq5a
