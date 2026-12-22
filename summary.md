@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-22 23:27 UTC. 221 candidates logged, 84 alerted (47 distinct coins, 37 repeats)._
+_Updated 2026-12-22 23:30 UTC. 221 candidates logged, 84 alerted (47 distinct coins, 37 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 62 | 19 | 31% | -$62.08 | -$1.00 | +$15.00 | -$5.16 | 17 |
 | Alerted, first alert per coin only | 35 | 7 | 20% | -$48.11 | -$1.37 | +$15.00 | -$5.16 | 7 |
-| Other candidates (not alerted) | 109 | 28 | 26% | -$93.85 | -$0.86 | +$15.00 | -$7.35 | 20 |
+| Other candidates (not alerted) | 110 | 28 | 25% | -$97.77 | -$0.89 | +$15.00 | -$7.35 | 19 |
 
-Check against the old sell point (+$10): on the 171 trades that are closed under both rules, the current rule made -$155.93 and the old one -$127.00.
+Check against the old sell point (+$10): on the 172 trades that are closed under both rules, the current rule made -$159.85 and the old one -$130.92.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-22 23:30 | OBLIT | not alerted | stop | 7.3h | -$3.92 |
 | 2026-12-22 22:52 | ZOGE | repeat alert | time | 24.0h | +$2.13 |
 | 2026-12-22 22:50 | CBUCKS | repeat alert | time | 24.0h | +$2.01 |
 | 2026-12-22 22:45 | USELESS | repeat alert | time | 24.0h | -$0.21 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-22 21:15 | USELESS | not alerted | time | 24.0h | -$0.02 |
 | 2026-12-22 21:00 | SWEENY | not alerted | stop | 4.3h | -$7.35 |
 | 2026-12-22 20:50 | INSTAR | not alerted | stop | 16.3h | -$3.07 |
-| 2026-12-22 20:30 | RATTLE | not alerted | stop | 2.7h | -$3.13 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
