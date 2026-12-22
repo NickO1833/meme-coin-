@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-22 00:40 UTC. 172 candidates logged, 64 alerted (38 distinct coins, 26 repeats)._
+_Updated 2026-12-22 00:45 UTC. 172 candidates logged, 64 alerted (38 distinct coins, 26 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
@@ -31,13 +31,13 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | Alerted (passed safety) | 64 | +0% (61) | -1% (55) | -11% (46) | 39% | 3 |
 | Alerted, first alert per coin only | 38 | +0% (35) | -2% (34) | -12% (28) | 32% | 3 |
 | Failed safety (not alerted) | 2 | -14% (2) | -55% (2) | -40% (2) | 50% | 1 |
-| Other candidates (not alerted) | 106 | -1% (100) | -6% (91) | -14% (77) | 34% | 9 |
+| Other candidates (not alerted) | 106 | -1% (101) | -6% (91) | -14% (77) | 34% | 9 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Score under 40 | 44 | -2% (43) | -11% (35) | -16% (29) | 28% | 3 |
-| Score 40-60 | 56 | -1% (52) | +2% (50) | -8% (43) | 40% | 6 |
+| Score 40-60 | 56 | -0% (53) | +2% (50) | -8% (43) | 40% | 6 |
 | Score 60+ | 72 | -0% (68) | -2% (63) | -11% (53) | 38% | 4 |
 
 ## 3. Price path and paper exit rules
