@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-22 15:45 UTC. 194 candidates logged, 75 alerted (44 distinct coins, 31 repeats)._
+_Updated 2026-12-22 15:50 UTC. 194 candidates logged, 75 alerted (44 distinct coins, 31 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -33,12 +33,12 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | Alerted (passed safety) | 75 | -0% (73) | -2% (70) | -11% (54) | 37% | 4 |
 | Alerted, first alert per coin only | 44 | +0% (42) | -3% (41) | -14% (33) | 27% | 4 |
 | Failed safety (not alerted) | 3 | +2% (3) | -55% (2) | -40% (2) | 50% | 1 |
-| Other candidates (not alerted) | 116 | -1% (111) | -5% (112) | -12% (88) | 32% | 11 |
+| Other candidates (not alerted) | 116 | -1% (111) | -5% (112) | -13% (89) | 31% | 12 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 49 | -2% (48) | -8% (48) | -18% (33) | 24% | 5 |
+| Score under 40 | 49 | -2% (48) | -8% (48) | -19% (34) | 24% | 6 |
 | Score 40-60 | 59 | -0% (56) | +1% (57) | -6% (49) | 37% | 6 |
 | Score 60+ | 86 | -0% (83) | -3% (79) | -11% (62) | 37% | 5 |
 
@@ -49,7 +49,7 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 |---|---|---|---|---|---|---|---|
 | Alerted (passed safety) | 49 | +16% | -21% | 12% | 4% | 31% | 12% |
 | Alerted, first alert per coin only | 28 | +17% | -20% | 18% | 7% | 43% | 21% |
-| Other candidates (not alerted) | 80 | +21% | -25% | 25% | 11% | 36% | 25% |
+| Other candidates (not alerted) | 81 | +21% | -25% | 25% | 11% | 37% | 26% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
 |---|---|---|---|---|---|
@@ -61,10 +61,10 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Alerted, first alert per coin only | Stop at -30% | 28 | -13% | -11% | -52% |
 | Alerted, first alert per coin only | Take profit at +100% | 28 | -13% | -19% | -100% |
 | Alerted, first alert per coin only | Stop -30% + take profit +100% | 28 | -13% | -8% | -52% |
-| Other candidates (not alerted) | Hold 24h | 80 | -13% | -13% | -100% |
-| Other candidates (not alerted) | Stop at -30% | 80 | -15% | -7% | -59% |
-| Other candidates (not alerted) | Take profit at +100% | 80 | -11% | -8% | -100% |
-| Other candidates (not alerted) | Stop -30% + take profit +100% | 80 | -14% | -6% | -59% |
+| Other candidates (not alerted) | Hold 24h | 81 | -14% | -14% | -100% |
+| Other candidates (not alerted) | Stop at -30% | 81 | -16% | -8% | -59% |
+| Other candidates (not alerted) | Take profit at +100% | 81 | -12% | -9% | -100% |
+| Other candidates (not alerted) | Stop -30% + take profit +100% | 81 | -14% | -6% | -59% |
 
 Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are missed. Peaks are understated and a stop can be jumped over, so these results lean optimistic. Stops fill at the price first seen beyond the line, not at the line; take-profits fill at exactly +100%. Costs and slippage are ignored.
 
@@ -73,7 +73,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
-| DexScreener lists | 130 | 50 | 111 | -9% | -6% | 42% |
+| DexScreener lists | 130 | 50 | 112 | -9% | -7% | 42% |
 | GeckoTerminal trending only | 64 | 25 | 33 | -18% | -39% | 6% |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
