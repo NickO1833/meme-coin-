@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-22 17:40 UTC. 200 candidates logged, 77 alerted (45 distinct coins, 32 repeats)._
+_Updated 2026-12-22 17:45 UTC. 200 candidates logged, 77 alerted (45 distinct coins, 32 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 57 | 17 | 30% | -$60.09 | -$1.05 | +$15.00 | -$5.16 | 15 |
 | Alerted, first alert per coin only | 34 | 7 | 21% | -$44.68 | -$1.31 | +$15.00 | -$5.16 | 6 |
-| Other candidates (not alerted) | 93 | 23 | 25% | -$84.24 | -$0.91 | +$15.00 | -$5.91 | 22 |
+| Other candidates (not alerted) | 94 | 23 | 24% | -$88.26 | -$0.94 | +$15.00 | -$5.91 | 21 |
 
-Check against the old sell point (+$10): on the 150 trades that are closed under both rules, the current rule made -$144.33 and the old one -$127.75.
+Check against the old sell point (+$10): on the 151 trades that are closed under both rules, the current rule made -$148.35 and the old one -$131.77.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-22 17:45 | INKU | not alerted | stop | 18.1h | -$4.02 |
 | 2026-12-22 17:00 | testicle | not alerted | time | 24.0h | +$0.72 |
 | 2026-12-22 16:40 | GOAT | repeat alert | stop | 6.0h | -$3.13 |
 | 2026-12-22 16:35 | SPILLY | not alerted | stop | 0.7h | -$5.26 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-22 15:45 | Cheese | alerted | stop | 5.0h | -$3.02 |
 | 2026-12-22 15:40 | LEWT | not alerted | time | 24.0h | +$2.87 |
 | 2026-12-22 15:30 | fomo | not alerted | stop | 2.0h | -$4.40 |
-| 2026-12-22 15:06 | Rings | not alerted | stop | 15.9h | -$3.03 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
