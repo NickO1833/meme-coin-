@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-22 00:00 UTC. 172 candidates logged, 64 alerted (38 distinct coins, 26 repeats)._
+_Updated 2026-12-22 00:05 UTC. 172 candidates logged, 64 alerted (38 distinct coins, 26 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
