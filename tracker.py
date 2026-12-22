@@ -24,7 +24,7 @@ Honesty notes:
   * A token DexScreener no longer lists at a checkpoint is recorded as 0 (gone/rugged).
   * Returns ignore slippage, fees and your reaction delay. On thin meme coins those are real,
     so treat these numbers as an upper bound.
-  * Peak/low and the first-time-crossed markers (+50%, +100%, -30%, -50%) come from price samples
+  * Peak/low and the first-time-crossed markers (+50%, +100%, +150%, -30%, -50%) come from price samples
     taken only when a scan runs. Moves between scans are invisible: peaks are understated and a
     stop can be jumped over, so the paper exit-rule results lean optimistic. Rows logged before
     this tracking existed have no path data and are left out of those tables.
@@ -41,21 +41,28 @@ SUMMARY = "summary.md"
 FIELDS = ["ts", "chain", "address", "symbol", "score", "alerted", "safety", "safety_notes",
           "entry_price", "liq_usd", "fdv_usd", "chg_1h", "chg_6h", "chg_24h",
           "buy_sell_1h", "vol_accel", "age_h", "p1h", "p6h", "p24h",
-          "peak_price", "low_price", "t_up50", "t_up100", "t_dn30", "t_dn50", "source", "url"]
+          "peak_price", "low_price", "t_up50", "t_up100", "t_up150", "t_dn30", "t_dn50", "source", "url"]
 HORIZONS = [("p1h", 3600), ("p6h", 6 * 3600), ("p24h", 24 * 3600)]
 TRACK_S = 24 * 3600  # how long each row's price path is sampled
 # First sample at or beyond each threshold (vs entry price) is stored as "unix_ts@price".
-HITS = [("t_up50", 1.5), ("t_up100", 2.0), ("t_dn30", 0.7), ("t_dn50", 0.5)]
+HITS = [("t_up50", 1.5), ("t_up100", 2.0), ("t_up150", 2.5), ("t_dn30", 0.7), ("t_dn50", 0.5)]
 RULES = [("hold", "Hold 24h"), ("stop", "Stop at -30%"), ("target", "Take profit at +100%"),
          ("both", "Stop -30% + take profit +100%")]
 PT_STAKE = 10.0  # dollars put on every paper trade
+PT_TARGET_PROFIT = 15.0  # a paper trade is sold as soon as it is up this many dollars (was 10 before Dec 21)
+PT_OLD_TARGET_PROFIT = 10.0  # the previous sell point; only used for the comparison line in the summary
+# Sell point (dollars of profit on PT_STAKE) -> the first-crossing marker column that records it.
+TARGET_MARKERS = {10.0: "t_up100", 15.0: "t_up150"}
 PAPER_LOG = "paper_trades.csv"
 PAPER_FIELDS = ["closed_utc", "opened_utc", "coin", "chain", "group", "entry_price", "exit",
                 "exit_price", "hours_held", "pnl_usd", "profit", "url"]
-PT_RULE = (f"Rule, fixed in advance: buy ${PT_STAKE:.0f} of the coin at the price when it is logged. "
-           "Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the "
-           "price seen on the scan that caught it), or after 24 hours at that price, whichever comes "
-           "first. A win is any trade that ends above $0. No fees or slippage.")
+PT_RULE = (f"Rule: buy ${PT_STAKE:.0f} of the coin at the price when it is logged. Sell it all as soon as "
+           f"the trade is up ${PT_TARGET_PROFIT:.0f} (the coin's price is {1 + PT_TARGET_PROFIT / PT_STAKE:g}x "
+           f"what you paid, counted at exactly +${PT_TARGET_PROFIT:.0f}), or if it has fallen 30% (counted at "
+           "the price seen on the scan that caught it), or after 24 hours at that price, whichever comes "
+           "first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point "
+           f"was moved from +${PT_OLD_TARGET_PROFIT:.0f} (price doubled) to +${PT_TARGET_PROFIT:.0f}; every "
+           "trade, old ones included, is scored under the current rule.")
 DEDUPE_S = 24 * 3600
 
 
@@ -114,7 +121,7 @@ def _row(entry, now):
         "age_h": round((now * 1000 - created) / 3.6e6, 1) if created else "",
         "p1h": "", "p6h": "", "p24h": "",
         "peak_price": start, "low_price": start,
-        "t_up50": "", "t_up100": "", "t_dn30": "", "t_dn50": "",
+        "t_up50": "", "t_up100": "", "t_up150": "", "t_dn30": "", "t_dn50": "",
         "source": entry.get("source", "dex"),
         "url": p.get("url", ""),
     }
@@ -301,8 +308,28 @@ def _table(groups):
     return lines
 
 
-def _paper_trade(r, now):
+def _target_hit(r, profit, entry):
+    """(timestamp, price) of the first sample that put a trade up `profit` dollars, or None.
+    Rows whose peak was recorded before the +150% marker existed kept only the peak price, not
+    when it happened. For those the crossing cannot have come before the +100% sample, so it is
+    placed there; a stop that came earlier than that sample still wins."""
+    col = TARGET_MARKERS[profit]
+    hit = _hit(r, col)
+    if hit or col == "t_up100":
+        return hit
+    try:
+        peak = float(r["peak_price"])
+    except (ValueError, TypeError, KeyError):
+        return None
+    up100 = _hit(r, "t_up100")
+    if up100 and peak >= entry * (1 + profit / PT_STAKE):
+        return up100[0], peak
+    return None
+
+
+def _paper_trade(r, now, profit=PT_TARGET_PROFIT):
     """The fixed-rule paper trade for one path-tracked row, or None if the row has no path data.
+    `profit` is the sell point in dollars on PT_STAKE (the current rule unless told otherwise).
     {"status": "open"} until an exit happens, {"status": "n/a"} if the 24h price was missed, else
     {"status": "closed", reason, exit_ts, exit_price, pnl, hours}."""
     if r.get("peak_price", "") == "":
@@ -314,11 +341,11 @@ def _paper_trade(r, now):
     if entry <= 0:
         return None
     events = []
-    stop, tgt = _hit(r, "t_dn30"), _hit(r, "t_up100")
+    stop, tgt = _hit(r, "t_dn30"), _target_hit(r, profit, entry)
     if stop:
         events.append((stop[0], 0, "stop", stop[1]))  # on a tie the stop wins (pessimistic)
     if tgt:
-        events.append((tgt[0], 1, "target", entry * 2))
+        events.append((tgt[0], 1, "target", entry * (1 + profit / PT_STAKE)))
     if events:
         t, _, reason, px = min(events)
     else:
@@ -340,12 +367,12 @@ def _pt_group(r, first_ids):
     return "failed safety" if r["safety"] == "fail" else "not alerted"
 
 
-def _paper_trades(rows, now):
+def _paper_trades(rows, now, profit=PT_TARGET_PROFIT):
     """-> (closed trades, newest exit first; group labels of the trades still open)."""
     first_ids = {id(r) for r in _first_alerts(rows)}
     closed, open_groups = [], []
     for r in rows:
-        t = _paper_trade(r, now)
+        t = _paper_trade(r, now, profit)
         if not t:
             continue
         g = _pt_group(r, first_ids)
@@ -378,6 +405,19 @@ def write_paper_log(rows, now):
                         f"{t['pnl']:.2f}", "yes" if t["pnl"] > 0 else "no", r.get("url", "")])
 
 
+def _old_rule_line(closed, rows, now):
+    """How the previous sell point (+$10) would have done, on the trades that are closed under both
+    rules. Trades still open under one rule would make the totals incomparable, so they are left out."""
+    old_closed, _ = _paper_trades(rows, now, PT_OLD_TARGET_PROFIT)
+    old_by_row = {id(t["row"]): t for t in old_closed}
+    both = [(t, old_by_row[id(t["row"])]) for t in closed if id(t["row"]) in old_by_row]
+    if not both:
+        return ""
+    return (f"Check against the old sell point (+${PT_OLD_TARGET_PROFIT:.0f}): on the {len(both)} trades that "
+            f"are closed under both rules, the current rule made {_money(sum(t['pnl'] for t, _ in both))} "
+            f"and the old one {_money(sum(o['pnl'] for _, o in both))}.")
+
+
 def _paper_section(rows, now):
     closed, open_groups = _paper_trades(rows, now)
     sel = [("Alerted, all alerts", ("alerted", "repeat alert")),
@@ -395,6 +435,9 @@ def _paper_section(rows, now):
         wins = sum(x > 0 for x in pn)
         lines.append(f"| {name} | {len(pn)} | {wins} | {wins / len(pn) * 100:.0f}% | {_money(sum(pn))} | "
                      f"{_money(sum(pn) / len(pn))} | {_money(max(pn))} | {_money(min(pn))} | {n_open} |")
+    old_rule = _old_rule_line(closed, rows, now)
+    if old_rule:
+        lines += ["", old_rule]
     lines += ["", "Last 10 closed trades (all of them are in paper_trades.csv):", "",
               "| Closed (UTC) | Coin | Group | Exit | Held | P&L |", "|---|---|---|---|---|---|"]
     for t in closed[:10]:
