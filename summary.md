@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-22 16:40 UTC. 197 candidates logged, 76 alerted (44 distinct coins, 32 repeats)._
+_Updated 2026-12-22 16:45 UTC. 197 candidates logged, 76 alerted (44 distinct coins, 32 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -30,7 +30,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 76 | -0% (73) | -2% (72) | -11% (55) | 36% | 4 |
+| Alerted (passed safety) | 76 | -0% (73) | -2% (73) | -11% (55) | 36% | 4 |
 | Alerted, first alert per coin only | 44 | +0% (42) | -3% (43) | -13% (34) | 26% | 4 |
 | Failed safety (not alerted) | 3 | +2% (3) | -9% (3) | -40% (2) | 50% | 1 |
 | Other candidates (not alerted) | 118 | -1% (111) | -6% (113) | -13% (90) | 31% | 13 |
@@ -40,7 +40,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 |---|---|---|---|---|---|---|
 | Score under 40 | 49 | -2% (48) | -8% (48) | -19% (35) | 23% | 7 |
 | Score 40-60 | 61 | -0% (56) | +1% (58) | -6% (49) | 37% | 6 |
-| Score 60+ | 87 | -0% (83) | -3% (82) | -11% (63) | 37% | 5 |
+| Score 60+ | 87 | -0% (83) | -3% (83) | -11% (63) | 37% | 5 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
