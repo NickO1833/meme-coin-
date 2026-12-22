@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-22 08:00 UTC. 182 candidates logged, 68 alerted (40 distinct coins, 28 repeats)._
+_Updated 2026-12-22 08:05 UTC. 182 candidates logged, 68 alerted (40 distinct coins, 28 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 48 | 16 | 33% | -$42.28 | -$0.88 | +$15.00 | -$5.16 | 15 |
 | Alerted, first alert per coin only | 28 | 7 | 25% | -$30.41 | -$1.09 | +$15.00 | -$5.16 | 7 |
-| Other candidates (not alerted) | 82 | 21 | 26% | -$64.07 | -$0.78 | +$15.00 | -$5.91 | 24 |
+| Other candidates (not alerted) | 83 | 21 | 25% | -$67.94 | -$0.82 | +$15.00 | -$5.91 | 23 |
 
-Check against the old sell point (+$10): on the 130 trades that are closed under both rules, the current rule made -$106.35 and the old one -$103.65.
+Check against the old sell point (+$10): on the 131 trades that are closed under both rules, the current rule made -$110.23 and the old one -$93.65.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-22 08:05 | BANTHROPIC | not alerted | stop | 8.8h | -$3.87 |
 | 2026-12-22 07:30 | Surplus | not alerted | time | 24.0h | -$0.63 |
 | 2026-12-22 05:00 | Cheese | not alerted | stop | 4.3h | -$3.48 |
 | 2026-12-22 03:15 | SENSE | not alerted | time | 24.0h | +$0.30 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-22 01:45 | three | repeat alert | time | 24.0h | -$1.81 |
 | 2026-12-22 01:15 | FLOAT | not alerted | time | 24.0h | -$1.68 |
 | 2026-12-22 01:00 | Punch | alerted | time | 24.0h | -$1.36 |
-| 2026-12-22 00:50 | SKYAI | not alerted | stop | 4.6h | -$3.06 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
