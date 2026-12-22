@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-22 20:25 UTC. 210 candidates logged, 78 alerted (45 distinct coins, 33 repeats)._
+_Updated 2026-12-22 20:30 UTC. 210 candidates logged, 78 alerted (45 distinct coins, 33 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 59 | 17 | 29% | -$66.00 | -$1.12 | +$15.00 | -$5.16 | 14 |
 | Alerted, first alert per coin only | 35 | 7 | 20% | -$48.11 | -$1.37 | +$15.00 | -$5.16 | 5 |
-| Other candidates (not alerted) | 102 | 26 | 25% | -$82.20 | -$0.81 | +$15.00 | -$5.91 | 22 |
+| Other candidates (not alerted) | 103 | 26 | 25% | -$85.33 | -$0.83 | +$15.00 | -$5.91 | 21 |
 
-Check against the old sell point (+$10): on the 161 trades that are closed under both rules, the current rule made -$148.20 and the old one -$136.62.
+Check against the old sell point (+$10): on the 162 trades that are closed under both rules, the current rule made -$151.33 and the old one -$139.75.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-22 20:30 | RATTLE | not alerted | stop | 2.7h | -$3.13 |
 | 2026-12-22 20:15 | LAURA | repeat alert | time | 24.0h | -$2.48 |
 | 2026-12-22 20:15 | Pnut  | not alerted | time | 24.0h | +$0.75 |
 | 2026-12-22 20:15 | jellyjelly | not alerted | time | 24.0h | +$0.63 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-22 20:05 | CLANKER | not alerted | stop | 0.1h | -$4.06 |
 | 2026-12-22 19:45 | QUADRA | not alerted | stop | 17.5h | -$3.18 |
 | 2026-12-22 18:20 | CLANKER | alerted | stop | 22.3h | -$3.43 |
-| 2026-12-22 17:50 | MEOWI | not alerted | target | 22.6h | +$15.00 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
