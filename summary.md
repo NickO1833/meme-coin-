@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-22 02:30 UTC. 179 candidates logged, 67 alerted (39 distinct coins, 28 repeats)._
+_Updated 2026-12-22 02:35 UTC. 179 candidates logged, 67 alerted (39 distinct coins, 28 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell it all at +100% (counted at exactly +100%), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage.
@@ -8,12 +8,13 @@ Rule, fixed in advance: buy $10 of the coin at the price when it is logged. Sell
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 48 | 17 | 35% | -$37.01 | -$0.77 | +$10.00 | -$5.16 | 14 |
 | Alerted, first alert per coin only | 28 | 8 | 29% | -$25.13 | -$0.90 | +$10.00 | -$5.16 | 6 |
-| Other candidates (not alerted) | 79 | 20 | 25% | -$62.84 | -$0.80 | +$10.00 | -$5.91 | 25 |
+| Other candidates (not alerted) | 80 | 21 | 26% | -$52.84 | -$0.66 | +$10.00 | -$5.91 | 24 |
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-22 02:35 | BANTHROPIC | not alerted | target | 3.3h | +$10.00 |
 | 2026-12-22 02:15 | QUADRA | not alerted | time | 24.0h | -$0.19 |
 | 2026-12-22 02:00 | BANTHROPIC | alerted | stop | 2.3h | -$3.14 |
 | 2026-12-22 01:50 | Jesus | repeat alert | time | 24.0h | +$2.71 |
@@ -23,7 +24,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-22 00:50 | SKYAI | not alerted | stop | 4.6h | -$3.06 |
 | 2026-12-22 00:35 | Jesus | not alerted | time | 24.0h | +$1.10 |
 | 2026-12-22 00:18 | NYAN | alerted | time | 24.0h | -$1.21 |
-| 2026-12-21 22:55 | SLOP | not alerted | stop | 0.4h | -$4.12 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
