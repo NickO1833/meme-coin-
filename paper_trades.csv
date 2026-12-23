@@ -1,4 +1,6 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-23 20:30,2026-12-22 20:30,SADCAT,solana,alerted,0.0001871,time,0.000153,24.0,-1.82,no,https://dexscreener.com/solana/aecunxxhewmwezmqjprfaa4npwv2j5y4bvba3dphat1l
+2026-12-23 20:30,2026-12-22 20:30,wojak,ethereum,alerted,0.003158,time,0.006424,24.0,10.34,yes,https://dexscreener.com/ethereum/0xcd9ecf0d30eff19e09720e9d55e73a6e98f96a7b8b66851101ed0601cb30ce19
 2026-12-23 20:15,2026-12-22 20:15,ZEC,solana,failed safety,700.25,time,721.016,24.0,0.30,yes,https://dexscreener.com/solana/2tagfogn8jrwwtnsgkua6wut5xdv1imezfedmor68x9c
 2026-12-23 20:15,2026-12-22 20:15,LAURA,solana,not alerted,0.0006679,time,0.0008362,24.0,2.52,yes,https://dexscreener.com/solana/8xak2nrsqhpvkpeagb8emmzzn9irq2qpcxdcqt8picfw
 2026-12-23 19:40,2026-12-22 19:40,SADCAT,solana,not alerted,0.0001705,time,0.0001552,24.0,-0.90,no,https://dexscreener.com/solana/aecunxxhewmwezmqjprfaa4npwv2j5y4bvba3dphat1l
