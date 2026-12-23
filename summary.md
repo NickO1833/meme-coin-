@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-23 13:30 UTC. 249 candidates logged, 96 alerted (54 distinct coins, 42 repeats)._
+_Updated 2026-12-23 13:32 UTC. 249 candidates logged, 96 alerted (54 distinct coins, 42 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -33,13 +33,13 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | Alerted (passed safety) | 96 | -0% (93) | -2% (92) | -11% (74) | 38% | 6 |
 | Alerted, first alert per coin only | 54 | +0% (51) | -3% (51) | -14% (44) | 30% | 6 |
 | Failed safety (not alerted) | 5 | +6% (5) | +6% (5) | -80% (3) | 33% | 1 |
-| Other candidates (not alerted) | 148 | -0% (143) | -6% (141) | -11% (114) | 34% | 15 |
+| Other candidates (not alerted) | 148 | -0% (143) | -6% (141) | -12% (115) | 34% | 16 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Score under 40 | 61 | -1% (60) | -9% (57) | -17% (49) | 27% | 9 |
-| Score 40-60 | 79 | -0% (76) | +0% (76) | -5% (58) | 41% | 6 |
+| Score 40-60 | 79 | -0% (76) | +0% (76) | -6% (59) | 41% | 7 |
 | Score 60+ | 109 | -0% (105) | -2% (105) | -11% (84) | 37% | 7 |
 
 ## 3. Price path and paper exit rules
@@ -49,7 +49,7 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 |---|---|---|---|---|---|---|---|
 | Alerted (passed safety) | 69 | +14% | -21% | 12% | 4% | 33% | 13% |
 | Alerted, first alert per coin only | 39 | +16% | -25% | 15% | 5% | 46% | 23% |
-| Other candidates (not alerted) | 106 | +20% | -25% | 25% | 11% | 39% | 25% |
+| Other candidates (not alerted) | 107 | +21% | -25% | 25% | 11% | 39% | 25% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
 |---|---|---|---|---|---|
@@ -61,10 +61,10 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Alerted, first alert per coin only | Stop at -30% | 39 | -15% | -12% | -52% |
 | Alerted, first alert per coin only | Take profit at +100% | 39 | -14% | -21% | -100% |
 | Alerted, first alert per coin only | Stop -30% + take profit +100% | 39 | -15% | -10% | -52% |
-| Other candidates (not alerted) | Hold 24h | 106 | -12% | -12% | -100% |
-| Other candidates (not alerted) | Stop at -30% | 106 | -16% | -7% | -59% |
-| Other candidates (not alerted) | Take profit at +100% | 106 | -10% | -8% | -100% |
-| Other candidates (not alerted) | Stop -30% + take profit +100% | 106 | -14% | -6% | -59% |
+| Other candidates (not alerted) | Hold 24h | 107 | -13% | -13% | -100% |
+| Other candidates (not alerted) | Stop at -30% | 107 | -16% | -8% | -59% |
+| Other candidates (not alerted) | Take profit at +100% | 107 | -11% | -8% | -100% |
+| Other candidates (not alerted) | Stop -30% + take profit +100% | 107 | -14% | -6% | -59% |
 
 Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are missed. Peaks are understated and a stop can be jumped over, so these results lean optimistic. Stops fill at the price first seen beyond the line, not at the line; take-profits fill at exactly +100%. Costs and slippage are ignored.
 
@@ -73,7 +73,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
-| DexScreener lists | 153 | 59 | 128 | -10% | -9% | 41% |
+| DexScreener lists | 153 | 59 | 129 | -10% | -10% | 41% |
 | GeckoTerminal trending only | 96 | 37 | 63 | -16% | -21% | 24% |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
