@@ -1,21 +1,22 @@
 # Screener results
-_Updated 2026-12-23 17:05 UTC. 254 candidates logged, 98 alerted (55 distinct coins, 43 repeats)._
+_Updated 2026-12-23 17:10 UTC. 254 candidates logged, 98 alerted (55 distinct coins, 43 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 74 | 24 | 32% | -$57.11 | -$0.77 | +$15.00 | -$5.16 | 19 |
-| Alerted, first alert per coin only | 42 | 10 | 24% | -$55.35 | -$1.32 | +$15.00 | -$5.16 | 8 |
+| Alerted, all alerts | 75 | 24 | 32% | -$60.16 | -$0.80 | +$15.00 | -$5.16 | 18 |
+| Alerted, first alert per coin only | 43 | 10 | 23% | -$58.41 | -$1.36 | +$15.00 | -$5.16 | 7 |
 | Other candidates (not alerted) | 128 | 34 | 27% | -$108.12 | -$0.84 | +$15.00 | -$10.00 | 20 |
 
-Check against the old sell point (+$10): on the 202 trades that are closed under both rules, the current rule made -$165.22 and the old one -$134.90.
+Check against the old sell point (+$10): on the 203 trades that are closed under both rules, the current rule made -$168.28 and the old one -$137.96.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-23 17:10 | BIBI | alerted | stop | 10.7h | -$3.06 |
 | 2026-12-23 16:50 | Pilly | not alerted | stop | 13.1h | -$3.00 |
 | 2026-12-23 16:30 | 67 | alerted | stop | 4.3h | -$3.01 |
 | 2026-12-23 16:05 | ZSHIB | not alerted | stop | 5.9h | -$3.54 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-23 14:00 | AgenC | repeat alert | time | 24.0h | -$0.86 |
 | 2026-12-23 13:15 | CLAUDIA | not alerted | time | 24.0h | +$0.13 |
 | 2026-12-23 13:10 | zANT | not alerted | stop | 4.4h | -$3.99 |
-| 2026-12-23 13:05 | GRINCH | not alerted | stop | 1.3h | -$3.64 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
