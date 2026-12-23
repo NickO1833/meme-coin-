@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-23 19:15,2026-12-22 19:15,wojak,ethereum,not alerted,0.003360,time,0.005674,24.0,6.89,yes,https://dexscreener.com/ethereum/0xcd9ecf0d30eff19e09720e9d55e73a6e98f96a7b8b66851101ed0601cb30ce19
 2026-12-23 18:35,2026-12-22 18:35,Rizzmas,solana,not alerted,0.0000006213,time,6.595e-07,24.0,0.61,yes,https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy
 2026-12-23 18:25,2026-12-23 15:40,GRINCH,solana,alerted,0.0003000,stop,0.0001559,2.8,-4.80,no,https://dexscreener.com/solana/ar7ukw36mnkoqktn4rghpuqwnwzpzsymo2drb6waespd
 2026-12-23 17:35,2026-12-23 10:15,Monkey,solana,not alerted,0.0002372,stop,0.0001642,7.3,-3.08,no,https://dexscreener.com/solana/chzxjbqbyvxwndaeq9jjagpcfb3gv4ozlfd5rjbfgkte
