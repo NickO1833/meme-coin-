@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-23 20:50 UTC. 262 candidates logged, 103 alerted (58 distinct coins, 45 repeats)._
+_Updated 2026-12-23 20:55 UTC. 262 candidates logged, 103 alerted (58 distinct coins, 45 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
