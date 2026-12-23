@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-23 03:05 UTC. 229 candidates logged, 87 alerted (48 distinct coins, 39 repeats)._
+_Updated 2026-12-23 03:10 UTC. 229 candidates logged, 87 alerted (48 distinct coins, 39 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 65 | 21 | 32% | -$49.93 | -$0.77 | +$15.00 | -$5.16 | 17 |
 | Alerted, first alert per coin only | 36 | 8 | 22% | -$47.60 | -$1.32 | +$15.00 | -$5.16 | 7 |
-| Other candidates (not alerted) | 113 | 30 | 27% | -$97.19 | -$0.86 | +$15.00 | -$7.35 | 21 |
+| Other candidates (not alerted) | 114 | 30 | 26% | -$100.32 | -$0.88 | +$15.00 | -$7.35 | 20 |
 
-Check against the old sell point (+$10): on the 178 trades that are closed under both rules, the current rule made -$147.12 and the old one -$119.94.
+Check against the old sell point (+$10): on the 179 trades that are closed under both rules, the current rule made -$150.24 and the old one -$123.06.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-23 03:10 | GOAT | not alerted | stop | 17.0h | -$3.13 |
 | 2026-12-23 03:00 | PEPEMAS | failed safety | stop | 16.5h | -$3.04 |
 | 2026-12-23 02:15 | GRIFFAIN | alerted | time | 24.0h | +$0.51 |
 | 2026-12-23 02:15 | SKYAI | repeat alert | time | 24.0h | +$11.75 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-22 23:30 | OBLIT | not alerted | stop | 7.3h | -$3.92 |
 | 2026-12-22 22:52 | ZOGE | repeat alert | time | 24.0h | +$2.13 |
 | 2026-12-22 22:50 | CBUCKS | repeat alert | time | 24.0h | +$2.01 |
-| 2026-12-22 22:45 | USELESS | repeat alert | time | 24.0h | -$0.21 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |

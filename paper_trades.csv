@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-23 03:10,2026-12-22 10:10,GOAT,bsc,not alerted,0.0001625,stop,0.0001117,17.0,-3.13,no,https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9
 2026-12-23 03:00,2026-12-22 10:30,PEPEMAS,ethereum,failed safety,0.007922,stop,0.005511,16.5,-3.04,no,https://dexscreener.com/ethereum/0xe72017f58042b47d84712024177617df4c4d4a0cac59fa9e4f4fa55a111066b3
 2026-12-23 02:15,2026-12-22 02:15,GRIFFAIN,solana,alerted,0.009723,time,0.01022,24.0,0.51,yes,https://dexscreener.com/solana/cpsmssqi3p9vmvnqxrdwvbsbcwyuhbggncrw7morbq3g
 2026-12-23 02:15,2026-12-22 02:15,SKYAI,bsc,repeat alert,0.06106,time,0.1328,24.0,11.75,yes,https://dexscreener.com/bsc/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5
