@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-23 22:55,2026-12-22 22:55,ZOGE,solana,repeat alert,0.001076,time,0.001061,24.0,-0.14,no,https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
 2026-12-23 22:50,2026-12-22 22:50,Fapcoin,solana,not alerted,0.001830,time,0.001698,24.0,-0.72,no,https://dexscreener.com/solana/aypfy111g9nt1jvunymtjd9is2m8c3pbveosmx9echeu
 2026-12-23 22:50,2026-12-23 14:30,FLOKIMAS,ethereum,failed safety,0.006067,target,0.0151675,8.3,15.00,yes,https://dexscreener.com/ethereum/0xb6736a7f6b4773b45bbae6f30c8c4efd97c9d1219ed3b0aacf9d2bc0a78d87fe
 2026-12-23 22:45,2026-12-22 22:45,USELESS,solana,not alerted,0.1150,time,0.1156,24.0,0.05,yes,https://dexscreener.com/solana/q2sphpduwfmg7m7wwrqklrn619caucfrsmhvjffodsp
