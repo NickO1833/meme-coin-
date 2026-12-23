@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-23 16:00 UTC. 252 candidates logged, 97 alerted (55 distinct coins, 42 repeats)._
+_Updated 2026-12-23 16:05 UTC. 253 candidates logged, 97 alerted (55 distinct coins, 42 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 73 | 24 | 33% | -$54.09 | -$0.74 | +$15.00 | -$5.16 | 19 |
 | Alerted, first alert per coin only | 41 | 10 | 24% | -$52.34 | -$1.28 | +$15.00 | -$5.16 | 9 |
-| Other candidates (not alerted) | 126 | 34 | 27% | -$101.57 | -$0.81 | +$15.00 | -$10.00 | 21 |
+| Other candidates (not alerted) | 127 | 34 | 27% | -$105.12 | -$0.83 | +$15.00 | -$10.00 | 21 |
 
-Check against the old sell point (+$10): on the 199 trades that are closed under both rules, the current rule made -$155.67 and the old one -$125.34.
+Check against the old sell point (+$10): on the 200 trades that are closed under both rules, the current rule made -$159.21 and the old one -$128.88.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-23 16:05 | ZSHIB | not alerted | stop | 5.9h | -$3.54 |
 | 2026-12-23 16:00 | PRECIOUS | alerted | stop | 10.5h | -$3.14 |
 | 2026-12-23 16:00 | CLAUDIA | repeat alert | time | 24.0h | -$0.40 |
 | 2026-12-23 14:15 | FA | not alerted | time | 24.0h | +$0.78 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-23 13:05 | GRINCH | not alerted | stop | 1.3h | -$3.64 |
 | 2026-12-23 12:40 | Qavvi | not alerted | target | 5.9h | +$15.00 |
 | 2026-12-23 12:35 | PRECIOUS | not alerted | target | 7.2h | +$15.00 |
-| 2026-12-23 12:35 | 20267 | not alerted | stop | 3.3h | -$3.29 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
@@ -33,13 +33,13 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | Alerted (passed safety) | 97 | -0% (94) | -2% (94) | -10% (76) | 37% | 6 |
 | Alerted, first alert per coin only | 55 | +0% (52) | -3% (52) | -14% (44) | 30% | 6 |
 | Failed safety (not alerted) | 6 | +7% (6) | +6% (5) | -80% (3) | 33% | 1 |
-| Other candidates (not alerted) | 149 | -0% (143) | -6% (144) | -12% (117) | 34% | 17 |
+| Other candidates (not alerted) | 150 | -0% (143) | -6% (144) | -12% (117) | 34% | 17 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Score under 40 | 62 | -1% (60) | -10% (58) | -17% (49) | 27% | 9 |
-| Score 40-60 | 79 | -0% (76) | -0% (78) | -6% (60) | 40% | 8 |
+| Score 40-60 | 80 | -0% (76) | -0% (78) | -6% (60) | 40% | 8 |
 | Score 60+ | 111 | -0% (107) | -2% (107) | -10% (87) | 37% | 7 |
 
 ## 3. Price path and paper exit rules
@@ -74,7 +74,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
 | DexScreener lists | 155 | 60 | 131 | -10% | -10% | 41% |
-| GeckoTerminal trending only | 97 | 37 | 65 | -15% | -21% | 23% |
+| GeckoTerminal trending only | 98 | 37 | 65 | -15% | -21% | 23% |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
 ## Safety check coverage
