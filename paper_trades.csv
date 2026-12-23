@@ -1,4 +1,6 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-23 12:35,2026-12-23 05:25,PRECIOUS,solana,not alerted,0.0008608,target,0.002152,7.2,15.00,yes,https://dexscreener.com/solana/ggwjqahvx1jcctqpbgxfnylhqc5sveqs1rgy2gqtxb2a
+2026-12-23 12:35,2026-12-23 09:15,20267,solana,not alerted,0.0004852,stop,0.0003255,3.3,-3.29,no,https://dexscreener.com/solana/ggp7xz31wpvtz2fl74r6nmbwydjtxkjvjlddvjffxmaa
 2026-12-23 10:05,2026-12-22 10:05,TART,bsc,alerted,0.0007208,time,0.0009177,24.0,2.73,yes,https://dexscreener.com/bsc/0x30000a407fabebe29439f8e437050512ff6661be
 2026-12-23 09:30,2026-12-22 09:30,mihao,solana,alerted,0.004578,time,0.003829,24.0,-1.64,no,https://dexscreener.com/solana/ho1asg6wgh1ffxdehrk2f4ggt1hoxo9s5jclmdqeyebz
 2026-12-23 09:20,2026-12-22 23:45,TOGO,ethereum,failed safety,0.009992,stop,2.098e-06,9.6,-10.00,no,https://dexscreener.com/ethereum/0xa4cd3ab8578467b891b7f5930fd1066689858b33595f04107861507b6d1ecffa
