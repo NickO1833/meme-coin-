@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-23 12:35 UTC. 248 candidates logged, 95 alerted (53 distinct coins, 42 repeats)._
+_Updated 2026-12-23 12:40 UTC. 248 candidates logged, 95 alerted (53 distinct coins, 42 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 70 | 24 | 34% | -$49.69 | -$0.71 | +$15.00 | -$5.16 | 20 |
 | Alerted, first alert per coin only | 40 | 10 | 25% | -$49.20 | -$1.23 | +$15.00 | -$5.16 | 8 |
-| Other candidates (not alerted) | 121 | 31 | 26% | -$109.85 | -$0.91 | +$15.00 | -$10.00 | 24 |
+| Other candidates (not alerted) | 122 | 32 | 26% | -$94.85 | -$0.78 | +$15.00 | -$10.00 | 23 |
 
-Check against the old sell point (+$10): on the 191 trades that are closed under both rules, the current rule made -$159.54 and the old one -$137.36.
+Check against the old sell point (+$10): on the 192 trades that are closed under both rules, the current rule made -$144.54 and the old one -$127.36.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-23 12:40 | Qavvi | not alerted | target | 5.9h | +$15.00 |
 | 2026-12-23 12:35 | PRECIOUS | not alerted | target | 7.2h | +$15.00 |
 | 2026-12-23 12:35 | 20267 | not alerted | stop | 3.3h | -$3.29 |
 | 2026-12-23 10:05 | TART | alerted | time | 24.0h | +$2.73 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-23 07:55 | BIBI | not alerted | stop | 1.7h | -$3.05 |
 | 2026-12-23 06:35 | ETHC | not alerted | stop | 5.1h | -$3.61 |
 | 2026-12-23 06:16 | ETHC | alerted | stop | 3.3h | -$3.23 |
-| 2026-12-23 05:15 | RATTLE | not alerted | stop | 9.0h | -$3.04 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
