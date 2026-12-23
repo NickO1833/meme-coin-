@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-23 22:40 UTC. 266 candidates logged, 105 alerted (59 distinct coins, 46 repeats)._
+_Updated 2026-12-23 22:45 UTC. 266 candidates logged, 105 alerted (59 distinct coins, 46 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 84 | 28 | 33% | -$54.76 | -$0.65 | +$15.00 | -$5.16 | 16 |
 | Alerted, first alert per coin only | 48 | 12 | 25% | -$52.81 | -$1.10 | +$15.00 | -$5.16 | 6 |
-| Other candidates (not alerted) | 140 | 40 | 29% | -$102.78 | -$0.73 | +$15.00 | -$10.00 | 13 |
+| Other candidates (not alerted) | 141 | 41 | 29% | -$102.73 | -$0.73 | +$15.00 | -$10.00 | 12 |
 
-Check against the old sell point (+$10): on the 224 trades that are closed under both rules, the current rule made -$157.55 and the old one -$114.15.
+Check against the old sell point (+$10): on the 225 trades that are closed under both rules, the current rule made -$157.49 and the old one -$114.09.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-23 22:45 | USELESS | not alerted | time | 24.0h | +$0.05 |
 | 2026-12-23 22:40 | ODALL | repeat alert | stop | 1.0h | -$3.03 |
 | 2026-12-23 22:35 | CLANKER | not alerted | stop | 1.6h | -$4.32 |
 | 2026-12-23 21:45 | testicle | not alerted | time | 24.0h | -$1.83 |
@@ -25,22 +26,21 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-23 21:00 | LAURA | repeat alert | time | 24.0h | +$3.26 |
 | 2026-12-23 20:40 | three | repeat alert | time | 24.0h | -$0.75 |
 | 2026-12-23 20:40 | NOCLAUDE | not alerted | stop | 4.8h | -$3.19 |
-| 2026-12-23 20:30 | SADCAT | alerted | time | 24.0h | -$1.82 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 105 | -0% (102) | -2% (98) | -8% (82) | 39% | 6 |
+| Alerted (passed safety) | 105 | -0% (103) | -2% (98) | -8% (82) | 39% | 6 |
 | Alerted, first alert per coin only | 59 | -0% (57) | -3% (55) | -14% (47) | 32% | 6 |
 | Failed safety (not alerted) | 7 | +6% (7) | +12% (6) | -38% (4) | 50% | 1 |
-| Other candidates (not alerted) | 154 | -0% (149) | -6% (150) | -12% (131) | 35% | 19 |
+| Other candidates (not alerted) | 154 | -0% (149) | -6% (150) | -11% (132) | 36% | 19 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Score under 40 | 64 | -1% (63) | -9% (62) | -18% (53) | 26% | 11 |
-| Score 40-60 | 82 | -0% (79) | -0% (80) | -6% (70) | 41% | 8 |
-| Score 60+ | 120 | -0% (116) | -2% (112) | -9% (94) | 39% | 7 |
+| Score 40-60 | 82 | -0% (79) | -0% (80) | -6% (71) | 42% | 8 |
+| Score 60+ | 120 | -0% (117) | -2% (112) | -9% (94) | 39% | 7 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
@@ -49,7 +49,7 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 |---|---|---|---|---|---|---|---|
 | Alerted (passed safety) | 77 | +14% | -19% | 13% | 4% | 30% | 12% |
 | Alerted, first alert per coin only | 42 | +17% | -21% | 19% | 5% | 43% | 21% |
-| Other candidates (not alerted) | 123 | +21% | -25% | 25% | 11% | 40% | 27% |
+| Other candidates (not alerted) | 124 | +21% | -25% | 25% | 10% | 40% | 27% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
 |---|---|---|---|---|---|
@@ -61,10 +61,10 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Alerted, first alert per coin only | Stop at -30% | 42 | -14% | -8% | -52% |
 | Alerted, first alert per coin only | Take profit at +100% | 42 | -13% | -16% | -100% |
 | Alerted, first alert per coin only | Stop -30% + take profit +100% | 42 | -14% | -6% | -52% |
-| Other candidates (not alerted) | Hold 24h | 123 | -12% | -14% | -100% |
-| Other candidates (not alerted) | Stop at -30% | 123 | -16% | -8% | -74% |
-| Other candidates (not alerted) | Take profit at +100% | 123 | -10% | -8% | -100% |
-| Other candidates (not alerted) | Stop -30% + take profit +100% | 123 | -14% | -5% | -59% |
+| Other candidates (not alerted) | Hold 24h | 124 | -12% | -14% | -100% |
+| Other candidates (not alerted) | Stop at -30% | 124 | -16% | -8% | -74% |
+| Other candidates (not alerted) | Take profit at +100% | 124 | -10% | -8% | -100% |
+| Other candidates (not alerted) | Stop -30% + take profit +100% | 124 | -14% | -5% | -59% |
 
 Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are missed. Peaks are understated and a stop can be jumped over, so these results lean optimistic. Stops fill at the price first seen beyond the line, not at the line; take-profits fill at exactly +100%. Costs and slippage are ignored.
 
@@ -74,7 +74,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
 | DexScreener lists | 156 | 61 | 140 | -10% | -10% | 41% |
-| GeckoTerminal trending only | 110 | 44 | 77 | -12% | -16% | 29% |
+| GeckoTerminal trending only | 110 | 44 | 78 | -12% | -16% | 29% |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
 ## Safety check coverage
