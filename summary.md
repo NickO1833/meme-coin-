@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-23 19:00 UTC. 258 candidates logged, 100 alerted (57 distinct coins, 43 repeats)._
+_Updated 2026-12-23 19:05 UTC. 258 candidates logged, 100 alerted (57 distinct coins, 43 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -30,8 +30,8 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 100 | -0% (96) | -2% (95) | -9% (77) | 38% | 6 |
-| Alerted, first alert per coin only | 57 | +0% (53) | -3% (53) | -14% (45) | 31% | 6 |
+| Alerted (passed safety) | 100 | -0% (96) | -2% (96) | -9% (77) | 38% | 6 |
+| Alerted, first alert per coin only | 57 | +0% (53) | -3% (54) | -14% (45) | 31% | 6 |
 | Failed safety (not alerted) | 6 | +7% (6) | +6% (5) | -80% (3) | 33% | 1 |
 | Other candidates (not alerted) | 152 | -0% (147) | -6% (148) | -13% (123) | 34% | 18 |
 
@@ -40,7 +40,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 |---|---|---|---|---|---|---|
 | Score under 40 | 63 | -1% (62) | -9% (61) | -18% (51) | 25% | 10 |
 | Score 40-60 | 81 | -0% (78) | -0% (79) | -6% (64) | 41% | 8 |
-| Score 60+ | 114 | +0% (109) | -2% (108) | -10% (88) | 38% | 7 |
+| Score 60+ | 114 | +0% (109) | -3% (109) | -10% (88) | 38% | 7 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
