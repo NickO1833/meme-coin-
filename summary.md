@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-23 10:25 UTC. 245 candidates logged, 94 alerted (52 distinct coins, 42 repeats)._
+_Updated 2026-12-23 10:30 UTC. 245 candidates logged, 94 alerted (52 distinct coins, 42 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -32,7 +32,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 |---|---|---|---|---|---|---|
 | Alerted (passed safety) | 94 | -0% (92) | -2% (89) | -10% (72) | 39% | 6 |
 | Alerted, first alert per coin only | 52 | +0% (50) | -3% (49) | -14% (43) | 30% | 6 |
-| Failed safety (not alerted) | 5 | +6% (5) | +6% (5) | -40% (2) | 50% | 1 |
+| Failed safety (not alerted) | 5 | +6% (5) | +6% (5) | -80% (3) | 33% | 1 |
 | Other candidates (not alerted) | 146 | -0% (139) | -6% (138) | -12% (113) | 34% | 15 |
 
 ## 2. Does a higher score mean better outcomes?
@@ -40,7 +40,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 |---|---|---|---|---|---|---|
 | Score under 40 | 60 | -1% (57) | -10% (56) | -18% (48) | 25% | 9 |
 | Score 40-60 | 78 | -0% (75) | +0% (74) | -5% (58) | 41% | 6 |
-| Score 60+ | 107 | -0% (104) | -2% (102) | -10% (81) | 38% | 7 |
+| Score 60+ | 107 | -0% (104) | -2% (102) | -11% (82) | 38% | 7 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
@@ -74,7 +74,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
 | DexScreener lists | 152 | 59 | 127 | -10% | -9% | 42% |
-| GeckoTerminal trending only | 93 | 35 | 60 | -16% | -20% | 23% |
+| GeckoTerminal trending only | 93 | 35 | 61 | -16% | -21% | 23% |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
 ## Safety check coverage
