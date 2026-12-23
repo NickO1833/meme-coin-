@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-23 10:55 UTC. 245 candidates logged, 94 alerted (52 distinct coins, 42 repeats)._
+_Updated 2026-12-23 11:00 UTC. 246 candidates logged, 94 alerted (52 distinct coins, 42 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,7 +8,7 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 70 | 24 | 34% | -$49.69 | -$0.71 | +$15.00 | -$5.16 | 19 |
 | Alerted, first alert per coin only | 40 | 10 | 25% | -$49.20 | -$1.23 | +$15.00 | -$5.16 | 7 |
-| Other candidates (not alerted) | 119 | 30 | 25% | -$121.56 | -$1.02 | +$15.00 | -$10.00 | 24 |
+| Other candidates (not alerted) | 119 | 30 | 25% | -$121.56 | -$1.02 | +$15.00 | -$10.00 | 25 |
 
 Check against the old sell point (+$10): on the 189 trades that are closed under both rules, the current rule made -$171.25 and the old one -$144.07.
 
@@ -33,13 +33,13 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | Alerted (passed safety) | 94 | -0% (92) | -2% (89) | -11% (74) | 38% | 6 |
 | Alerted, first alert per coin only | 52 | +0% (50) | -3% (49) | -14% (44) | 30% | 6 |
 | Failed safety (not alerted) | 5 | +6% (5) | +6% (5) | -80% (3) | 33% | 1 |
-| Other candidates (not alerted) | 146 | -0% (139) | -6% (138) | -12% (113) | 34% | 15 |
+| Other candidates (not alerted) | 147 | -0% (139) | -6% (138) | -12% (113) | 34% | 15 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Score under 40 | 60 | -1% (57) | -10% (56) | -18% (48) | 25% | 9 |
-| Score 40-60 | 78 | -0% (75) | +0% (74) | -5% (58) | 41% | 6 |
+| Score 40-60 | 79 | -0% (75) | +0% (74) | -5% (58) | 41% | 6 |
 | Score 60+ | 107 | -0% (104) | -2% (102) | -11% (84) | 37% | 7 |
 
 ## 3. Price path and paper exit rules
@@ -73,7 +73,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
-| DexScreener lists | 152 | 59 | 128 | -10% | -9% | 41% |
+| DexScreener lists | 153 | 59 | 128 | -10% | -9% | 41% |
 | GeckoTerminal trending only | 93 | 35 | 62 | -16% | -21% | 23% |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
