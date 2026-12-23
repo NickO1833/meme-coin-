@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-23 22:45 UTC. 266 candidates logged, 105 alerted (59 distinct coins, 46 repeats)._
+_Updated 2026-12-23 22:50 UTC. 266 candidates logged, 105 alerted (59 distinct coins, 46 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 84 | 28 | 33% | -$54.76 | -$0.65 | +$15.00 | -$5.16 | 16 |
 | Alerted, first alert per coin only | 48 | 12 | 25% | -$52.81 | -$1.10 | +$15.00 | -$5.16 | 6 |
-| Other candidates (not alerted) | 141 | 41 | 29% | -$102.73 | -$0.73 | +$15.00 | -$10.00 | 12 |
+| Other candidates (not alerted) | 142 | 42 | 30% | -$87.73 | -$0.62 | +$15.00 | -$10.00 | 11 |
 
-Check against the old sell point (+$10): on the 225 trades that are closed under both rules, the current rule made -$157.49 and the old one -$114.09.
+Check against the old sell point (+$10): on the 226 trades that are closed under both rules, the current rule made -$142.49 and the old one -$104.09.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-23 22:50 | FLOKIMAS | failed safety | target | 8.3h | +$15.00 |
 | 2026-12-23 22:45 | USELESS | not alerted | time | 24.0h | +$0.05 |
 | 2026-12-23 22:40 | ODALL | repeat alert | stop | 1.0h | -$3.03 |
 | 2026-12-23 22:35 | CLANKER | not alerted | stop | 1.6h | -$4.32 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-23 21:15 | Pilly | alerted | stop | 2.0h | -$3.01 |
 | 2026-12-23 21:00 | LAURA | repeat alert | time | 24.0h | +$3.26 |
 | 2026-12-23 20:40 | three | repeat alert | time | 24.0h | -$0.75 |
-| 2026-12-23 20:40 | NOCLAUDE | not alerted | stop | 4.8h | -$3.19 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
