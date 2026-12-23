@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-23 13:05,2026-12-23 11:45,GRINCH,solana,not alerted,0.0001905,stop,0.0001211,1.3,-3.64,no,https://dexscreener.com/solana/ar7ukw36mnkoqktn4rghpuqwnwzpzsymo2drb6waespd
 2026-12-23 12:40,2026-12-23 06:45,Qavvi,solana,not alerted,0.0001593,target,0.00039825,5.9,15.00,yes,https://dexscreener.com/solana/9wvufh1zewi4ejtkutuofkbuwcnjd75qv1xzenv8shmj
 2026-12-23 12:35,2026-12-23 05:25,PRECIOUS,solana,not alerted,0.0008608,target,0.002152,7.2,15.00,yes,https://dexscreener.com/solana/ggwjqahvx1jcctqpbgxfnylhqc5sveqs1rgy2gqtxb2a
 2026-12-23 12:35,2026-12-23 09:15,20267,solana,not alerted,0.0004852,stop,0.0003255,3.3,-3.29,no,https://dexscreener.com/solana/ggp7xz31wpvtz2fl74r6nmbwydjtxkjvjlddvjffxmaa
