@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-23 22:30 UTC. 266 candidates logged, 105 alerted (59 distinct coins, 46 repeats)._
+_Updated 2026-12-23 22:35 UTC. 266 candidates logged, 105 alerted (59 distinct coins, 46 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 83 | 28 | 34% | -$51.73 | -$0.62 | +$15.00 | -$5.16 | 17 |
 | Alerted, first alert per coin only | 48 | 12 | 25% | -$52.81 | -$1.10 | +$15.00 | -$5.16 | 6 |
-| Other candidates (not alerted) | 139 | 40 | 29% | -$98.46 | -$0.71 | +$15.00 | -$10.00 | 14 |
+| Other candidates (not alerted) | 140 | 40 | 29% | -$102.78 | -$0.73 | +$15.00 | -$10.00 | 13 |
 
-Check against the old sell point (+$10): on the 222 trades that are closed under both rules, the current rule made -$150.19 and the old one -$106.79.
+Check against the old sell point (+$10): on the 223 trades that are closed under both rules, the current rule made -$154.52 and the old one -$111.11.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-23 22:35 | CLANKER | not alerted | stop | 1.6h | -$4.32 |
 | 2026-12-23 21:45 | testicle | not alerted | time | 24.0h | -$1.83 |
 | 2026-12-23 21:45 | SOLC | not alerted | time | 24.0h | +$2.90 |
 | 2026-12-23 21:30 | O | not alerted | time | 24.0h | -$1.17 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-23 20:40 | NOCLAUDE | not alerted | stop | 4.8h | -$3.19 |
 | 2026-12-23 20:30 | SADCAT | alerted | time | 24.0h | -$1.82 |
 | 2026-12-23 20:30 | wojak | alerted | time | 24.0h | +$10.34 |
-| 2026-12-23 20:15 | ZEC | failed safety | time | 24.0h | +$0.30 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
