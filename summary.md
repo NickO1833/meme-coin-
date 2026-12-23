@@ -1,21 +1,22 @@
 # Screener results
-_Updated 2026-12-23 18:20 UTC. 256 candidates logged, 98 alerted (55 distinct coins, 43 repeats)._
+_Updated 2026-12-23 18:25 UTC. 256 candidates logged, 98 alerted (55 distinct coins, 43 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 76 | 25 | 33% | -$55.26 | -$0.73 | +$15.00 | -$5.16 | 17 |
-| Alerted, first alert per coin only | 44 | 11 | 25% | -$53.51 | -$1.22 | +$15.00 | -$5.16 | 6 |
+| Alerted, all alerts | 77 | 25 | 32% | -$60.07 | -$0.78 | +$15.00 | -$5.16 | 16 |
+| Alerted, first alert per coin only | 45 | 11 | 24% | -$58.32 | -$1.30 | +$15.00 | -$5.16 | 5 |
 | Other candidates (not alerted) | 130 | 35 | 27% | -$104.59 | -$0.80 | +$15.00 | -$10.00 | 20 |
 
-Check against the old sell point (+$10): on the 206 trades that are closed under both rules, the current rule made -$159.86 and the old one -$116.45.
+Check against the old sell point (+$10): on the 207 trades that are closed under both rules, the current rule made -$164.66 and the old one -$121.26.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-23 18:25 | GRINCH | alerted | stop | 2.8h | -$4.80 |
 | 2026-12-23 17:35 | Monkey | not alerted | stop | 7.3h | -$3.08 |
 | 2026-12-23 17:30 | MEOWCIA | alerted | time | 24.0h | +$4.90 |
 | 2026-12-23 17:20 | MEOWCIA | not alerted | time | 24.0h | +$6.60 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-23 16:05 | ZSHIB | not alerted | stop | 5.9h | -$3.54 |
 | 2026-12-23 16:00 | PRECIOUS | alerted | stop | 10.5h | -$3.14 |
 | 2026-12-23 16:00 | CLAUDIA | repeat alert | time | 24.0h | -$0.40 |
-| 2026-12-23 14:15 | FA | not alerted | time | 24.0h | +$0.78 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
