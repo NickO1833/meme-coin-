@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-24 08:10 UTC. 289 candidates logged, 112 alerted (61 distinct coins, 51 repeats)._
+_Updated 2026-12-24 08:15 UTC. 289 candidates logged, 112 alerted (61 distinct coins, 51 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 93 | 31 | 33% | -$54.70 | -$0.59 | +$15.00 | -$5.16 | 14 |
 | Alerted, first alert per coin only | 51 | 14 | 27% | -$47.53 | -$0.93 | +$15.00 | -$5.16 | 5 |
-| Other candidates (not alerted) | 149 | 42 | 28% | -$106.07 | -$0.71 | +$15.00 | -$10.00 | 20 |
+| Other candidates (not alerted) | 150 | 42 | 28% | -$109.30 | -$0.73 | +$15.00 | -$10.00 | 19 |
 
-Check against the old sell point (+$10): on the 242 trades that are closed under both rules, the current rule made -$160.77 and the old one -$122.37.
+Check against the old sell point (+$10): on the 243 trades that are closed under both rules, the current rule made -$164.00 and the old one -$125.60.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-24 08:15 | OPTIMAS | not alerted | stop | 1.5h | -$3.23 |
 | 2026-12-24 07:45 | SOLC | alerted | time | 24.0h | +$8.38 |
 | 2026-12-24 07:15 | GRIFFAIN | repeat alert | time | 24.0h | -$1.00 |
 | 2026-12-24 06:10 | AINK | not alerted | stop | 21.0h | -$3.02 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-24 02:30 | GRIFFAIN | not alerted | time | 24.0h | -$2.31 |
 | 2026-12-24 02:00 | DOUGH | not alerted | stop | 8.3h | -$4.35 |
 | 2026-12-24 01:55 | Jesus | not alerted | time | 24.0h | -$1.56 |
-| 2026-12-24 01:25 | QUADRA | not alerted | stop | 22.9h | -$3.19 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
