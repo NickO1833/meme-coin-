@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-24 02:35 UTC. 276 candidates logged, 109 alerted (61 distinct coins, 48 repeats)._
+_Updated 2026-12-24 02:40 UTC. 276 candidates logged, 109 alerted (61 distinct coins, 48 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 89 | 29 | 33% | -$60.34 | -$0.68 | +$15.00 | -$5.16 | 15 |
 | Alerted, first alert per coin only | 49 | 12 | 24% | -$55.93 | -$1.14 | +$15.00 | -$5.16 | 7 |
-| Other candidates (not alerted) | 147 | 42 | 29% | -$99.86 | -$0.68 | +$15.00 | -$10.00 | 12 |
+| Other candidates (not alerted) | 148 | 42 | 28% | -$103.05 | -$0.70 | +$15.00 | -$10.00 | 11 |
 
-Check against the old sell point (+$10): on the 236 trades that are closed under both rules, the current rule made -$160.21 and the old one -$121.81.
+Check against the old sell point (+$10): on the 237 trades that are closed under both rules, the current rule made -$163.39 and the old one -$124.99.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-24 02:40 | RYOSHI  | not alerted | stop | 3.4h | -$3.19 |
 | 2026-12-24 02:30 | GRIFFAIN | not alerted | time | 24.0h | -$2.31 |
 | 2026-12-24 02:00 | DOUGH | not alerted | stop | 8.3h | -$4.35 |
 | 2026-12-24 01:55 | Jesus | not alerted | time | 24.0h | -$1.56 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-23 23:20 | SKYAI | repeat alert | stop | 20.8h | -$3.16 |
 | 2026-12-23 23:00 | USELESS | repeat alert | time | 24.0h | -$0.21 |
 | 2026-12-23 22:55 | ZOGE | repeat alert | time | 24.0h | -$0.14 |
-| 2026-12-23 22:50 | Fapcoin | not alerted | time | 24.0h | -$0.72 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
