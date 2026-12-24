@@ -1,4 +1,7 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-24 23:00,2026-12-23 23:00,SKYNET,solana,alerted,0.004796,time,0.006052,24.0,2.62,yes,https://dexscreener.com/solana/fvgtd1d9b14pru6siqvpahtap1qmdkjthzgk6abou5r9
+2026-12-24 23:00,2026-12-23 23:00,doginme,base,not alerted,0.00005121,time,5.064e-05,24.0,-0.11,no,https://dexscreener.com/base/0xade9bcd4b968ee26bed102dd43a55f6a8c2416df
+2026-12-24 23:00,2026-12-23 23:00,Grinch,solana,not alerted,0.0001393,time,0.000199,24.0,4.29,yes,https://dexscreener.com/solana/4jlr48shm5zvylkxwbrnskjbmko8y64ugkhna6zyjqxn
 2026-12-24 22:59,2026-12-23 22:59,ZOGE,solana,not alerted,0.001061,time,0.001573,24.0,4.83,yes,https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
 2026-12-24 21:30,2026-12-23 21:30,O,bsc,not alerted,0.1796,time,0.2053,24.0,1.43,yes,https://dexscreener.com/bsc/0x1a9b68ca1dcacb106c4b853e2d9c915f0cfe2e56
 2026-12-24 21:15,2026-12-23 21:15,ZCAT,solana,alerted,0.01706,time,0.01617,24.0,-0.52,no,https://dexscreener.com/solana/btccxxtfi7a9xjte1exkn38jgie35s6gnerxd8dm61rc
