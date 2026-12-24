@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-24 21:05 UTC. 321 candidates logged, 124 alerted (65 distinct coins, 59 repeats)._
+_Updated 2026-12-24 21:08 UTC. 321 candidates logged, 124 alerted (65 distinct coins, 59 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 102 | 31 | 30% | -$73.97 | -$0.73 | +$15.00 | -$5.16 | 17 |
 | Alerted, first alert per coin only | 54 | 14 | 26% | -$55.03 | -$1.02 | +$15.00 | -$5.16 | 6 |
-| Other candidates (not alerted) | 160 | 47 | 29% | -$86.17 | -$0.54 | +$15.00 | -$10.00 | 29 |
+| Other candidates (not alerted) | 161 | 48 | 30% | -$71.17 | -$0.44 | +$15.00 | -$10.00 | 28 |
 
-Check against the old sell point (+$10): on the 262 trades that are closed under both rules, the current rule made -$160.14 and the old one -$127.75.
+Check against the old sell point (+$10): on the 263 trades that are closed under both rules, the current rule made -$145.14 and the old one -$117.75.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-24 21:08 | DOUGH | not alerted | target | 3.4h | +$15.00 |
 | 2026-12-24 20:30 | ZEC | failed safety | time | 24.0h | +$0.24 |
 | 2026-12-24 20:30 | Pepemas | not alerted | stop | 12.5h | -$3.09 |
 | 2026-12-24 19:15 | TART | repeat alert | time | 24.0h | -$0.21 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-24 18:30 | REPPO | alerted | time | 24.0h | -$1.63 |
 | 2026-12-24 18:00 | SOLC | repeat alert | stop | 10.0h | -$3.14 |
 | 2026-12-24 17:40 | CLANKER | repeat alert | stop | 3.9h | -$3.18 |
-| 2026-12-24 17:30 | GUAC | not alerted | time | 24.0h | +$1.53 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
