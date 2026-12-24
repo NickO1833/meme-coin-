@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-24 11:45 UTC. 298 candidates logged, 115 alerted (63 distinct coins, 52 repeats)._
+_Updated 2026-12-24 11:50 UTC. 298 candidates logged, 115 alerted (63 distinct coins, 52 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -33,12 +33,12 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | Alerted (passed safety) | 115 | -0% (112) | -2% (109) | -9% (94) | 37% | 7 |
 | Alerted, first alert per coin only | 63 | -0% (60) | -4% (61) | -13% (52) | 33% | 7 |
 | Failed safety (not alerted) | 7 | +6% (7) | +6% (7) | -80% (5) | 40% | 2 |
-| Other candidates (not alerted) | 176 | -0% (170) | -5% (164) | -13% (147) | 35% | 20 |
+| Other candidates (not alerted) | 176 | -0% (171) | -5% (164) | -13% (148) | 34% | 20 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 75 | -0% (73) | -8% (70) | -19% (60) | 27% | 12 |
+| Score under 40 | 75 | -0% (74) | -8% (70) | -19% (61) | 26% | 12 |
 | Score 40-60 | 92 | -0% (89) | -1% (85) | -7% (79) | 41% | 8 |
 | Score 60+ | 131 | -0% (127) | -3% (125) | -9% (107) | 37% | 9 |
 
@@ -49,7 +49,7 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 |---|---|---|---|---|---|---|---|
 | Alerted (passed safety) | 89 | +14% | -19% | 13% | 4% | 30% | 12% |
 | Alerted, first alert per coin only | 47 | +17% | -21% | 21% | 6% | 45% | 23% |
-| Other candidates (not alerted) | 139 | +21% | -25% | 26% | 13% | 42% | 27% |
+| Other candidates (not alerted) | 140 | +21% | -26% | 26% | 14% | 42% | 28% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
 |---|---|---|---|---|---|
@@ -61,10 +61,10 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Alerted, first alert per coin only | Stop at -30% | 47 | -15% | -7% | -52% |
 | Alerted, first alert per coin only | Take profit at +100% | 47 | -12% | -14% | -100% |
 | Alerted, first alert per coin only | Stop -30% + take profit +100% | 47 | -14% | -3% | -52% |
-| Other candidates (not alerted) | Hold 24h | 139 | -14% | -12% | -100% |
-| Other candidates (not alerted) | Stop at -30% | 139 | -17% | -7% | -74% |
-| Other candidates (not alerted) | Take profit at +100% | 139 | -11% | -6% | -100% |
-| Other candidates (not alerted) | Stop -30% + take profit +100% | 139 | -15% | -4% | -59% |
+| Other candidates (not alerted) | Hold 24h | 140 | -14% | -13% | -100% |
+| Other candidates (not alerted) | Stop at -30% | 140 | -17% | -7% | -74% |
+| Other candidates (not alerted) | Take profit at +100% | 140 | -10% | -5% | -100% |
+| Other candidates (not alerted) | Stop -30% + take profit +100% | 140 | -16% | -4% | -59% |
 
 Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are missed. Peaks are understated and a stop can be jumped over, so these results lean optimistic. Stops fill at the price first seen beyond the line, not at the line; take-profits fill at exactly +100%. Costs and slippage are ignored.
 
@@ -74,7 +74,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
 | DexScreener lists | 168 | 64 | 153 | -10% | -11% | 40% |
-| GeckoTerminal trending only | 130 | 51 | 93 | -12% | -14% | 29% |
+| GeckoTerminal trending only | 130 | 51 | 94 | -13% | -15% | 29% |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
 ## Safety check coverage
