@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-24 06:10,2026-12-23 09:10,AINK,ink,not alerted,0.00004552,stop,3.177e-05,21.0,-3.02,no,https://dexscreener.com/ink/0x8b03f1514c9b62dd9413f005ac8e0621dd8c06b72144f868ae56ef6a5d10080b
 2026-12-24 03:30,2026-12-23 03:30,MEOWI,solana,alerted,0.002148,time,0.002152,24.0,0.02,yes,https://dexscreener.com/solana/g7nr24elfiw1wktwhbycywfnwvyjkffmmonrrgczwstg
 2026-12-24 03:13,2026-12-23 03:13,Jesus,solana,repeat alert,0.0001729,time,0.0001425,24.0,-1.76,no,https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby
 2026-12-24 02:40,2026-12-23 23:15,RYOSHI ,solana,not alerted,0.0001272,stop,8.667e-05,3.4,-3.19,no,https://dexscreener.com/solana/c3kosf4wtcrygxnuud2javdhztbesgvn1r684hson9cf
