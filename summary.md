@@ -1,21 +1,22 @@
 # Screener results
-_Updated 2026-12-24 08:40 UTC. 293 candidates logged, 114 alerted (62 distinct coins, 52 repeats)._
+_Updated 2026-12-24 08:45 UTC. 293 candidates logged, 114 alerted (62 distinct coins, 52 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 93 | 31 | 33% | -$54.70 | -$0.59 | +$15.00 | -$5.16 | 16 |
-| Alerted, first alert per coin only | 51 | 14 | 27% | -$47.53 | -$0.93 | +$15.00 | -$5.16 | 6 |
+| Alerted, all alerts | 94 | 31 | 33% | -$59.81 | -$0.64 | +$15.00 | -$5.16 | 15 |
+| Alerted, first alert per coin only | 52 | 14 | 27% | -$52.65 | -$1.01 | +$15.00 | -$5.16 | 5 |
 | Other candidates (not alerted) | 151 | 43 | 28% | -$94.30 | -$0.62 | +$15.00 | -$10.00 | 20 |
 
-Check against the old sell point (+$10): on the 244 trades that are closed under both rules, the current rule made -$149.00 and the old one -$115.60.
+Check against the old sell point (+$10): on the 245 trades that are closed under both rules, the current rule made -$154.11 and the old one -$120.71.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-24 08:45 | OPTIMAS | alerted | stop | 0.2h | -$5.11 |
 | 2026-12-24 08:25 | EQUI | not alerted | target | 1.6h | +$15.00 |
 | 2026-12-24 08:15 | OPTIMAS | not alerted | stop | 1.5h | -$3.23 |
 | 2026-12-24 07:45 | SOLC | alerted | time | 24.0h | +$8.38 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-24 03:13 | Jesus | repeat alert | time | 24.0h | -$1.76 |
 | 2026-12-24 02:40 | RYOSHI  | not alerted | stop | 3.4h | -$3.19 |
 | 2026-12-24 02:30 | GRIFFAIN | not alerted | time | 24.0h | -$2.31 |
-| 2026-12-24 02:00 | DOUGH | not alerted | stop | 8.3h | -$4.35 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
