@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-24 01:55 UTC. 275 candidates logged, 109 alerted (61 distinct coins, 48 repeats)._
+_Updated 2026-12-24 02:00 UTC. 275 candidates logged, 109 alerted (61 distinct coins, 48 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,16 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 89 | 29 | 33% | -$60.34 | -$0.68 | +$15.00 | -$5.16 | 15 |
 | Alerted, first alert per coin only | 49 | 12 | 24% | -$55.93 | -$1.14 | +$15.00 | -$5.16 | 7 |
-| Other candidates (not alerted) | 144 | 42 | 29% | -$91.64 | -$0.64 | +$15.00 | -$10.00 | 14 |
+| Other candidates (not alerted) | 146 | 42 | 29% | -$97.55 | -$0.67 | +$15.00 | -$10.00 | 12 |
 
-Check against the old sell point (+$10): on the 233 trades that are closed under both rules, the current rule made -$151.98 and the old one -$113.58.
+Check against the old sell point (+$10): on the 235 trades that are closed under both rules, the current rule made -$157.89 and the old one -$119.49.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-24 02:00 | DOUGH | not alerted | stop | 8.3h | -$4.35 |
+| 2026-12-24 01:55 | Jesus | not alerted | time | 24.0h | -$1.56 |
 | 2026-12-24 01:25 | QUADRA | not alerted | stop | 22.9h | -$3.19 |
 | 2026-12-24 00:30 | SAPLING | alerted | stop | 11.5h | -$3.12 |
 | 2026-12-23 23:45 | CBUCKS | repeat alert | time | 24.0h | +$1.06 |
@@ -24,8 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-23 22:55 | ZOGE | repeat alert | time | 24.0h | -$0.14 |
 | 2026-12-23 22:50 | Fapcoin | not alerted | time | 24.0h | -$0.72 |
 | 2026-12-23 22:50 | FLOKIMAS | failed safety | target | 8.3h | +$15.00 |
-| 2026-12-23 22:45 | USELESS | not alerted | time | 24.0h | +$0.05 |
-| 2026-12-23 22:40 | ODALL | repeat alert | stop | 1.0h | -$3.03 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
@@ -33,13 +33,13 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | Alerted (passed safety) | 109 | -0% (106) | -3% (102) | -7% (85) | 39% | 6 |
 | Alerted, first alert per coin only | 61 | -0% (58) | -4% (58) | -14% (47) | 32% | 6 |
 | Failed safety (not alerted) | 7 | +6% (7) | +12% (6) | -80% (5) | 40% | 2 |
-| Other candidates (not alerted) | 159 | -1% (154) | -5% (152) | -11% (134) | 35% | 20 |
+| Other candidates (not alerted) | 159 | -1% (154) | -5% (152) | -12% (135) | 35% | 20 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Score under 40 | 65 | -1% (64) | -8% (63) | -19% (54) | 26% | 12 |
-| Score 40-60 | 85 | -0% (82) | -0% (81) | -6% (72) | 42% | 8 |
+| Score 40-60 | 85 | -0% (82) | -0% (81) | -6% (73) | 41% | 8 |
 | Score 60+ | 125 | -0% (121) | -3% (116) | -8% (98) | 39% | 8 |
 
 ## 3. Price path and paper exit rules
@@ -49,7 +49,7 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 |---|---|---|---|---|---|---|---|
 | Alerted (passed safety) | 80 | +13% | -18% | 12% | 4% | 29% | 11% |
 | Alerted, first alert per coin only | 42 | +17% | -21% | 19% | 5% | 43% | 21% |
-| Other candidates (not alerted) | 126 | +21% | -25% | 25% | 10% | 40% | 27% |
+| Other candidates (not alerted) | 127 | +21% | -25% | 24% | 10% | 39% | 27% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
 |---|---|---|---|---|---|
@@ -61,10 +61,10 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Alerted, first alert per coin only | Stop at -30% | 42 | -14% | -8% | -52% |
 | Alerted, first alert per coin only | Take profit at +100% | 42 | -13% | -16% | -100% |
 | Alerted, first alert per coin only | Stop -30% + take profit +100% | 42 | -14% | -6% | -52% |
-| Other candidates (not alerted) | Hold 24h | 126 | -12% | -14% | -100% |
-| Other candidates (not alerted) | Stop at -30% | 126 | -16% | -8% | -74% |
-| Other candidates (not alerted) | Take profit at +100% | 126 | -10% | -9% | -100% |
-| Other candidates (not alerted) | Stop -30% + take profit +100% | 126 | -14% | -5% | -59% |
+| Other candidates (not alerted) | Hold 24h | 127 | -12% | -14% | -100% |
+| Other candidates (not alerted) | Stop at -30% | 127 | -16% | -8% | -74% |
+| Other candidates (not alerted) | Take profit at +100% | 127 | -10% | -9% | -100% |
+| Other candidates (not alerted) | Stop -30% + take profit +100% | 127 | -14% | -5% | -59% |
 
 Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are missed. Peaks are understated and a stop can be jumped over, so these results lean optimistic. Stops fill at the price first seen beyond the line, not at the line; take-profits fill at exactly +100%. Costs and slippage are ignored.
 
@@ -73,7 +73,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
-| DexScreener lists | 160 | 62 | 143 | -9% | -10% | 41% |
+| DexScreener lists | 160 | 62 | 144 | -9% | -10% | 41% |
 | GeckoTerminal trending only | 115 | 47 | 81 | -12% | -18% | 28% |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
