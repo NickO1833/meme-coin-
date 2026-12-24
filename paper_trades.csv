@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-24 16:35,2026-12-24 03:15,KM,solana,not alerted,0.0001220,target,0.000305,13.3,15.00,yes,https://dexscreener.com/solana/c3krnlguj59pewptc3bhhqlu7rnvslhy8cpnpqaep61x
 2026-12-24 16:15,2026-12-23 16:15,CLAUDIA,solana,repeat alert,0.009418,time,0.008139,24.0,-1.36,no,https://dexscreener.com/solana/fe7bpdycs74gqicuf14hwgumtopkv1d9mdyvx5btohfr
 2026-12-24 16:00,2026-12-23 16:00,CLAUDIA,solana,not alerted,0.009280,time,0.008168,24.0,-1.20,no,https://dexscreener.com/solana/fe7bpdycs74gqicuf14hwgumtopkv1d9mdyvx5btohfr
 2026-12-24 11:30,2026-12-24 06:45,Qavvi,solana,not alerted,0.0005448,stop,0.0003753,4.8,-3.11,no,https://dexscreener.com/solana/9wvufh1zewi4ejtkutuofkbuwcnjd75qv1xzenv8shmj

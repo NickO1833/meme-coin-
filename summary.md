@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-24 16:30 UTC. 310 candidates logged, 120 alerted (64 distinct coins, 56 repeats)._
+_Updated 2026-12-24 16:35 UTC. 310 candidates logged, 120 alerted (64 distinct coins, 56 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 96 | 31 | 32% | -$62.05 | -$0.65 | +$15.00 | -$5.16 | 19 |
 | Alerted, first alert per coin only | 52 | 14 | 27% | -$52.65 | -$1.01 | +$15.00 | -$5.16 | 7 |
-| Other candidates (not alerted) | 155 | 44 | 28% | -$96.06 | -$0.62 | +$15.00 | -$10.00 | 27 |
+| Other candidates (not alerted) | 156 | 45 | 29% | -$81.06 | -$0.52 | +$15.00 | -$10.00 | 26 |
 
-Check against the old sell point (+$10): on the 251 trades that are closed under both rules, the current rule made -$158.11 and the old one -$120.72.
+Check against the old sell point (+$10): on the 252 trades that are closed under both rules, the current rule made -$143.11 and the old one -$110.72.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-24 16:35 | KM | not alerted | target | 13.3h | +$15.00 |
 | 2026-12-24 16:15 | CLAUDIA | repeat alert | time | 24.0h | -$1.36 |
 | 2026-12-24 16:00 | CLAUDIA | not alerted | time | 24.0h | -$1.20 |
 | 2026-12-24 11:30 | Qavvi | not alerted | stop | 4.8h | -$3.11 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-24 08:45 | OPTIMAS | alerted | stop | 0.2h | -$5.11 |
 | 2026-12-24 08:25 | EQUI | not alerted | target | 1.6h | +$15.00 |
 | 2026-12-24 08:15 | OPTIMAS | not alerted | stop | 1.5h | -$3.23 |
-| 2026-12-24 07:45 | SOLC | alerted | time | 24.0h | +$8.38 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
