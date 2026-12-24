@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-24 11:30,2026-12-24 06:45,Qavvi,solana,not alerted,0.0005448,stop,0.0003753,4.8,-3.11,no,https://dexscreener.com/solana/9wvufh1zewi4ejtkutuofkbuwcnjd75qv1xzenv8shmj
 2026-12-24 10:55,2026-12-23 10:55,SENTRY,ink,not alerted,0.003200,time,0.005124,24.0,6.01,yes,https://dexscreener.com/ink/0x646984d72c4442f3c1e645020039bc2a8d7edb1e3683245b7b39c264ea8994af
 2026-12-24 10:15,2026-12-24 09:50,SPC,solana,not alerted,0.0001562,stop,0.0001021,0.4,-3.46,no,https://dexscreener.com/solana/75ofhqmxnvdsauyet2ergpi3sjzgzgamcpexct9s3unq
 2026-12-24 09:15,2026-12-23 09:15,TWO,solana,repeat alert,0.002217,time,0.002022,24.0,-0.88,no,https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo
