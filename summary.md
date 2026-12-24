@@ -1,21 +1,22 @@
 # Screener results
-_Updated 2026-12-24 17:35 UTC. 312 candidates logged, 122 alerted (64 distinct coins, 58 repeats)._
+_Updated 2026-12-24 17:40 UTC. 312 candidates logged, 122 alerted (64 distinct coins, 58 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 96 | 31 | 32% | -$62.05 | -$0.65 | +$15.00 | -$5.16 | 21 |
+| Alerted, all alerts | 97 | 31 | 32% | -$65.23 | -$0.67 | +$15.00 | -$5.16 | 20 |
 | Alerted, first alert per coin only | 52 | 14 | 27% | -$52.65 | -$1.01 | +$15.00 | -$5.16 | 7 |
 | Other candidates (not alerted) | 157 | 46 | 29% | -$79.53 | -$0.51 | +$15.00 | -$10.00 | 25 |
 
-Check against the old sell point (+$10): on the 253 trades that are closed under both rules, the current rule made -$141.58 and the old one -$109.19.
+Check against the old sell point (+$10): on the 254 trades that are closed under both rules, the current rule made -$144.76 and the old one -$112.37.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-24 17:40 | CLANKER | repeat alert | stop | 3.9h | -$3.18 |
 | 2026-12-24 17:30 | GUAC | not alerted | time | 24.0h | +$1.53 |
 | 2026-12-24 16:35 | KM | not alerted | target | 13.3h | +$15.00 |
 | 2026-12-24 16:15 | CLAUDIA | repeat alert | time | 24.0h | -$1.36 |
@@ -25,13 +26,12 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-24 10:15 | SPC | not alerted | stop | 0.4h | -$3.46 |
 | 2026-12-24 09:15 | TWO | repeat alert | time | 24.0h | -$0.88 |
 | 2026-12-24 08:45 | OPTIMAS | alerted | stop | 0.2h | -$5.11 |
-| 2026-12-24 08:25 | EQUI | not alerted | target | 1.6h | +$15.00 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 122 | -1% (118) | -3% (114) | -9% (98) | 36% | 7 |
-| Alerted, first alert per coin only | 64 | -0% (62) | -4% (62) | -15% (55) | 31% | 7 |
+| Alerted (passed safety) | 122 | -1% (118) | -3% (115) | -9% (98) | 36% | 7 |
+| Alerted, first alert per coin only | 64 | -0% (62) | -4% (63) | -15% (55) | 31% | 7 |
 | Failed safety (not alerted) | 8 | +4% (8) | +6% (7) | -90% (6) | 33% | 3 |
 | Other candidates (not alerted) | 182 | -0% (177) | -5% (176) | -13% (151) | 34% | 21 |
 
@@ -40,7 +40,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 |---|---|---|---|---|---|---|
 | Score under 40 | 78 | -0% (77) | -7% (75) | -20% (62) | 26% | 13 |
 | Score 40-60 | 95 | -0% (92) | -0% (92) | -7% (81) | 41% | 8 |
-| Score 60+ | 139 | -0% (134) | -3% (130) | -10% (112) | 36% | 10 |
+| Score 60+ | 139 | -0% (134) | -3% (131) | -10% (112) | 36% | 10 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
