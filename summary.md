@@ -1,12 +1,12 @@
 # Screener results
-_Updated 2026-12-24 16:45 UTC. 310 candidates logged, 120 alerted (64 distinct coins, 56 repeats)._
+_Updated 2026-12-24 16:49 UTC. 311 candidates logged, 121 alerted (64 distinct coins, 57 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 96 | 31 | 32% | -$62.05 | -$0.65 | +$15.00 | -$5.16 | 19 |
+| Alerted, all alerts | 96 | 31 | 32% | -$62.05 | -$0.65 | +$15.00 | -$5.16 | 20 |
 | Alerted, first alert per coin only | 52 | 14 | 27% | -$52.65 | -$1.01 | +$15.00 | -$5.16 | 7 |
 | Other candidates (not alerted) | 156 | 45 | 29% | -$81.06 | -$0.52 | +$15.00 | -$10.00 | 26 |
 
@@ -30,7 +30,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 120 | -1% (118) | -3% (114) | -9% (98) | 36% | 7 |
+| Alerted (passed safety) | 121 | -1% (118) | -3% (114) | -9% (98) | 36% | 7 |
 | Alerted, first alert per coin only | 64 | -0% (62) | -4% (62) | -15% (55) | 31% | 7 |
 | Failed safety (not alerted) | 8 | +4% (8) | +6% (7) | -90% (6) | 33% | 3 |
 | Other candidates (not alerted) | 182 | -0% (175) | -4% (175) | -13% (150) | 34% | 21 |
@@ -40,7 +40,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 |---|---|---|---|---|---|---|
 | Score under 40 | 78 | -0% (77) | -7% (74) | -20% (62) | 26% | 13 |
 | Score 40-60 | 95 | -0% (90) | -0% (92) | -7% (80) | 40% | 8 |
-| Score 60+ | 137 | -0% (134) | -3% (130) | -10% (112) | 36% | 10 |
+| Score 60+ | 138 | -0% (134) | -3% (130) | -10% (112) | 36% | 10 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
@@ -73,11 +73,11 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
-| DexScreener lists | 170 | 64 | 155 | -10% | -12% | 39% |
+| DexScreener lists | 171 | 65 | 155 | -10% | -12% | 39% |
 | GeckoTerminal trending only | 140 | 56 | 99 | -14% | -16% | 27% |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
 ## Safety check coverage
-Of 137 high-scoring tokens checked: 121 passed, 8 failed, 8 could not be checked (API down, unsupported chain, or token too new). A big 'could not be checked' share means those tokens are being skipped, not approved.
+Of 138 high-scoring tokens checked: 122 passed, 8 failed, 8 could not be checked (API down, unsupported chain, or token too new). A big 'could not be checked' share means those tokens are being skipped, not approved.
 
 **How to read this:** you need well over 30-50 measured rows per group before it means much. Compare medians and the 'lost 80%+' column; a mean can be driven by one freak winner. Alerted coins only prove anything if they beat 'Other candidates' and the score buckets rise from low to high. Returns ignore slippage, fees and your reaction delay, so real results will be worse. A coin alerted again a day or more later is a repeat, not a new independent result, so lean on the 'first alert per coin' rows.
