@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-24 02:30,2026-12-23 02:30,GRIFFAIN,solana,not alerted,0.01015,time,0.007804,24.0,-2.31,no,https://dexscreener.com/solana/cpsmssqi3p9vmvnqxrdwvbsbcwyuhbggncrw7morbq3g
 2026-12-24 02:00,2026-12-23 17:45,DOUGH,solana,not alerted,0.0001379,stop,7.792e-05,8.3,-4.35,no,https://dexscreener.com/solana/6by2fhgaahy5yfaluedqwb6uimcfdvys2ezaau8juac1
 2026-12-24 01:55,2026-12-23 01:55,Jesus,solana,not alerted,0.0001768,time,0.0001492,24.0,-1.56,no,https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby
 2026-12-24 01:25,2026-12-23 02:30,QUADRA,base,not alerted,0.001508,stop,0.001027,22.9,-3.19,no,https://dexscreener.com/base/0x171f3d70f40311ba100de002fdc7a62cdbc04451b3d87f0f65a0217fc20f0393
