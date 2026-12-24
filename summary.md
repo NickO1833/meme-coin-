@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-24 03:45 UTC. 279 candidates logged, 109 alerted (61 distinct coins, 48 repeats)._
+_Updated 2026-12-24 03:50 UTC. 279 candidates logged, 109 alerted (61 distinct coins, 48 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -33,12 +33,12 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | Alerted (passed safety) | 109 | -0% (107) | -3% (105) | -8% (89) | 38% | 7 |
 | Alerted, first alert per coin only | 61 | -0% (59) | -4% (59) | -14% (49) | 33% | 7 |
 | Failed safety (not alerted) | 7 | +6% (7) | +6% (7) | -80% (5) | 40% | 2 |
-| Other candidates (not alerted) | 163 | -0% (155) | -5% (154) | -12% (137) | 34% | 20 |
+| Other candidates (not alerted) | 163 | -0% (156) | -5% (154) | -12% (138) | 35% | 20 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 69 | -1% (65) | -9% (64) | -19% (55) | 25% | 12 |
+| Score under 40 | 69 | -1% (66) | -9% (64) | -19% (56) | 27% | 12 |
 | Score 40-60 | 85 | -0% (82) | +0% (82) | -7% (74) | 41% | 8 |
 | Score 60+ | 125 | -0% (122) | -3% (120) | -9% (102) | 38% | 9 |
 
@@ -49,7 +49,7 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 |---|---|---|---|---|---|---|---|
 | Alerted (passed safety) | 84 | +13% | -19% | 12% | 4% | 30% | 12% |
 | Alerted, first alert per coin only | 44 | +17% | -21% | 18% | 5% | 43% | 23% |
-| Other candidates (not alerted) | 129 | +21% | -25% | 24% | 10% | 40% | 26% |
+| Other candidates (not alerted) | 130 | +21% | -25% | 25% | 11% | 40% | 26% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
 |---|---|---|---|---|---|
@@ -61,10 +61,10 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Alerted, first alert per coin only | Stop at -30% | 44 | -14% | -8% | -52% |
 | Alerted, first alert per coin only | Take profit at +100% | 44 | -13% | -18% | -100% |
 | Alerted, first alert per coin only | Stop -30% + take profit +100% | 44 | -14% | -7% | -52% |
-| Other candidates (not alerted) | Hold 24h | 129 | -13% | -14% | -100% |
-| Other candidates (not alerted) | Stop at -30% | 129 | -16% | -8% | -74% |
-| Other candidates (not alerted) | Take profit at +100% | 129 | -11% | -9% | -100% |
-| Other candidates (not alerted) | Stop -30% + take profit +100% | 129 | -14% | -6% | -59% |
+| Other candidates (not alerted) | Hold 24h | 130 | -13% | -14% | -100% |
+| Other candidates (not alerted) | Stop at -30% | 130 | -16% | -9% | -74% |
+| Other candidates (not alerted) | Take profit at +100% | 130 | -10% | -8% | -100% |
+| Other candidates (not alerted) | Stop -30% + take profit +100% | 130 | -15% | -6% | -59% |
 
 Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are missed. Peaks are understated and a stop can be jumped over, so these results lean optimistic. Stops fill at the price first seen beyond the line, not at the line; take-profits fill at exactly +100%. Costs and slippage are ignored.
 
@@ -74,7 +74,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
 | DexScreener lists | 162 | 62 | 145 | -9% | -10% | 41% |
-| GeckoTerminal trending only | 117 | 47 | 86 | -15% | -19% | 28% |
+| GeckoTerminal trending only | 117 | 47 | 87 | -14% | -18% | 29% |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
 ## Safety check coverage
