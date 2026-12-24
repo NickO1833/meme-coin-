@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-24 10:15,2026-12-24 09:50,SPC,solana,not alerted,0.0001562,stop,0.0001021,0.4,-3.46,no,https://dexscreener.com/solana/75ofhqmxnvdsauyet2ergpi3sjzgzgamcpexct9s3unq
 2026-12-24 09:15,2026-12-23 09:15,TWO,solana,repeat alert,0.002217,time,0.002022,24.0,-0.88,no,https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo
 2026-12-24 08:45,2026-12-24 08:33,OPTIMAS,ethereum,alerted,0.002833,stop,0.001385,0.2,-5.11,no,https://dexscreener.com/ethereum/0xa10891302de51ce925fdbea05137924eaed02332d7e96fdf766249e587315a70
 2026-12-24 08:25,2026-12-24 06:50,EQUI,ink,not alerted,0.00005518,target,0.00013795,1.6,15.00,yes,https://dexscreener.com/ink/0x60b5626da27626b6783cf86a75c71cf7bcaef0ff86f3ced7efc3282c20b5ed77
