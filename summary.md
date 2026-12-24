@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-24 01:20 UTC. 274 candidates logged, 108 alerted (60 distinct coins, 48 repeats)._
+_Updated 2026-12-24 01:25 UTC. 274 candidates logged, 108 alerted (60 distinct coins, 48 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 89 | 29 | 33% | -$60.34 | -$0.68 | +$15.00 | -$5.16 | 14 |
 | Alerted, first alert per coin only | 49 | 12 | 24% | -$55.93 | -$1.14 | +$15.00 | -$5.16 | 6 |
-| Other candidates (not alerted) | 143 | 42 | 29% | -$88.45 | -$0.62 | +$15.00 | -$10.00 | 15 |
+| Other candidates (not alerted) | 144 | 42 | 29% | -$91.64 | -$0.64 | +$15.00 | -$10.00 | 14 |
 
-Check against the old sell point (+$10): on the 232 trades that are closed under both rules, the current rule made -$148.79 and the old one -$110.39.
+Check against the old sell point (+$10): on the 233 trades that are closed under both rules, the current rule made -$151.98 and the old one -$113.58.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-24 01:25 | QUADRA | not alerted | stop | 22.9h | -$3.19 |
 | 2026-12-24 00:30 | SAPLING | alerted | stop | 11.5h | -$3.12 |
 | 2026-12-23 23:45 | CBUCKS | repeat alert | time | 24.0h | +$1.06 |
 | 2026-12-23 23:20 | SKYAI | repeat alert | stop | 20.8h | -$3.16 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-23 22:50 | FLOKIMAS | failed safety | target | 8.3h | +$15.00 |
 | 2026-12-23 22:45 | USELESS | not alerted | time | 24.0h | +$0.05 |
 | 2026-12-23 22:40 | ODALL | repeat alert | stop | 1.0h | -$3.03 |
-| 2026-12-23 22:35 | CLANKER | not alerted | stop | 1.6h | -$4.32 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
