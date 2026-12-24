@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-24 21:00 UTC. 321 candidates logged, 124 alerted (65 distinct coins, 59 repeats)._
+_Updated 2026-12-24 21:05 UTC. 321 candidates logged, 124 alerted (65 distinct coins, 59 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -33,12 +33,12 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | Alerted (passed safety) | 124 | -0% (122) | -3% (120) | -9% (103) | 35% | 7 |
 | Alerted, first alert per coin only | 65 | -0% (63) | -4% (64) | -14% (58) | 31% | 7 |
 | Failed safety (not alerted) | 9 | +2% (9) | +6% (7) | -80% (7) | 43% | 3 |
-| Other candidates (not alerted) | 188 | -0% (183) | -4% (180) | -13% (152) | 35% | 21 |
+| Other candidates (not alerted) | 188 | -0% (183) | -4% (180) | -13% (153) | 35% | 21 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 79 | +0% (78) | -7% (78) | -19% (63) | 27% | 13 |
+| Score under 40 | 79 | +0% (78) | -7% (78) | -20% (64) | 27% | 13 |
 | Score 40-60 | 100 | -0% (97) | -0% (93) | -7% (81) | 41% | 8 |
 | Score 60+ | 142 | -0% (139) | -3% (136) | -10% (118) | 36% | 10 |
 
@@ -49,7 +49,7 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 |---|---|---|---|---|---|---|---|
 | Alerted (passed safety) | 98 | +15% | -19% | 14% | 4% | 33% | 12% |
 | Alerted, first alert per coin only | 53 | +17% | -25% | 23% | 6% | 47% | 23% |
-| Other candidates (not alerted) | 144 | +22% | -26% | 27% | 13% | 42% | 28% |
+| Other candidates (not alerted) | 145 | +22% | -26% | 27% | 13% | 43% | 28% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
 |---|---|---|---|---|---|
@@ -61,10 +61,10 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Alerted, first alert per coin only | Stop at -30% | 53 | -16% | -10% | -52% |
 | Alerted, first alert per coin only | Take profit at +100% | 53 | -14% | -15% | -100% |
 | Alerted, first alert per coin only | Stop -30% + take profit +100% | 53 | -16% | -6% | -52% |
-| Other candidates (not alerted) | Hold 24h | 144 | -13% | -13% | -100% |
-| Other candidates (not alerted) | Stop at -30% | 144 | -17% | -8% | -74% |
-| Other candidates (not alerted) | Take profit at +100% | 144 | -10% | -6% | -100% |
-| Other candidates (not alerted) | Stop -30% + take profit +100% | 144 | -16% | -4% | -59% |
+| Other candidates (not alerted) | Hold 24h | 145 | -14% | -13% | -100% |
+| Other candidates (not alerted) | Stop at -30% | 145 | -18% | -8% | -74% |
+| Other candidates (not alerted) | Take profit at +100% | 145 | -11% | -6% | -100% |
+| Other candidates (not alerted) | Stop -30% + take profit +100% | 145 | -16% | -5% | -59% |
 
 Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are missed. Peaks are understated and a stop can be jumped over, so these results lean optimistic. Stops fill at the price first seen beyond the line, not at the line; take-profits fill at exactly +100%. Costs and slippage are ignored.
 
@@ -74,7 +74,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
 | DexScreener lists | 175 | 67 | 155 | -10% | -12% | 39% |
-| GeckoTerminal trending only | 146 | 57 | 107 | -12% | -15% | 29% |
+| GeckoTerminal trending only | 146 | 57 | 108 | -13% | -15% | 29% |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
 ## Safety check coverage
