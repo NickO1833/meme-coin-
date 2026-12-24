@@ -1,21 +1,22 @@
 # Screener results
-_Updated 2026-12-24 17:55 UTC. 314 candidates logged, 122 alerted (64 distinct coins, 58 repeats)._
+_Updated 2026-12-24 18:00 UTC. 314 candidates logged, 122 alerted (64 distinct coins, 58 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 97 | 31 | 32% | -$65.23 | -$0.67 | +$15.00 | -$5.16 | 20 |
+| Alerted, all alerts | 98 | 31 | 32% | -$68.37 | -$0.70 | +$15.00 | -$5.16 | 19 |
 | Alerted, first alert per coin only | 52 | 14 | 27% | -$52.65 | -$1.01 | +$15.00 | -$5.16 | 7 |
 | Other candidates (not alerted) | 157 | 46 | 29% | -$79.53 | -$0.51 | +$15.00 | -$10.00 | 27 |
 
-Check against the old sell point (+$10): on the 254 trades that are closed under both rules, the current rule made -$144.76 and the old one -$112.37.
+Check against the old sell point (+$10): on the 255 trades that are closed under both rules, the current rule made -$147.91 and the old one -$115.52.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-24 18:00 | SOLC | repeat alert | stop | 10.0h | -$3.14 |
 | 2026-12-24 17:40 | CLANKER | repeat alert | stop | 3.9h | -$3.18 |
 | 2026-12-24 17:30 | GUAC | not alerted | time | 24.0h | +$1.53 |
 | 2026-12-24 16:35 | KM | not alerted | target | 13.3h | +$15.00 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-24 10:55 | SENTRY | not alerted | time | 24.0h | +$6.01 |
 | 2026-12-24 10:15 | SPC | not alerted | stop | 0.4h | -$3.46 |
 | 2026-12-24 09:15 | TWO | repeat alert | time | 24.0h | -$0.88 |
-| 2026-12-24 08:45 | OPTIMAS | alerted | stop | 0.2h | -$5.11 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
