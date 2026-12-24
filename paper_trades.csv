@@ -1,4 +1,7 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-24 23:55,2026-12-23 23:55,CBUCKS,solana,repeat alert,0.003528,time,0.003805,24.0,0.79,yes,https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb
+2026-12-24 23:55,2026-12-24 23:00,KEKIMAS,ethereum,not alerted,0.006422,stop,0.003674,0.9,-4.28,no,https://dexscreener.com/ethereum/0x55d88893e4a8a2780225f16277231fa946661f0548385b59249a55d21336af32
+2026-12-24 23:50,2026-12-23 23:50,CBUCKS,solana,not alerted,0.003529,time,0.003805,24.0,0.78,yes,https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb
 2026-12-24 23:20,2026-12-24 08:30,Ladder,solana,not alerted,0.0001328,stop,7.943e-05,14.8,-4.02,no,https://dexscreener.com/solana/6ye6wwwspgoxm9v5cf99qy9651wfv2jw8jfuqy8rqzjf
 2026-12-24 23:00,2026-12-23 23:00,SKYNET,solana,alerted,0.004796,time,0.006052,24.0,2.62,yes,https://dexscreener.com/solana/fvgtd1d9b14pru6siqvpahtap1qmdkjthzgk6abou5r9
 2026-12-24 23:00,2026-12-23 23:00,doginme,base,not alerted,0.00005121,time,5.064e-05,24.0,-0.11,no,https://dexscreener.com/base/0xade9bcd4b968ee26bed102dd43a55f6a8c2416df
