@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-24 18:40 UTC. 318 candidates logged, 123 alerted (65 distinct coins, 58 repeats)._
+_Updated 2026-12-24 18:45 UTC. 318 candidates logged, 123 alerted (65 distinct coins, 58 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 100 | 31 | 31% | -$73.01 | -$0.73 | +$15.00 | -$5.16 | 18 |
 | Alerted, first alert per coin only | 53 | 14 | 26% | -$54.28 | -$1.02 | +$15.00 | -$5.16 | 7 |
-| Other candidates (not alerted) | 157 | 46 | 29% | -$79.53 | -$0.51 | +$15.00 | -$10.00 | 30 |
+| Other candidates (not alerted) | 158 | 46 | 29% | -$83.32 | -$0.53 | +$15.00 | -$10.00 | 29 |
 
-Check against the old sell point (+$10): on the 257 trades that are closed under both rules, the current rule made -$152.54 and the old one -$120.16.
+Check against the old sell point (+$10): on the 258 trades that are closed under both rules, the current rule made -$156.33 and the old one -$123.94.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-24 18:45 | QSOLC | not alerted | stop | 2.5h | -$3.79 |
 | 2026-12-24 18:35 | wojak | repeat alert | stop | 22.1h | -$3.01 |
 | 2026-12-24 18:30 | REPPO | alerted | time | 24.0h | -$1.63 |
 | 2026-12-24 18:00 | SOLC | repeat alert | stop | 10.0h | -$3.14 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-24 16:15 | CLAUDIA | repeat alert | time | 24.0h | -$1.36 |
 | 2026-12-24 16:00 | CLAUDIA | not alerted | time | 24.0h | -$1.20 |
 | 2026-12-24 11:30 | Qavvi | not alerted | stop | 4.8h | -$3.11 |
-| 2026-12-24 10:55 | SENTRY | not alerted | time | 24.0h | +$6.01 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
@@ -33,13 +33,13 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | Alerted (passed safety) | 123 | -0% (120) | -3% (116) | -9% (99) | 35% | 7 |
 | Alerted, first alert per coin only | 65 | -0% (62) | -4% (63) | -15% (56) | 30% | 7 |
 | Failed safety (not alerted) | 8 | +4% (8) | +6% (7) | -90% (6) | 33% | 3 |
-| Other candidates (not alerted) | 187 | -0% (177) | -4% (177) | -13% (152) | 35% | 21 |
+| Other candidates (not alerted) | 187 | -0% (178) | -4% (177) | -13% (152) | 35% | 21 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Score under 40 | 79 | -0% (77) | -7% (76) | -19% (63) | 27% | 13 |
-| Score 40-60 | 99 | -0% (92) | -0% (92) | -7% (81) | 41% | 8 |
+| Score 40-60 | 99 | -0% (93) | -0% (92) | -7% (81) | 41% | 8 |
 | Score 60+ | 140 | -0% (136) | -3% (132) | -10% (113) | 35% | 10 |
 
 ## 3. Price path and paper exit rules

@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-24 18:45,2026-12-24 16:15,QSOLC,solana,not alerted,0.0007408,stop,0.0004602,2.5,-3.79,no,https://dexscreener.com/solana/9mh3zrjpb2w56zzjpe58s9z1akf2qunmzxnlxw2gnarv
 2026-12-24 18:35,2026-12-23 20:30,wojak,ethereum,repeat alert,0.006424,stop,0.004493,22.1,-3.01,no,https://dexscreener.com/ethereum/0xcd9ecf0d30eff19e09720e9d55e73a6e98f96a7b8b66851101ed0601cb30ce19
 2026-12-24 18:30,2026-12-23 18:30,REPPO,base,alerted,0.01745,time,0.0146,24.0,-1.63,no,https://dexscreener.com/base/0xdf7470b0fc66f216ad687416958c115e72aad1fb
 2026-12-24 18:00,2026-12-24 08:00,SOLC,solana,repeat alert,0.003360,stop,0.002304,10.0,-3.14,no,https://dexscreener.com/solana/3eezxpgc5z3ezx1ymqmxyeko96hohke8dxpnqaq9qntc
