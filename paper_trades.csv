@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-25 11:20,2026-12-24 23:15,SKYNET,solana,not alerted,0.005997,stop,0.004187,12.1,-3.02,no,https://dexscreener.com/solana/ewhjzam3t89x8d8wuj5wrp1tmw8cbfjuysf837ebd5wo
 2026-12-25 10:50,2026-12-24 10:50,中文币,bsc,not alerted,0.0006395,time,0.0007208,24.0,1.27,yes,https://dexscreener.com/bsc/0x46eca2a7377b8a2e53c85d7c97b0a7ac72399279
 2026-12-25 10:25,2026-12-25 04:55,KEKIUS,solana,not alerted,0.0001893,stop,0.0001289,5.5,-3.19,no,https://dexscreener.com/solana/d82cfwxyfnnsmwmpnamtxm6t2uw3ngx7n4zx9of3m3nf
 2026-12-25 10:15,2026-12-25 08:15,Pepemas,ethereum,failed safety,0.008070,stop,0.005459,2.0,-3.24,no,https://dexscreener.com/ethereum/0x61593bd74acab9fc7f09a8729534517c65564bc274e5b2d7732c6f6836a31b92
