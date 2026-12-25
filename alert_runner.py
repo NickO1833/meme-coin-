@@ -114,7 +114,7 @@ def main():
         ok = res["status"] == "pass" or (res["status"] == "unknown" and not require_safety)
         if not ok:
             entries.append({"pair": p, "score": score, "alerted": False,
-                            "safety": res["status"], "notes": res["notes"]})
+                            "safety": res["status"], "notes": res["notes"], "metrics": res.get("metrics")})
             continue
 
         sym = p["baseToken"]["symbol"].encode("ascii", "ignore").decode() or "TOKEN"
@@ -129,12 +129,12 @@ def main():
         except Exception as e:
             print(f"alert failed for {sym}: {e}", file=sys.stderr)
             entries.append({"pair": p, "score": score, "alerted": False, "safety": res["status"],
-                            "notes": res["notes"] + ["alert send failed"]})
+                            "notes": res["notes"] + ["alert send failed"], "metrics": res.get("metrics")})
             continue
         seen[key] = now
         sent += 1
         entries.append({"pair": p, "score": score, "alerted": True,
-                        "safety": res["status"], "notes": res["notes"]})
+                        "safety": res["status"], "notes": res["notes"], "metrics": res.get("metrics")})
 
     with open(SEEN_FILE, "w") as f:
         json.dump(seen, f)

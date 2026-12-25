@@ -19,6 +19,7 @@ sell taxes, owner can reclaim control, etc.). They do not catch everything. A to
 can pass and still be dumped on you by insiders who hold a big share of the supply.
 """
 import json
+import math
 import os
 import time
 
@@ -41,8 +42,102 @@ def _num(x):
         return None
 
 
+def _fnum(x):
+    """_num, but NaN and infinity count as missing. Used only by the research-log numbers."""
+    v = _num(x)
+    return v if v is not None and math.isfinite(v) else None
+
+
 def _unknown(note):
     return {"status": "unknown", "notes": [note]}
+
+
+def _pct(x):
+    """A percentage rounded to 2 places, or None if it is missing or not between 0 and 100."""
+    v = _fnum(x)
+    return round(v, 2) if v is not None and 0 <= v <= 100.5 else None
+
+
+def _solana_metrics(addr, summary):
+    """Holder numbers for the research log. NOT part of the verdict: check() only calls this after
+    the verdict is settled, and any error here just leaves the numbers blank.
+    rug_score and lp_locked_pct come from the summary we already have; the rest need RugCheck's full
+    report (topHolders[].pct is a percent, not a fraction; creatorBalance and token.supply are raw)."""
+    m = {}
+    score = _fnum(summary.get("score_normalised"))
+    if score is not None:
+        m["rug_score"] = int(score)
+    m["lp_locked_pct"] = _pct(summary.get("lpLockedPct"))
+    time.sleep(0.5)  # be polite: this is a second call to the same free API
+    try:
+        rep = get(f"https://api.rugcheck.xyz/v1/tokens/{addr}/report")
+    except Exception:
+        rep = None  # keep the numbers we already have from the summary
+    if not isinstance(rep, dict):
+        return {k: v for k, v in m.items() if v is not None}
+    pools, best_liq, best_locked = set(), -1.0, None
+    for mk in rep.get("markets") or []:
+        if not isinstance(mk, dict):
+            continue
+        for k in ("pubkey", "liquidityA", "liquidityB"):
+            if mk.get(k):
+                pools.add(mk[k])
+        for k in ("liquidityAAccount", "liquidityBAccount"):
+            if isinstance(mk.get(k), dict) and mk[k].get("owner"):
+                pools.add(mk[k]["owner"])
+        lp = mk.get("lp") if isinstance(mk.get("lp"), dict) else {}
+        liq = (_fnum(lp.get("quoteUSD")) or 0) + (_fnum(lp.get("baseUSD")) or 0)
+        locked = _pct(lp.get("lpLockedPct"))
+        if locked is not None and liq > best_liq:  # remember the biggest pool's figure, used if the summary has none
+            best_liq, best_locked = liq, locked
+    if m.get("lp_locked_pct") is None and best_locked is not None:
+        m["lp_locked_pct"] = best_locked
+    holders = [h for h in rep.get("topHolders") or []
+               if isinstance(h, dict) and _pct(h.get("pct")) is not None  # junk or out-of-range shares are dropped
+               and h.get("address") not in pools and h.get("owner") not in pools]
+    holders.sort(key=lambda h: -float(h["pct"]))
+    if holders:
+        m["top1_pct"] = _pct(holders[0]["pct"])
+        m["top10_pct"] = _pct(sum(float(h["pct"]) for h in holders[:10]))
+        m["insider_pct"] = _pct(sum(float(h["pct"]) for h in holders if h.get("insider") is True))
+    supply = _fnum((rep.get("token") or {}).get("supply")) if isinstance(rep.get("token"), dict) else None
+    bal = _fnum(rep.get("creatorBalance"))
+    if supply and supply > 0 and bal is not None:
+        m["creator_pct"] = _pct(bal / supply * 100)
+    return {k: v for k, v in m.items() if v is not None}
+
+
+def _evm_metrics(t):
+    """Holder numbers from the GoPlus response we already have (percent fields are fractions).
+    top10_pct and top1_pct count wallets only: contracts (pools, lockers) and burn addresses are left out."""
+    m = {}
+    hc = _fnum(t.get("holder_count"))
+    if hc is not None and hc >= 0:
+        m["holders"] = int(hc)
+    cp = _fnum(t.get("creator_percent"))
+    if cp is not None:
+        m["creator_pct"] = _pct(cp * 100)
+    wallets = []
+    for h in t.get("holders") or []:
+        if not isinstance(h, dict):
+            continue
+        tag, a = str(h.get("tag") or "").lower(), str(h.get("address") or "").lower()
+        if (h.get("is_contract") in (1, "1") or "dead" in tag or "burn" in tag
+                or a.endswith("dead") or a == "0x0000000000000000000000000000000000000000"):
+            continue
+        p = _fnum(h.get("percent"))
+        if p is not None:
+            wallets.append(p * 100)
+    wallets.sort(reverse=True)
+    if wallets:
+        m["top1_pct"] = _pct(wallets[0])
+        m["top10_pct"] = _pct(sum(wallets[:10]))
+    lp = [h for h in t.get("lp_holders") or [] if isinstance(h, dict)]
+    total = sum(_fnum(h.get("percent")) or 0 for h in lp)
+    if total > 0:
+        locked = sum(_fnum(h.get("percent")) or 0 for h in lp if h.get("is_locked") in (1, "1"))
+        m["lp_locked_pct"] = _pct(locked / total * 100)
+    return {k: v for k, v in m.items() if v is not None}
 
 
 def _solana(addr):
@@ -58,11 +153,17 @@ def _solana(addr):
         elif level == "warn":
             warns.append(name)
     if fails:
-        return {"status": "fail", "notes": ["rugcheck: " + "; ".join(fails[:4])]}
-    notes = ["rugcheck: no danger flags"]
-    if warns:
-        notes.append("warnings: " + "; ".join(warns[:3]))
-    return {"status": "pass", "notes": notes}
+        r = {"status": "fail", "notes": ["rugcheck: " + "; ".join(fails[:4])]}
+    else:
+        notes = ["rugcheck: no danger flags"]
+        if warns:
+            notes.append("warnings: " + "; ".join(warns[:3]))
+        r = {"status": "pass", "notes": notes}
+    try:  # the verdict above is final; this can only add numbers
+        r["metrics"] = _solana_metrics(addr, data)
+    except Exception:
+        pass
+    return r
 
 
 def _evm(chain, addr):
@@ -100,12 +201,18 @@ def _evm(chain, addr):
         if v is not None and v > MAX_TAX:
             fails.append(f"{label} {v * 100:.0f}%")
     if fails:
-        return {"status": "fail", "notes": ["goplus: " + "; ".join(fails)]}
-    notes = ["goplus: no red flags"]
-    hc = t.get("holder_count")
-    if hc:
-        notes.append(f"{hc} holders")
-    return {"status": "pass", "notes": notes}
+        r = {"status": "fail", "notes": ["goplus: " + "; ".join(fails)]}
+    else:
+        notes = ["goplus: no red flags"]
+        hc = t.get("holder_count")
+        if hc:
+            notes.append(f"{hc} holders")
+        r = {"status": "pass", "notes": notes}
+    try:  # the verdict above is final; this can only add numbers
+        r["metrics"] = _evm_metrics(t)
+    except Exception:
+        pass
+    return r
 
 
 def _load():
@@ -139,5 +246,6 @@ def check(chain, addr):
     if r["status"] != "unknown":
         cache[key] = {"t": now, "r": r}
         _save(cache)
+    print(f"safety check {chain}:{addr[:8]}.. -> {r['status']}, holder numbers: {r.get('metrics') or 'none'}")
     time.sleep(0.5)  # be polite to free APIs
     return r

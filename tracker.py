@@ -31,6 +31,7 @@ Honesty notes:
 """
 import csv
 import os
+import random
 import statistics
 import time
 
@@ -41,7 +42,10 @@ SUMMARY = "summary.md"
 FIELDS = ["ts", "chain", "address", "symbol", "score", "alerted", "safety", "safety_notes",
           "entry_price", "liq_usd", "fdv_usd", "chg_1h", "chg_6h", "chg_24h",
           "buy_sell_1h", "vol_accel", "age_h", "p1h", "p6h", "p24h",
-          "peak_price", "low_price", "t_up50", "t_up100", "t_up150", "t_dn30", "t_dn50", "source", "url"]
+          "peak_price", "low_price", "t_up50", "t_up100", "t_up150", "t_dn30", "t_dn50",
+          # Holder numbers from the safety check; only filled for coins that reach it (see safety.py).
+          "holders", "top10_pct", "top1_pct", "insider_pct", "creator_pct", "lp_locked_pct", "rug_score",
+          "source", "url"]
 HORIZONS = [("p1h", 3600), ("p6h", 6 * 3600), ("p24h", 24 * 3600)]
 TRACK_S = 24 * 3600  # how long each row's price path is sampled
 # First sample at or beyond each threshold (vs entry price) is stored as "unix_ts@price".
@@ -64,6 +68,12 @@ PT_RULE = (f"Rule: buy ${PT_STAKE:.0f} of the coin at the price when it is logge
            f"was moved from +${PT_OLD_TARGET_PROFIT:.0f} (price doubled) to +${PT_TARGET_PROFIT:.0f}; every "
            "trade, old ones included, is scored under the current rule.")
 DEDUPE_S = 24 * 3600
+# Side-by-side tests (added Dec 22): the same paper trade, but skipping the coins a stricter rule would
+# not have bought. The rules came from looking at data up to 09:05 UTC on Dec 22, so only coins logged
+# after FORWARD_START (09:10 UTC) count. That keeps the test fair.
+FORWARD_START = 1797930600
+YOUNG_HOURS = 48  # rule 1: skip coins younger than this when logged
+PUMPED_PCT = 100  # rule 2: skip coins already up this much (or more) over the 24h before logging
 
 
 def _tolerance(h):
@@ -103,6 +113,7 @@ def _row(entry, now):
     vol24, vol1 = vol.get("h24") or 0, vol.get("h1") or 0
     created = p.get("pairCreatedAt")
     start = _start_price(p)
+    m = entry.get("metrics") or {}  # holder numbers from the safety check, when there was one
     return {
         "ts": int(now),
         "chain": p["chainId"],
@@ -122,6 +133,10 @@ def _row(entry, now):
         "p1h": "", "p6h": "", "p24h": "",
         "peak_price": start, "low_price": start,
         "t_up50": "", "t_up100": "", "t_up150": "", "t_dn30": "", "t_dn50": "",
+        "holders": m.get("holders", ""), "top10_pct": m.get("top10_pct", ""),
+        "top1_pct": m.get("top1_pct", ""), "insider_pct": m.get("insider_pct", ""),
+        "creator_pct": m.get("creator_pct", ""), "lp_locked_pct": m.get("lp_locked_pct", ""),
+        "rug_score": m.get("rug_score", ""),
         "source": entry.get("source", "dex"),
         "url": p.get("url", ""),
     }
@@ -448,6 +463,87 @@ def _paper_section(rows, now):
     return lines + [""]
 
 
+def _to_float(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return None
+
+
+def _skips_young(r):
+    age = _to_float(r.get("age_h"))
+    return age is not None and age < YOUNG_HOURS  # age unknown -> not skipped
+
+
+def _skips_pumped(r):
+    chg = _to_float(r.get("chg_24h"))
+    return chg is not None and chg >= PUMPED_PCT  # change unknown -> not skipped
+
+
+def _luck(kept, skipped, tries=4000):
+    """Chance of a gap in favor of `kept` at least this big if the rule did nothing: shuffle the
+    trades between the two sides many times. None while either side has under 10 trades."""
+    if len(kept) < 10 or len(skipped) < 10:
+        return None
+    kept, skipped = sorted(kept), sorted(skipped)  # so the number does not depend on the order of the trades
+    pooled, k = kept + skipped, len(kept)
+    total, n = sum(pooled), len(pooled)
+    gap = sum(kept) / k - sum(skipped) / len(skipped)
+    rng = random.Random(7)  # fixed seed, so the number does not jitter from run to run
+    hits = 0
+    for _ in range(tries):
+        s = sum(rng.sample(pooled, k))
+        if s / k - (total - s) / (n - k) >= gap - 1e-9:
+            hits += 1
+    return (hits + 1) / (tries + 1)
+
+
+def _forward_section(rows, now):
+    start = _utc(FORWARD_START)
+    lines = ["## Side-by-side tests: would a stricter rule lose less?",
+             f"The same paper trade as above, but each rule skips the coins it would not have bought. "
+             f"Only coins logged since {start} UTC count, because these rules were found by looking at "
+             "earlier data and the earlier coins would flatter them. A coin counts once it has had its "
+             "full 24 hours: trades that hit a stop or a target close early while slow ones are still "
+             "running, so counting trades as they close would skew the early numbers. Phone alerts are "
+             "not changed by any of this.", ""]
+    fresh = [r for r in rows if int(r["ts"]) >= FORWARD_START]
+    young = [r for r in fresh if now - int(r["ts"]) < TRACK_S]  # still inside their first 24 hours
+    n_open = len(young)
+    mine = [t for t in _paper_trades(rows, now)[0]
+            if int(t["row"]["ts"]) >= FORWARD_START and now - int(t["row"]["ts"]) >= TRACK_S]
+    if not mine:
+        msg = f"Nothing to compare yet: {len(fresh)} coins logged since the start, {n_open} still in their first day."
+        if young:
+            msg += f" The first one counts at {_utc(min(int(r['ts']) for r in young) + TRACK_S)} UTC."
+        return lines + [msg, ""]
+    rules = [(f"Skip coins under {YOUNG_HOURS // 24} days old", _skips_young),
+             (f"Skip coins already up {PUMPED_PCT}%+ the day before", _skips_pumped),
+             ("Skip both kinds", lambda r: _skips_young(r) or _skips_pumped(r))]
+    allp = [t["pnl"] for t in mine]
+    lines += ["| Rule | Bought: trades | Bought: avg per trade | Skipped: trades | Skipped: avg per trade "
+              "| Chance the gap is luck |", "|---|---|---|---|---|---|",
+              f"| Buy everything (what the bot does) | {len(allp)} | {_money(sum(allp) / len(allp))} | - | - | - |"]
+    for name, skips in rules:
+        kept = [t["pnl"] for t in mine if not skips(t["row"])]
+        skipped = [t["pnl"] for t in mine if skips(t["row"])]
+        luck = _luck(kept, skipped)
+        lines.append(
+            f"| {name} | {len(kept)} | {_money(sum(kept) / len(kept)) if kept else '-'} | {len(skipped)} | "
+            f"{_money(sum(skipped) / len(skipped)) if skipped else '-'} | "
+            f"{f'{luck * 100:.0f}%' if luck is not None else 'too few yet'} |")
+    lines += ["", f"Trades counted so far: {len(mine)}. Newer ones still in their first day, not counted yet: "
+              f"{n_open}. A rule is "
+              "working if its 'Bought' column loses less than its 'Skipped' column and the luck number is "
+              "small (under about 5%). Three rules are tried at once, so one small number on its own can "
+              "still be luck, and with fewer than about 50 trades on a side any gap is a hint, not a "
+              "result. Even a rule that works only makes money if its 'Bought' column is above $0.00.",
+              "Holder numbers (top-holder share, insider share, creator share, locked liquidity) are also being "
+              "logged in candidates_log.csv for coins that reach the safety check. We will look at them once "
+              "there are enough.", ""]
+    return lines
+
+
 def _source_table(rows):
     lines = ["| Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |",
              "|---|---|---|---|---|---|---|"]
@@ -549,6 +645,7 @@ def write_summary(rows=None, now=None):
              f"{len(rows)} candidates logged, {len(alerted)} alerted "
              f"({len(first)} distinct coins, {len(alerted) - len(first)} repeats)._", "",
              *_paper_section(rows, now),
+             *_forward_section(rows, now),
              "## 1. Did alerted coins beat the rest, and did safety checks help?",
              *_table([("Alerted (passed safety)", alerted),
                       ("Alerted, first alert per coin only", first),
