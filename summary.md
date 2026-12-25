@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-25 05:45 UTC. 339 candidates logged, 133 alerted (71 distinct coins, 62 repeats)._
+_Updated 2026-12-25 05:50 UTC. 339 candidates logged, 133 alerted (71 distinct coins, 62 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 111 | 33 | 30% | -$85.62 | -$0.77 | +$15.00 | -$5.16 | 17 |
 | Alerted, first alert per coin only | 60 | 15 | 25% | -$62.91 | -$1.05 | +$15.00 | -$5.16 | 6 |
-| Other candidates (not alerted) | 173 | 56 | 32% | -$62.46 | -$0.36 | +$15.00 | -$10.00 | 25 |
+| Other candidates (not alerted) | 174 | 56 | 32% | -$65.62 | -$0.38 | +$15.00 | -$10.00 | 24 |
 
-Check against the old sell point (+$10): on the 284 trades that are closed under both rules, the current rule made -$148.08 and the old one -$89.22.
+Check against the old sell point (+$10): on the 285 trades that are closed under both rules, the current rule made -$151.25 and the old one -$92.39.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-25 05:50 | MOOVEON | not alerted | stop | 12.2h | -$3.17 |
 | 2026-12-25 05:38 | SKYAI | repeat alert | stop | 23.4h | -$3.24 |
 | 2026-12-25 05:30 | KEKIMAS | alerted | stop | 2.7h | -$3.02 |
 | 2026-12-25 05:15 | AZL | not alerted | time | 24.0h | +$5.56 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-25 02:45 | SKYAI | not alerted | time | 24.0h | +$0.78 |
 | 2026-12-25 02:05 | INKCELS | not alerted | time | 24.0h | +$1.63 |
 | 2026-12-25 01:30 | doginme | alerted | time | 24.0h | -$0.60 |
-| 2026-12-25 01:15 | GOAT | not alerted | stop | 3.2h | -$3.18 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
