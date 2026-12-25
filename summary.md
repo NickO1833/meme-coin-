@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-25 11:50 UTC. 351 candidates logged, 139 alerted (74 distinct coins, 65 repeats)._
+_Updated 2026-12-25 11:55 UTC. 351 candidates logged, 139 alerted (74 distinct coins, 65 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 116 | 36 | 31% | -$84.32 | -$0.73 | +$15.00 | -$5.16 | 18 |
 | Alerted, first alert per coin only | 62 | 16 | 26% | -$64.68 | -$1.04 | +$15.00 | -$5.16 | 7 |
-| Other candidates (not alerted) | 185 | 62 | 34% | -$62.17 | -$0.34 | +$15.00 | -$10.00 | 19 |
+| Other candidates (not alerted) | 186 | 63 | 34% | -$47.17 | -$0.25 | +$15.00 | -$10.00 | 18 |
 
-Check against the old sell point (+$10): on the 301 trades that are closed under both rules, the current rule made -$146.49 and the old one -$92.63.
+Check against the old sell point (+$10): on the 302 trades that are closed under both rules, the current rule made -$131.49 and the old one -$82.63.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-25 11:55 | ZECT | not alerted | target | 14.8h | +$15.00 |
 | 2026-12-25 11:40 | 中文币 | alerted | time | 24.0h | +$1.37 |
 | 2026-12-25 11:20 | SKYNET | not alerted | stop | 12.1h | -$3.02 |
 | 2026-12-25 10:50 | 中文币 | not alerted | time | 24.0h | +$1.27 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-25 09:20 | SKYNET | repeat alert | stop | 9.8h | -$3.02 |
 | 2026-12-25 09:15 | TWO | not alerted | time | 24.0h | -$1.45 |
 | 2026-12-25 09:15 | LAURA | not alerted | time | 24.0h | +$0.03 |
-| 2026-12-25 08:40 | DOUGH | alerted | stop | 11.2h | -$3.14 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
