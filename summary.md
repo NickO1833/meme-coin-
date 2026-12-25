@@ -1,21 +1,22 @@
 # Screener results
-_Updated 2026-12-25 16:05 UTC. 360 candidates logged, 143 alerted (77 distinct coins, 66 repeats)._
+_Updated 2026-12-25 16:10 UTC. 360 candidates logged, 143 alerted (77 distinct coins, 66 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 122 | 37 | 30% | -$78.04 | -$0.64 | +$15.00 | -$5.16 | 16 |
+| Alerted, all alerts | 123 | 37 | 30% | -$81.45 | -$0.66 | +$15.00 | -$5.16 | 15 |
 | Alerted, first alert per coin only | 65 | 17 | 26% | -$56.08 | -$0.86 | +$15.00 | -$5.16 | 7 |
 | Other candidates (not alerted) | 195 | 68 | 35% | -$56.55 | -$0.29 | +$15.00 | -$10.00 | 14 |
 
-Check against the old sell point (+$10): on the 317 trades that are closed under both rules, the current rule made -$134.59 and the old one -$90.73.
+Check against the old sell point (+$10): on the 318 trades that are closed under both rules, the current rule made -$138.00 and the old one -$94.14.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-25 16:10 | Jesus | repeat alert | stop | 22.7h | -$3.41 |
 | 2026-12-25 15:25 | RIZOMAS | alerted | target | 5.2h | +$15.00 |
 | 2026-12-25 15:15 | BIRB | failed safety | time | 24.0h | +$0.89 |
 | 2026-12-25 14:45 | RATS | repeat alert | time | 24.0h | -$0.70 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-25 13:50 | GIRK | not alerted | time | 24.0h | +$5.38 |
 | 2026-12-25 13:50 | Imagine | not alerted | stop | 19.8h | -$3.01 |
 | 2026-12-25 13:45 | USELESS | repeat alert | time | 24.0h | -$0.43 |
-| 2026-12-25 13:35 | FKFS | not alerted | stop | 0.7h | -$9.87 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
