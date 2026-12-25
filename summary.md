@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-25 17:50 UTC. 363 candidates logged, 145 alerted (78 distinct coins, 67 repeats)._
+_Updated 2026-12-25 17:55 UTC. 363 candidates logged, 145 alerted (78 distinct coins, 67 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 126 | 38 | 30% | -$94.27 | -$0.75 | +$15.00 | -$9.72 | 14 |
 | Alerted, first alert per coin only | 67 | 17 | 25% | -$69.08 | -$1.03 | +$15.00 | -$9.72 | 6 |
-| Other candidates (not alerted) | 197 | 68 | 35% | -$66.76 | -$0.34 | +$15.00 | -$10.00 | 13 |
+| Other candidates (not alerted) | 198 | 68 | 34% | -$70.54 | -$0.36 | +$15.00 | -$10.00 | 12 |
 
-Check against the old sell point (+$10): on the 323 trades that are closed under both rules, the current rule made -$161.03 and the old one -$117.16.
+Check against the old sell point (+$10): on the 324 trades that are closed under both rules, the current rule made -$164.81 and the old one -$120.94.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-25 17:55 | JESUS | not alerted | stop | 2.2h | -$3.78 |
 | 2026-12-25 17:10 | KEKIUS | not alerted | stop | 1.4h | -$9.72 |
 | 2026-12-25 17:10 | KEKIUS | alerted | stop | 0.4h | -$9.72 |
 | 2026-12-25 16:45 | testicle | repeat alert | time | 24.0h | +$0.18 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-25 15:25 | RIZOMAS | alerted | target | 5.2h | +$15.00 |
 | 2026-12-25 15:15 | BIRB | failed safety | time | 24.0h | +$0.89 |
 | 2026-12-25 14:45 | RATS | repeat alert | time | 24.0h | -$0.70 |
-| 2026-12-25 14:34 | testicle | not alerted | time | 24.0h | +$0.69 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
