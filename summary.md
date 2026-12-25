@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-25 15:10 UTC. 357 candidates logged, 143 alerted (77 distinct coins, 66 repeats)._
+_Updated 2026-12-25 15:15 UTC. 357 candidates logged, 143 alerted (77 distinct coins, 66 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 121 | 36 | 30% | -$93.04 | -$0.77 | +$15.00 | -$5.16 | 17 |
 | Alerted, first alert per coin only | 64 | 16 | 25% | -$71.08 | -$1.11 | +$15.00 | -$5.16 | 8 |
-| Other candidates (not alerted) | 194 | 67 | 35% | -$57.45 | -$0.30 | +$15.00 | -$10.00 | 12 |
+| Other candidates (not alerted) | 195 | 68 | 35% | -$56.55 | -$0.29 | +$15.00 | -$10.00 | 11 |
 
-Check against the old sell point (+$10): on the 315 trades that are closed under both rules, the current rule made -$150.49 and the old one -$101.63.
+Check against the old sell point (+$10): on the 316 trades that are closed under both rules, the current rule made -$149.59 and the old one -$100.73.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-25 15:15 | BIRB | failed safety | time | 24.0h | +$0.89 |
 | 2026-12-25 14:45 | RATS | repeat alert | time | 24.0h | -$0.70 |
 | 2026-12-25 14:34 | testicle | not alerted | time | 24.0h | +$0.69 |
 | 2026-12-25 14:30 | 67 | not alerted | time | 24.0h | +$1.42 |
@@ -25,14 +26,13 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-25 13:45 | USELESS | repeat alert | time | 24.0h | -$0.43 |
 | 2026-12-25 13:35 | FKFS | not alerted | stop | 0.7h | -$9.87 |
 | 2026-12-25 13:12 | ZECT | alerted | stop | 1.7h | -$3.38 |
-| 2026-12-25 12:50 | Ladder | not alerted | stop | 4.3h | -$4.02 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Alerted (passed safety) | 143 | -0% (139) | -2% (137) | -9% (120) | 34% | 8 |
 | Alerted, first alert per coin only | 77 | -0% (74) | -4% (72) | -13% (64) | 31% | 8 |
-| Failed safety (not alerted) | 10 | +2% (10) | +3% (10) | -80% (7) | 43% | 3 |
+| Failed safety (not alerted) | 10 | +2% (10) | +3% (10) | -39% (8) | 50% | 3 |
 | Other candidates (not alerted) | 204 | -0% (198) | -4% (202) | -10% (180) | 41% | 22 |
 
 ## 2. Does a higher score mean better outcomes?
@@ -40,7 +40,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 |---|---|---|---|---|---|---|
 | Score under 40 | 88 | +0% (87) | -7% (87) | -15% (78) | 38% | 13 |
 | Score 40-60 | 107 | -0% (103) | -0% (106) | -6% (93) | 42% | 9 |
-| Score 60+ | 162 | -0% (157) | -2% (156) | -9% (136) | 35% | 11 |
+| Score 60+ | 162 | -0% (157) | -2% (156) | -9% (137) | 36% | 11 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
@@ -74,7 +74,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
 | DexScreener lists | 183 | 70 | 170 | -7% | -9% | 44% |
-| GeckoTerminal trending only | 172 | 71 | 137 | -11% | -11% | 31% |
+| GeckoTerminal trending only | 172 | 71 | 138 | -11% | -11% | 32% |
 | Found by both | 2 | 2 | 0 | - | - | - |
 
 ## Safety check coverage
