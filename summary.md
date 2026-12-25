@@ -1,21 +1,22 @@
 # Screener results
-_Updated 2026-12-25 08:35 UTC. 349 candidates logged, 137 alerted (72 distinct coins, 65 repeats)._
+_Updated 2026-12-25 08:40 UTC. 349 candidates logged, 137 alerted (72 distinct coins, 65 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 113 | 35 | 31% | -$79.52 | -$0.70 | +$15.00 | -$5.16 | 19 |
-| Alerted, first alert per coin only | 60 | 15 | 25% | -$62.91 | -$1.05 | +$15.00 | -$5.16 | 7 |
+| Alerted, all alerts | 114 | 35 | 31% | -$82.66 | -$0.73 | +$15.00 | -$5.16 | 18 |
+| Alerted, first alert per coin only | 61 | 15 | 25% | -$66.05 | -$1.08 | +$15.00 | -$5.16 | 6 |
 | Other candidates (not alerted) | 178 | 59 | 33% | -$67.58 | -$0.38 | +$15.00 | -$10.00 | 26 |
 
-Check against the old sell point (+$10): on the 291 trades that are closed under both rules, the current rule made -$147.10 and the old one -$88.24.
+Check against the old sell point (+$10): on the 292 trades that are closed under both rules, the current rule made -$150.24 and the old one -$91.38.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-25 08:40 | DOUGH | alerted | stop | 11.2h | -$3.14 |
 | 2026-12-25 08:30 | GRIFFAIN | repeat alert | time | 24.0h | +$0.38 |
 | 2026-12-25 08:15 | GPRO | not alerted | time | 24.0h | +$0.62 |
 | 2026-12-25 07:45 | ZOGE | repeat alert | time | 24.0h | +$5.72 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-25 05:50 | MOOVEON | not alerted | stop | 12.2h | -$3.17 |
 | 2026-12-25 05:38 | SKYAI | repeat alert | stop | 23.4h | -$3.24 |
 | 2026-12-25 05:30 | KEKIMAS | alerted | stop | 2.7h | -$3.02 |
-| 2026-12-25 05:15 | AZL | not alerted | time | 24.0h | +$5.56 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
