@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-25 09:30,2026-12-25 06:15,RIZOMAS,ethereum,not alerted,0.001009,target,0.0025225,3.3,15.00,yes,https://dexscreener.com/ethereum/0x6cb54b4663c08dc6405a22f7e8f00f0cd86296e45e2e7a5d7c6e36b0dc159abe
 2026-12-25 09:20,2026-12-24 23:30,SKYNET,solana,repeat alert,0.006702,stop,0.004676,9.8,-3.02,no,https://dexscreener.com/solana/ewhjzam3t89x8d8wuj5wrp1tmw8cbfjuysf837ebd5wo
 2026-12-25 09:15,2026-12-24 09:15,TWO,solana,not alerted,0.001990,time,0.001702,24.0,-1.45,no,https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo
 2026-12-25 09:15,2026-12-24 09:15,LAURA,solana,not alerted,0.0008595,time,0.0008618,24.0,0.03,yes,https://dexscreener.com/solana/8xak2nrsqhpvkpeagb8emmzzn9irq2qpcxdcqt8picfw

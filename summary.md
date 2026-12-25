@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-25 09:25 UTC. 349 candidates logged, 137 alerted (72 distinct coins, 65 repeats)._
+_Updated 2026-12-25 09:30 UTC. 349 candidates logged, 137 alerted (72 distinct coins, 65 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 115 | 35 | 30% | -$85.68 | -$0.75 | +$15.00 | -$5.16 | 17 |
 | Alerted, first alert per coin only | 61 | 15 | 25% | -$66.05 | -$1.08 | +$15.00 | -$5.16 | 6 |
-| Other candidates (not alerted) | 180 | 60 | 33% | -$69.00 | -$0.38 | +$15.00 | -$10.00 | 24 |
+| Other candidates (not alerted) | 181 | 61 | 34% | -$54.00 | -$0.30 | +$15.00 | -$10.00 | 23 |
 
-Check against the old sell point (+$10): on the 295 trades that are closed under both rules, the current rule made -$154.68 and the old one -$95.82.
+Check against the old sell point (+$10): on the 296 trades that are closed under both rules, the current rule made -$139.68 and the old one -$85.82.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-25 09:30 | RIZOMAS | not alerted | target | 3.3h | +$15.00 |
 | 2026-12-25 09:20 | SKYNET | repeat alert | stop | 9.8h | -$3.02 |
 | 2026-12-25 09:15 | TWO | not alerted | time | 24.0h | -$1.45 |
 | 2026-12-25 09:15 | LAURA | not alerted | time | 24.0h | +$0.03 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-25 07:45 | ZOGE | repeat alert | time | 24.0h | +$5.72 |
 | 2026-12-25 07:45 | GRIFFAIN | not alerted | time | 24.0h | +$0.30 |
 | 2026-12-25 06:55 | TULSA | not alerted | time | 24.0h | +$0.38 |
-| 2026-12-25 06:00 | Ultron | not alerted | stop | 1.0h | -$3.26 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
@@ -33,13 +33,13 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | Alerted (passed safety) | 137 | -0% (135) | -3% (132) | -9% (114) | 35% | 8 |
 | Alerted, first alert per coin only | 72 | -0% (70) | -4% (70) | -13% (62) | 31% | 8 |
 | Failed safety (not alerted) | 10 | +2% (10) | +6% (9) | -80% (7) | 43% | 3 |
-| Other candidates (not alerted) | 202 | -0% (196) | -4% (195) | -10% (174) | 39% | 22 |
+| Other candidates (not alerted) | 202 | -0% (197) | -4% (195) | -10% (174) | 39% | 22 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Score under 40 | 87 | +0% (86) | -7% (84) | -16% (73) | 36% | 13 |
-| Score 40-60 | 106 | -0% (102) | -0% (102) | -7% (92) | 41% | 9 |
+| Score 40-60 | 106 | -0% (103) | -0% (102) | -7% (92) | 41% | 9 |
 | Score 60+ | 156 | -0% (153) | -2% (150) | -9% (130) | 36% | 11 |
 
 ## 3. Price path and paper exit rules
