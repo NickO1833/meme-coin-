@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-25 08:45 UTC. 349 candidates logged, 137 alerted (72 distinct coins, 65 repeats)._
+_Updated 2026-12-25 08:50 UTC. 349 candidates logged, 137 alerted (72 distinct coins, 65 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -30,8 +30,8 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 137 | -0% (134) | -3% (131) | -9% (114) | 35% | 8 |
-| Alerted, first alert per coin only | 72 | -0% (70) | -4% (69) | -13% (62) | 31% | 8 |
+| Alerted (passed safety) | 137 | -0% (135) | -3% (132) | -9% (114) | 35% | 8 |
+| Alerted, first alert per coin only | 72 | -0% (70) | -4% (70) | -13% (62) | 31% | 8 |
 | Failed safety (not alerted) | 10 | +2% (9) | +6% (9) | -80% (7) | 43% | 3 |
 | Other candidates (not alerted) | 202 | -0% (194) | -4% (195) | -10% (172) | 39% | 22 |
 
@@ -40,7 +40,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 |---|---|---|---|---|---|---|
 | Score under 40 | 87 | +0% (85) | -7% (84) | -16% (72) | 35% | 13 |
 | Score 40-60 | 106 | -0% (101) | -0% (102) | -6% (91) | 42% | 9 |
-| Score 60+ | 156 | -0% (151) | -3% (149) | -9% (130) | 36% | 11 |
+| Score 60+ | 156 | -0% (152) | -2% (150) | -9% (130) | 36% | 11 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
