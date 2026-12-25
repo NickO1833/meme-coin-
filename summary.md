@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-25 02:40 UTC. 335 candidates logged, 131 alerted (69 distinct coins, 62 repeats)._
+_Updated 2026-12-25 02:45 UTC. 335 candidates logged, 131 alerted (69 distinct coins, 62 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 107 | 33 | 31% | -$73.00 | -$0.68 | +$15.00 | -$5.16 | 19 |
 | Alerted, first alert per coin only | 57 | 15 | 26% | -$53.53 | -$0.94 | +$15.00 | -$5.16 | 7 |
-| Other candidates (not alerted) | 170 | 53 | 31% | -$69.81 | -$0.41 | +$15.00 | -$10.00 | 26 |
+| Other candidates (not alerted) | 171 | 54 | 32% | -$69.02 | -$0.40 | +$15.00 | -$10.00 | 25 |
 
-Check against the old sell point (+$10): on the 277 trades that are closed under both rules, the current rule made -$142.81 and the old one -$101.40.
+Check against the old sell point (+$10): on the 278 trades that are closed under both rules, the current rule made -$142.03 and the old one -$100.62.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-25 02:45 | SKYAI | not alerted | time | 24.0h | +$0.78 |
 | 2026-12-25 02:05 | INKCELS | not alerted | time | 24.0h | +$1.63 |
 | 2026-12-25 01:30 | doginme | alerted | time | 24.0h | -$0.60 |
 | 2026-12-25 01:15 | GOAT | not alerted | stop | 3.2h | -$3.18 |
@@ -25,22 +26,21 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-24 23:50 | CBUCKS | not alerted | time | 24.0h | +$0.78 |
 | 2026-12-24 23:20 | Ladder | not alerted | stop | 14.8h | -$4.02 |
 | 2026-12-24 23:00 | SKYNET | alerted | time | 24.0h | +$2.62 |
-| 2026-12-24 23:00 | doginme | not alerted | time | 24.0h | -$0.11 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 131 | -1% (128) | -3% (124) | -9% (109) | 35% | 7 |
-| Alerted, first alert per coin only | 69 | -0% (66) | -4% (65) | -12% (61) | 31% | 7 |
+| Alerted (passed safety) | 131 | -1% (129) | -3% (124) | -9% (109) | 35% | 7 |
+| Alerted, first alert per coin only | 69 | -0% (67) | -4% (65) | -12% (61) | 31% | 7 |
 | Failed safety (not alerted) | 9 | +2% (9) | +6% (9) | -80% (7) | 43% | 3 |
-| Other candidates (not alerted) | 195 | -0% (190) | -4% (188) | -11% (160) | 37% | 21 |
+| Other candidates (not alerted) | 195 | -0% (190) | -4% (188) | -11% (161) | 37% | 21 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 84 | +0% (83) | -7% (79) | -19% (66) | 29% | 13 |
+| Score under 40 | 84 | +0% (83) | -7% (79) | -18% (67) | 30% | 13 |
 | Score 40-60 | 102 | -0% (99) | -0% (100) | -6% (85) | 42% | 8 |
-| Score 60+ | 149 | -0% (145) | -2% (142) | -9% (125) | 36% | 10 |
+| Score 60+ | 149 | -0% (146) | -2% (142) | -9% (125) | 36% | 10 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
@@ -49,7 +49,7 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 |---|---|---|---|---|---|---|---|
 | Alerted (passed safety) | 104 | +14% | -19% | 13% | 4% | 32% | 12% |
 | Alerted, first alert per coin only | 56 | +17% | -21% | 21% | 5% | 45% | 21% |
-| Other candidates (not alerted) | 152 | +22% | -25% | 27% | 12% | 41% | 27% |
+| Other candidates (not alerted) | 153 | +22% | -25% | 27% | 12% | 41% | 27% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
 |---|---|---|---|---|---|
@@ -61,10 +61,10 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Alerted, first alert per coin only | Stop at -30% | 56 | -16% | -9% | -52% |
 | Alerted, first alert per coin only | Take profit at +100% | 56 | -12% | -14% | -100% |
 | Alerted, first alert per coin only | Stop -30% + take profit +100% | 56 | -14% | -5% | -52% |
-| Other candidates (not alerted) | Hold 24h | 152 | -12% | -12% | -100% |
-| Other candidates (not alerted) | Stop at -30% | 152 | -16% | -7% | -74% |
-| Other candidates (not alerted) | Take profit at +100% | 152 | -9% | -5% | -100% |
-| Other candidates (not alerted) | Stop -30% + take profit +100% | 152 | -14% | -4% | -59% |
+| Other candidates (not alerted) | Hold 24h | 153 | -12% | -11% | -100% |
+| Other candidates (not alerted) | Stop at -30% | 153 | -16% | -7% | -74% |
+| Other candidates (not alerted) | Take profit at +100% | 153 | -9% | -5% | -100% |
+| Other candidates (not alerted) | Stop -30% + take profit +100% | 153 | -14% | -4% | -59% |
 
 Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are missed. Peaks are understated and a stop can be jumped over, so these results lean optimistic. Stops fill at the price first seen beyond the line, not at the line; take-profits fill at exactly +100%. Costs and slippage are ignored.
 
@@ -74,7 +74,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
 | DexScreener lists | 178 | 68 | 161 | -9% | -11% | 41% |
-| GeckoTerminal trending only | 157 | 63 | 115 | -12% | -13% | 30% |
+| GeckoTerminal trending only | 157 | 63 | 116 | -11% | -13% | 30% |
 | Found by both | 0 | 0 | 0 | - | - | - |
 
 ## Safety check coverage
