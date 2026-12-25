@@ -1,21 +1,22 @@
 # Screener results
-_Updated 2026-12-25 15:20 UTC. 358 candidates logged, 143 alerted (77 distinct coins, 66 repeats)._
+_Updated 2026-12-25 15:25 UTC. 358 candidates logged, 143 alerted (77 distinct coins, 66 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 121 | 36 | 30% | -$93.04 | -$0.77 | +$15.00 | -$5.16 | 17 |
-| Alerted, first alert per coin only | 64 | 16 | 25% | -$71.08 | -$1.11 | +$15.00 | -$5.16 | 8 |
+| Alerted, all alerts | 122 | 37 | 30% | -$78.04 | -$0.64 | +$15.00 | -$5.16 | 16 |
+| Alerted, first alert per coin only | 65 | 17 | 26% | -$56.08 | -$0.86 | +$15.00 | -$5.16 | 7 |
 | Other candidates (not alerted) | 195 | 68 | 35% | -$56.55 | -$0.29 | +$15.00 | -$10.00 | 12 |
 
-Check against the old sell point (+$10): on the 316 trades that are closed under both rules, the current rule made -$149.59 and the old one -$100.73.
+Check against the old sell point (+$10): on the 317 trades that are closed under both rules, the current rule made -$134.59 and the old one -$90.73.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-25 15:25 | RIZOMAS | alerted | target | 5.2h | +$15.00 |
 | 2026-12-25 15:15 | BIRB | failed safety | time | 24.0h | +$0.89 |
 | 2026-12-25 14:45 | RATS | repeat alert | time | 24.0h | -$0.70 |
 | 2026-12-25 14:34 | testicle | not alerted | time | 24.0h | +$0.69 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-25 13:50 | Imagine | not alerted | stop | 19.8h | -$3.01 |
 | 2026-12-25 13:45 | USELESS | repeat alert | time | 24.0h | -$0.43 |
 | 2026-12-25 13:35 | FKFS | not alerted | stop | 0.7h | -$9.87 |
-| 2026-12-25 13:12 | ZECT | alerted | stop | 1.7h | -$3.38 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
