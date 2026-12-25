@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-25 05:55 UTC. 339 candidates logged, 133 alerted (71 distinct coins, 62 repeats)._
+_Updated 2026-12-25 06:00 UTC. 339 candidates logged, 133 alerted (71 distinct coins, 62 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 111 | 33 | 30% | -$85.62 | -$0.77 | +$15.00 | -$5.16 | 17 |
 | Alerted, first alert per coin only | 60 | 15 | 25% | -$62.91 | -$1.05 | +$15.00 | -$5.16 | 6 |
-| Other candidates (not alerted) | 174 | 56 | 32% | -$65.62 | -$0.38 | +$15.00 | -$10.00 | 24 |
+| Other candidates (not alerted) | 175 | 56 | 32% | -$68.88 | -$0.39 | +$15.00 | -$10.00 | 23 |
 
-Check against the old sell point (+$10): on the 285 trades that are closed under both rules, the current rule made -$151.25 and the old one -$92.39.
+Check against the old sell point (+$10): on the 286 trades that are closed under both rules, the current rule made -$154.51 and the old one -$95.65.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-25 06:00 | Ultron | not alerted | stop | 1.0h | -$3.26 |
 | 2026-12-25 05:50 | MOOVEON | not alerted | stop | 12.2h | -$3.17 |
 | 2026-12-25 05:38 | SKYAI | repeat alert | stop | 23.4h | -$3.24 |
 | 2026-12-25 05:30 | KEKIMAS | alerted | stop | 2.7h | -$3.02 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-25 03:15 | Jesus | not alerted | time | 24.0h | +$1.00 |
 | 2026-12-25 02:45 | SKYAI | not alerted | time | 24.0h | +$0.78 |
 | 2026-12-25 02:05 | INKCELS | not alerted | time | 24.0h | +$1.63 |
-| 2026-12-25 01:30 | doginme | alerted | time | 24.0h | -$0.60 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
@@ -33,12 +33,12 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | Alerted (passed safety) | 133 | -0% (131) | -3% (128) | -9% (109) | 35% | 7 |
 | Alerted, first alert per coin only | 71 | -0% (69) | -4% (67) | -12% (61) | 31% | 7 |
 | Failed safety (not alerted) | 9 | +2% (9) | +6% (9) | -80% (7) | 43% | 3 |
-| Other candidates (not alerted) | 197 | -0% (190) | -4% (194) | -10% (164) | 38% | 21 |
+| Other candidates (not alerted) | 197 | -0% (192) | -4% (194) | -10% (164) | 38% | 21 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 86 | +0% (83) | -7% (83) | -17% (70) | 33% | 13 |
+| Score under 40 | 86 | +0% (85) | -7% (83) | -17% (70) | 33% | 13 |
 | Score 40-60 | 102 | -0% (99) | -0% (102) | -6% (85) | 42% | 8 |
 | Score 60+ | 151 | -0% (148) | -3% (146) | -9% (125) | 36% | 10 |
 
