@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-25 16:15,2026-12-24 16:15,CLAUDIA,solana,not alerted,0.008139,time,0.00775,24.0,-0.48,no,https://dexscreener.com/solana/fe7bpdycs74gqicuf14hwgumtopkv1d9mdyvx5btohfr
 2026-12-25 16:10,2026-12-24 17:30,Jesus,solana,repeat alert,0.0001367,stop,9.014e-05,22.7,-3.41,no,https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby
 2026-12-25 15:25,2026-12-25 10:15,RIZOMAS,ethereum,alerted,0.001277,target,0.0031925,5.2,15.00,yes,https://dexscreener.com/ethereum/0x6cb54b4663c08dc6405a22f7e8f00f0cd86296e45e2e7a5d7c6e36b0dc159abe
 2026-12-25 15:15,2026-12-24 15:15,BIRB,solana,failed safety,0.1020,time,0.1111,24.0,0.89,yes,https://dexscreener.com/solana/guwft7bblphgrcpapnnenbbe1uerv9e6llc2qpx2wzy1
