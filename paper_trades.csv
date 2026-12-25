@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-25 18:15,2026-12-25 03:45,PEPIUS,ethereum,alerted,0.002740,target,0.00685,14.5,15.00,yes,https://dexscreener.com/ethereum/0x8a3cced7cac6bd9116fb43158459ab31b6ad55cacb430533db072f92770cc1ca
 2026-12-25 18:05,2026-12-25 16:15,RACCT,solana,not alerted,0.0001307,stop,8.908e-05,1.8,-3.18,no,https://dexscreener.com/solana/hg4wstzzgckhvi6srmajvzrgpyh9rxdufbhyfkst7fnx
 2026-12-25 17:55,2026-12-25 15:45,JESUS,solana,not alerted,0.0004254,stop,0.0002646,2.2,-3.78,no,https://dexscreener.com/solana/7wgbnzypb82zsg7hclrrfeoh5ac3gnnektryx2erucnp
 2026-12-25 17:10,2026-12-25 15:45,KEKIUS,ethereum,not alerted,0.03757,stop,0.001035,1.4,-9.72,no,https://dexscreener.com/ethereum/0xbb5f0a2ec470b75fca06011ebdf4b38791a36cc16bd6d86693c8f405ebdd4994

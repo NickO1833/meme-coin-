@@ -1,21 +1,22 @@
 # Screener results
-_Updated 2026-12-25 18:10 UTC. 364 candidates logged, 145 alerted (78 distinct coins, 67 repeats)._
+_Updated 2026-12-25 18:15 UTC. 364 candidates logged, 145 alerted (78 distinct coins, 67 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 126 | 38 | 30% | -$94.27 | -$0.75 | +$15.00 | -$9.72 | 14 |
-| Alerted, first alert per coin only | 67 | 17 | 25% | -$69.08 | -$1.03 | +$15.00 | -$9.72 | 6 |
+| Alerted, all alerts | 127 | 39 | 31% | -$79.27 | -$0.62 | +$15.00 | -$9.72 | 13 |
+| Alerted, first alert per coin only | 68 | 18 | 26% | -$54.08 | -$0.80 | +$15.00 | -$9.72 | 5 |
 | Other candidates (not alerted) | 199 | 68 | 34% | -$73.72 | -$0.37 | +$15.00 | -$10.00 | 12 |
 
-Check against the old sell point (+$10): on the 325 trades that are closed under both rules, the current rule made -$167.99 and the old one -$124.13.
+Check against the old sell point (+$10): on the 326 trades that are closed under both rules, the current rule made -$152.99 and the old one -$114.13.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-25 18:15 | PEPIUS | alerted | target | 14.5h | +$15.00 |
 | 2026-12-25 18:05 | RACCT | not alerted | stop | 1.8h | -$3.18 |
 | 2026-12-25 17:55 | JESUS | not alerted | stop | 2.2h | -$3.78 |
 | 2026-12-25 17:10 | KEKIUS | not alerted | stop | 1.4h | -$9.72 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-25 16:15 | CLAUDIA | not alerted | time | 24.0h | -$0.48 |
 | 2026-12-25 16:10 | Jesus | repeat alert | stop | 22.7h | -$3.41 |
 | 2026-12-25 15:25 | RIZOMAS | alerted | target | 5.2h | +$15.00 |
-| 2026-12-25 15:15 | BIRB | failed safety | time | 24.0h | +$0.89 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
