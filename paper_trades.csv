@@ -1,4 +1,6 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-25 17:10,2026-12-25 15:45,KEKIUS,ethereum,not alerted,0.03757,stop,0.001035,1.4,-9.72,no,https://dexscreener.com/ethereum/0xbb5f0a2ec470b75fca06011ebdf4b38791a36cc16bd6d86693c8f405ebdd4994
+2026-12-25 17:10,2026-12-25 16:45,KEKIUS,ethereum,alerted,0.03720,stop,0.001035,0.4,-9.72,no,https://dexscreener.com/ethereum/0xbb5f0a2ec470b75fca06011ebdf4b38791a36cc16bd6d86693c8f405ebdd4994
 2026-12-25 16:45,2026-12-24 16:45,testicle,solana,repeat alert,0.0003222,time,0.000328,24.0,0.18,yes,https://dexscreener.com/solana/e616wshksjxnytocexylhnwxyyrafqs1rtqz1gz9zduk
 2026-12-25 16:32,2026-12-25 06:30,GRINCHMAS,ethereum,alerted,0.002112,stop,0.001419,10.0,-3.28,no,https://dexscreener.com/ethereum/0xf17fdc85884d4278d4ff5786a71cf3d84fe3245e0c807940273bd2e0d8602c3e
 2026-12-25 16:15,2026-12-24 16:15,CLAUDIA,solana,not alerted,0.008139,time,0.00775,24.0,-0.48,no,https://dexscreener.com/solana/fe7bpdycs74gqicuf14hwgumtopkv1d9mdyvx5btohfr
