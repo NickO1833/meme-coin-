@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-25 19:15,2026-12-24 19:15,REPPO,base,repeat alert,0.01484,time,0.01558,24.0,0.50,yes,https://dexscreener.com/base/0xdf7470b0fc66f216ad687416958c115e72aad1fb
 2026-12-25 18:45,2026-12-24 18:45,ANTS,base,failed safety,0.4566,time,0.5002,24.0,0.95,yes,https://dexscreener.com/base/0xa9b0343031208a5f32cabe1353b9e42bc2a7532e
 2026-12-25 18:45,2026-12-24 18:45,REPPO,base,not alerted,0.01460,time,0.01626,24.0,1.14,yes,https://dexscreener.com/base/0xdf7470b0fc66f216ad687416958c115e72aad1fb
 2026-12-25 18:30,2026-12-24 18:30,PIE,solana,alerted,0.8186,time,1.51,24.0,8.45,yes,https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v
