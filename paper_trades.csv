@@ -1,4 +1,7 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-25 09:20,2026-12-24 23:30,SKYNET,solana,repeat alert,0.006702,stop,0.004676,9.8,-3.02,no,https://dexscreener.com/solana/ewhjzam3t89x8d8wuj5wrp1tmw8cbfjuysf837ebd5wo
+2026-12-25 09:15,2026-12-24 09:15,TWO,solana,not alerted,0.001990,time,0.001702,24.0,-1.45,no,https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo
+2026-12-25 09:15,2026-12-24 09:15,LAURA,solana,not alerted,0.0008595,time,0.0008618,24.0,0.03,yes,https://dexscreener.com/solana/8xak2nrsqhpvkpeagb8emmzzn9irq2qpcxdcqt8picfw
 2026-12-25 08:40,2026-12-24 21:30,DOUGH,solana,alerted,0.0002403,stop,0.0001649,11.2,-3.14,no,https://dexscreener.com/solana/6by2fhgaahy5yfaluedqwb6uimcfdvys2ezaau8juac1
 2026-12-25 08:30,2026-12-24 08:30,GRIFFAIN,solana,repeat alert,0.008314,time,0.008634,24.0,0.38,yes,https://dexscreener.com/solana/cpsmssqi3p9vmvnqxrdwvbsbcwyuhbggncrw7morbq3g
 2026-12-25 08:15,2026-12-24 08:15,GPRO,solana,not alerted,0.6629,time,0.704,24.0,0.62,yes,https://dexscreener.com/solana/bpgrpwcedcvyuwep1trczxqhj8hhuzzup4dxcjf57vhn
