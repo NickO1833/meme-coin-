@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-25 05:30,2026-12-25 02:45,KEKIMAS,ethereum,alerted,0.002252,stop,0.001573,2.7,-3.02,no,https://dexscreener.com/ethereum/0x55d88893e4a8a2780225f16277231fa946661f0548385b59249a55d21336af32
 2026-12-25 05:15,2026-12-24 05:15,AZL,base,not alerted,0.000002199,time,3.422e-06,24.0,5.56,yes,https://dexscreener.com/base/0xaa7a431d1f79ea1f96f4299cce18267b278eb417bd8457b33f3be3c2645254ad
 2026-12-25 04:15,2026-12-24 22:15,Qavvi,solana,alerted,0.0005509,stop,0.0003849,6.0,-3.01,no,https://dexscreener.com/solana/9wvufh1zewi4ejtkutuofkbuwcnjd75qv1xzenv8shmj
 2026-12-25 03:45,2026-12-25 00:15,SKYNET,ethereum,alerted,0.009015,stop,0.005996,3.5,-3.35,no,https://dexscreener.com/ethereum/0xc5b2e0b0ea4c1fe3d4957219908a3c5b0e355ede79f4457df08bf75a04b52fc7
