@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-25 01:00 UTC. 334 candidates logged, 130 alerted (68 distinct coins, 62 repeats)._
+_Updated 2026-12-25 01:05 UTC. 334 candidates logged, 130 alerted (68 distinct coins, 62 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -30,7 +30,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 130 | -1% (126) | -3% (123) | -9% (108) | 35% | 7 |
+| Alerted (passed safety) | 130 | -1% (127) | -3% (123) | -9% (108) | 35% | 7 |
 | Alerted, first alert per coin only | 68 | -0% (65) | -4% (65) | -13% (60) | 32% | 7 |
 | Failed safety (not alerted) | 9 | +2% (9) | +6% (9) | -80% (7) | 43% | 3 |
 | Other candidates (not alerted) | 195 | -0% (189) | -4% (188) | -12% (159) | 36% | 21 |
@@ -40,7 +40,7 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 |---|---|---|---|---|---|---|
 | Score under 40 | 84 | +0% (82) | -7% (79) | -19% (65) | 28% | 13 |
 | Score 40-60 | 102 | -0% (99) | -0% (100) | -6% (85) | 42% | 8 |
-| Score 60+ | 148 | -0% (143) | -3% (141) | -9% (124) | 36% | 10 |
+| Score 60+ | 148 | -0% (144) | -3% (141) | -9% (124) | 36% | 10 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
