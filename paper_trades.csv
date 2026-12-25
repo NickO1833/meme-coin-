@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-25 03:45,2026-12-25 00:15,SKYNET,ethereum,alerted,0.009015,stop,0.005996,3.5,-3.35,no,https://dexscreener.com/ethereum/0xc5b2e0b0ea4c1fe3d4957219908a3c5b0e355ede79f4457df08bf75a04b52fc7
 2026-12-25 03:15,2026-12-24 03:15,Jesus,solana,not alerted,0.0001425,time,0.0001568,24.0,1.00,yes,https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby
 2026-12-25 02:45,2026-12-24 02:45,SKYAI,bsc,not alerted,0.08850,time,0.09541,24.0,0.78,yes,https://dexscreener.com/bsc/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5
 2026-12-25 02:05,2026-12-24 02:05,INKCELS,ink,not alerted,0.0002277,time,0.0002648,24.0,1.63,yes,https://dexscreener.com/ink/0x5844f4ace409d63f2d487cdc5c47612d333ba28c7e8501b6c68cc1ad8aa3c1f7

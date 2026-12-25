@@ -1,21 +1,22 @@
 # Screener results
-_Updated 2026-12-25 03:40 UTC. 336 candidates logged, 132 alerted (70 distinct coins, 62 repeats)._
+_Updated 2026-12-25 03:45 UTC. 336 candidates logged, 132 alerted (70 distinct coins, 62 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 107 | 33 | 31% | -$73.00 | -$0.68 | +$15.00 | -$5.16 | 20 |
-| Alerted, first alert per coin only | 57 | 15 | 26% | -$53.53 | -$0.94 | +$15.00 | -$5.16 | 8 |
+| Alerted, all alerts | 108 | 33 | 31% | -$76.35 | -$0.71 | +$15.00 | -$5.16 | 19 |
+| Alerted, first alert per coin only | 58 | 15 | 26% | -$56.88 | -$0.98 | +$15.00 | -$5.16 | 7 |
 | Other candidates (not alerted) | 172 | 55 | 32% | -$68.02 | -$0.40 | +$15.00 | -$10.00 | 24 |
 
-Check against the old sell point (+$10): on the 279 trades that are closed under both rules, the current rule made -$141.02 and the old one -$99.62.
+Check against the old sell point (+$10): on the 280 trades that are closed under both rules, the current rule made -$144.37 and the old one -$102.97.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-25 03:45 | SKYNET | alerted | stop | 3.5h | -$3.35 |
 | 2026-12-25 03:15 | Jesus | not alerted | time | 24.0h | +$1.00 |
 | 2026-12-25 02:45 | SKYAI | not alerted | time | 24.0h | +$0.78 |
 | 2026-12-25 02:05 | INKCELS | not alerted | time | 24.0h | +$1.63 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-24 23:55 | CBUCKS | repeat alert | time | 24.0h | +$0.79 |
 | 2026-12-24 23:55 | KEKIMAS | not alerted | stop | 0.9h | -$4.28 |
 | 2026-12-24 23:50 | CBUCKS | not alerted | time | 24.0h | +$0.78 |
-| 2026-12-24 23:20 | Ladder | not alerted | stop | 14.8h | -$4.02 |
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
