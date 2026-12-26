@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-26 20:20,2026-12-26 14:25,Pyon,solana,not alerted,0.0001318,stop,9.038e-05,5.9,-3.14,no,https://dexscreener.com/solana/ez1ercioiqdbx7bkf6qhbdv3nl24gtcjkeabct3smu9m
 2026-12-26 19:25,2026-12-26 04:00,PEPIUS,ethereum,repeat alert,0.006883,stop,0.003562,15.4,-4.82,no,https://dexscreener.com/ethereum/0x8a3cced7cac6bd9116fb43158459ab31b6ad55cacb430533db072f92770cc1ca
 2026-12-26 19:25,2026-12-26 06:30,GRINCHMAS,ethereum,not alerted,0.002770,stop,7.414e-05,12.9,-9.73,no,https://dexscreener.com/ethereum/0xf17fdc85884d4278d4ff5786a71cf3d84fe3245e0c807940273bd2e0d8602c3e
 2026-12-26 19:15,2026-12-25 23:40,three,solana,repeat alert,0.0008940,stop,0.000617,19.6,-3.10,no,https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z
