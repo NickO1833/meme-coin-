@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-26 10:10 UTC. 387 candidates logged, 156 alerted (81 distinct coins, 75 repeats)._
+_Updated 2026-12-26 10:15 UTC. 387 candidates logged, 156 alerted (81 distinct coins, 75 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -32,19 +32,19 @@ The same paper trade as above, but each rule skips the coins it would not have b
 
 | Rule | Bought: trades | Bought: avg per trade | Skipped: trades | Skipped: avg per trade | Chance the gap is luck |
 |---|---|---|---|---|---|
-| Buy everything (what the bot does) | 166 | -$0.01 | - | - | - |
-| Skip coins under 2 days old | 112 | +$0.08 | 54 | -$0.19 | 36% |
-| Skip coins already up 100%+ the day before | 110 | -$0.07 | 56 | +$0.11 | 60% |
-| Skip both kinds | 98 | -$0.10 | 68 | +$0.12 | 61% |
+| Buy everything (what the bot does) | 167 | +$0.08 | - | - | - |
+| Skip coins under 2 days old | 112 | +$0.08 | 55 | +$0.09 | 50% |
+| Skip coins already up 100%+ the day before | 110 | -$0.07 | 57 | +$0.37 | 71% |
+| Skip both kinds | 98 | -$0.10 | 69 | +$0.34 | 71% |
 
-Trades counted so far: 166. Newer ones still in their first day, not counted yet: 38. A rule is working if its 'Bought' column loses less than its 'Skipped' column and the luck number is small (under about 5%). Three rules are tried at once, so one small number on its own can still be luck, and with fewer than about 50 trades on a side any gap is a hint, not a result. Even a rule that works only makes money if its 'Bought' column is above $0.00.
+Trades counted so far: 167. Newer ones still in their first day, not counted yet: 37. A rule is working if its 'Bought' column loses less than its 'Skipped' column and the luck number is small (under about 5%). Three rules are tried at once, so one small number on its own can still be luck, and with fewer than about 50 trades on a side any gap is a hint, not a result. Even a rule that works only makes money if its 'Bought' column is above $0.00.
 Holder numbers (top-holder share, insider share, creator share, locked liquidity) are also being logged in candidates_log.csv for coins that reach the safety check. We will look at them once there are enough.
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 156 | -1% (154) | -2% (153) | -9% (137) | 36% | 10 |
-| Alerted, first alert per coin only | 81 | -0% (79) | -4% (80) | -13% (72) | 32% | 10 |
+| Alerted (passed safety) | 156 | -1% (154) | -2% (153) | -9% (138) | 36% | 11 |
+| Alerted, first alert per coin only | 81 | -0% (79) | -4% (80) | -14% (73) | 32% | 11 |
 | Failed safety (not alerted) | 10 | +2% (10) | +3% (10) | -39% (10) | 50% | 4 |
 | Other candidates (not alerted) | 221 | -0% (216) | -5% (214) | -10% (202) | 40% | 24 |
 
@@ -53,27 +53,27 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 |---|---|---|---|---|---|---|
 | Score under 40 | 97 | -0% (96) | -7% (94) | -15% (87) | 38% | 14 |
 | Score 40-60 | 114 | -0% (111) | -1% (111) | -7% (106) | 41% | 10 |
-| Score 60+ | 176 | -0% (173) | -2% (172) | -9% (156) | 38% | 14 |
+| Score 60+ | 176 | -0% (173) | -2% (172) | -9% (157) | 38% | 15 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
 
 | Group | Rows (24h done) | Median best point | Median worst point | Hit +50% | Hit +100% | Hit -30% | Hit -50% |
 |---|---|---|---|---|---|---|---|
-| Alerted (passed safety) | 132 | +14% | -19% | 15% | 5% | 35% | 12% |
-| Alerted, first alert per coin only | 67 | +18% | -26% | 25% | 9% | 49% | 24% |
+| Alerted (passed safety) | 133 | +14% | -19% | 16% | 6% | 35% | 13% |
+| Alerted, first alert per coin only | 68 | +19% | -29% | 26% | 10% | 50% | 25% |
 | Other candidates (not alerted) | 194 | +22% | -24% | 28% | 14% | 40% | 26% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
 |---|---|---|---|---|---|
-| Alerted (passed safety) | Hold 24h | 132 | -9% | -9% | -100% |
-| Alerted (passed safety) | Stop at -30% | 132 | -11% | -6% | -52% |
-| Alerted (passed safety) | Take profit at +100% | 132 | -8% | -7% | -100% |
-| Alerted (passed safety) | Stop -30% + take profit +100% | 132 | -9% | -3% | -52% |
-| Alerted, first alert per coin only | Hold 24h | 67 | -13% | -17% | -100% |
-| Alerted, first alert per coin only | Stop at -30% | 67 | -18% | -8% | -52% |
-| Alerted, first alert per coin only | Take profit at +100% | 67 | -12% | -11% | -100% |
-| Alerted, first alert per coin only | Stop -30% + take profit +100% | 67 | -16% | -3% | -52% |
+| Alerted (passed safety) | Hold 24h | 133 | -9% | -10% | -100% |
+| Alerted (passed safety) | Stop at -30% | 133 | -11% | -6% | -52% |
+| Alerted (passed safety) | Take profit at +100% | 133 | -8% | -6% | -100% |
+| Alerted (passed safety) | Stop -30% + take profit +100% | 133 | -9% | -3% | -52% |
+| Alerted, first alert per coin only | Hold 24h | 68 | -13% | -18% | -100% |
+| Alerted, first alert per coin only | Stop at -30% | 68 | -24% | -9% | -52% |
+| Alerted, first alert per coin only | Take profit at +100% | 68 | -12% | -10% | -100% |
+| Alerted, first alert per coin only | Stop -30% + take profit +100% | 68 | -16% | -2% | -52% |
 | Other candidates (not alerted) | Hold 24h | 194 | -10% | -7% | -100% |
 | Other candidates (not alerted) | Stop at -30% | 194 | -14% | -2% | -74% |
 | Other candidates (not alerted) | Take profit at +100% | 194 | -6% | -3% | -100% |
@@ -87,7 +87,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
 | DexScreener lists | 189 | 72 | 180 | -7% | -8% | 44% |
-| GeckoTerminal trending only | 196 | 82 | 168 | -11% | -11% | 33% |
+| GeckoTerminal trending only | 196 | 82 | 169 | -11% | -11% | 33% |
 | Found by both | 2 | 2 | 1 | +16% | +16% | 100% |
 
 ## Safety check coverage
