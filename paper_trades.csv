@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-26 21:30,2026-12-26 17:45,TAPP,solana,not alerted,0.0009887,stop,0.0006764,3.8,-3.16,no,https://dexscreener.com/solana/hqoce93wzqivud65qcuzkjwtaow1d1herwsswqu4gbfn
 2026-12-26 20:40,2026-12-26 20:00,ARRAKEEN,solana,not alerted,0.0007965,stop,0.0005197,0.7,-3.48,no,https://dexscreener.com/solana/dssiykmsc1xz5m41iwpgbjexs4f6eadzztaygsa7csah
 2026-12-26 20:20,2026-12-26 14:25,Pyon,solana,not alerted,0.0001318,stop,9.038e-05,5.9,-3.14,no,https://dexscreener.com/solana/ez1ercioiqdbx7bkf6qhbdv3nl24gtcjkeabct3smu9m
 2026-12-26 19:25,2026-12-26 04:00,PEPIUS,ethereum,repeat alert,0.006883,stop,0.003562,15.4,-4.82,no,https://dexscreener.com/ethereum/0x8a3cced7cac6bd9116fb43158459ab31b6ad55cacb430533db072f92770cc1ca
