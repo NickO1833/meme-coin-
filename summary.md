@@ -43,7 +43,7 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 156 | -1% (154) | -2% (152) | -9% (137) | 36% | 10 |
+| Alerted (passed safety) | 156 | -1% (154) | -2% (153) | -9% (137) | 36% | 10 |
 | Alerted, first alert per coin only | 81 | -0% (79) | -4% (80) | -13% (72) | 32% | 10 |
 | Failed safety (not alerted) | 10 | +2% (10) | +3% (10) | -39% (10) | 50% | 4 |
 | Other candidates (not alerted) | 221 | -0% (216) | -5% (214) | -10% (202) | 40% | 24 |
@@ -53,7 +53,7 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 |---|---|---|---|---|---|---|
 | Score under 40 | 97 | -0% (96) | -7% (94) | -15% (87) | 38% | 14 |
 | Score 40-60 | 114 | -0% (111) | -1% (111) | -7% (106) | 41% | 10 |
-| Score 60+ | 176 | -0% (173) | -2% (171) | -9% (156) | 38% | 14 |
+| Score 60+ | 176 | -0% (173) | -2% (172) | -9% (156) | 38% | 14 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
