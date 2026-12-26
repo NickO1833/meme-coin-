@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-26 18:45 UTC. 403 candidates logged, 163 alerted (86 distinct coins, 77 repeats)._
+_Updated 2026-12-26 18:50 UTC. 404 candidates logged, 163 alerted (86 distinct coins, 77 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,7 +8,7 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 144 | 46 | 32% | -$94.32 | -$0.66 | +$15.00 | -$9.72 | 14 |
 | Alerted, first alert per coin only | 75 | 19 | 25% | -$68.62 | -$0.91 | +$15.00 | -$9.72 | 6 |
-| Other candidates (not alerted) | 216 | 75 | 35% | -$76.56 | -$0.35 | +$15.00 | -$10.00 | 16 |
+| Other candidates (not alerted) | 216 | 75 | 35% | -$76.56 | -$0.35 | +$15.00 | -$10.00 | 17 |
 
 Check against the old sell point (+$10): on the 360 trades that are closed under both rules, the current rule made -$170.88 and the old one -$109.49.
 
@@ -37,7 +37,7 @@ The same paper trade as above, but each rule skips the coins it would not have b
 | Skip coins already up 100%+ the day before | 118 | -$0.11 | 65 | -$0.39 | 38% |
 | Skip both kinds | 106 | -$0.14 | 77 | -$0.30 | 41% |
 
-Trades counted so far: 183. Newer ones still in their first day, not counted yet: 37. A rule is working if its 'Bought' column loses less than its 'Skipped' column and the luck number is small (under about 5%). Three rules are tried at once, so one small number on its own can still be luck, and with fewer than about 50 trades on a side any gap is a hint, not a result. Even a rule that works only makes money if its 'Bought' column is above $0.00.
+Trades counted so far: 183. Newer ones still in their first day, not counted yet: 38. A rule is working if its 'Bought' column loses less than its 'Skipped' column and the luck number is small (under about 5%). Three rules are tried at once, so one small number on its own can still be luck, and with fewer than about 50 trades on a side any gap is a hint, not a result. Even a rule that works only makes money if its 'Bought' column is above $0.00.
 Holder numbers (top-holder share, insider share, creator share, locked liquidity) are also being logged in candidates_log.csv for coins that reach the safety check. We will look at them once there are enough.
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
@@ -46,12 +46,12 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 | Alerted (passed safety) | 163 | -1% (159) | -2% (158) | -9% (146) | 35% | 14 |
 | Alerted, first alert per coin only | 86 | -0% (82) | -4% (82) | -15% (78) | 29% | 14 |
 | Failed safety (not alerted) | 10 | +2% (10) | +3% (10) | -39% (10) | 50% | 4 |
-| Other candidates (not alerted) | 230 | -0% (223) | -4% (224) | -10% (210) | 39% | 27 |
+| Other candidates (not alerted) | 231 | -0% (223) | -4% (224) | -10% (210) | 39% | 27 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 102 | -0% (99) | -7% (98) | -15% (91) | 37% | 15 |
+| Score under 40 | 103 | -0% (99) | -7% (98) | -15% (91) | 37% | 15 |
 | Score 40-60 | 118 | -0% (115) | -0% (116) | -7% (110) | 39% | 12 |
 | Score 60+ | 183 | -0% (178) | -2% (178) | -9% (165) | 36% | 18 |
 
@@ -87,7 +87,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
 | DexScreener lists | 197 | 76 | 185 | -7% | -8% | 44% |
-| GeckoTerminal trending only | 203 | 85 | 179 | -12% | -14% | 31% |
+| GeckoTerminal trending only | 204 | 85 | 179 | -12% | -14% | 31% |
 | Found by both | 3 | 2 | 2 | -36% | -36% | 50% |
 
 ## Safety check coverage
