@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-26 15:30,2026-12-26 06:45,GRINCHMAS,ethereum,repeat alert,0.003181,stop,0.002072,8.8,-3.49,no,https://dexscreener.com/ethereum/0xf17fdc85884d4278d4ff5786a71cf3d84fe3245e0c807940273bd2e0d8602c3e
 2026-12-26 15:15,2026-12-25 15:15,BIRB,solana,not alerted,0.1111,time,0.09889,24.0,-1.10,no,https://dexscreener.com/solana/guwft7bblphgrcpapnnenbbe1uerv9e6llc2qpx2wzy1
 2026-12-26 15:00,2026-12-25 15:00,RATS,bsc,not alerted,0.000000001889,time,1.786e-09,24.0,-0.55,no,https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461
 2026-12-26 14:25,2026-12-26 13:48,WLCCC,solana,not alerted,0.0001853,stop,0.0001271,0.6,-3.14,no,https://dexscreener.com/solana/7ih3vpx5aqcsfxijt9btzqfbc1qpiohdeyscucjepnm3
