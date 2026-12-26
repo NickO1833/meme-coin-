@@ -1,21 +1,22 @@
 # Screener results
-_Updated 2026-12-26 18:55 UTC. 404 candidates logged, 163 alerted (86 distinct coins, 77 repeats)._
+_Updated 2026-12-26 19:00 UTC. 404 candidates logged, 163 alerted (86 distinct coins, 77 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 145 | 47 | 32% | -$79.32 | -$0.55 | +$15.00 | -$9.72 | 13 |
+| Alerted, all alerts | 146 | 48 | 33% | -$77.57 | -$0.53 | +$15.00 | -$9.72 | 12 |
 | Alerted, first alert per coin only | 76 | 20 | 26% | -$53.62 | -$0.71 | +$15.00 | -$9.72 | 5 |
 | Other candidates (not alerted) | 216 | 75 | 35% | -$76.56 | -$0.35 | +$15.00 | -$10.00 | 17 |
 
-Check against the old sell point (+$10): on the 361 trades that are closed under both rules, the current rule made -$155.88 and the old one -$99.49.
+Check against the old sell point (+$10): on the 362 trades that are closed under both rules, the current rule made -$154.14 and the old one -$97.74.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-26 19:00 | noice | repeat alert | time | 24.0h | +$1.75 |
 | 2026-12-26 18:55 | $1 | alerted | target | 13.7h | +$15.00 |
 | 2026-12-26 18:35 | PIE | repeat alert | time | 24.0h | +$0.66 |
 | 2026-12-26 18:05 | ASTERMAS | alerted | stop | 17.3h | -$9.46 |
@@ -25,51 +26,50 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-26 15:15 | BIRB | not alerted | time | 24.0h | -$1.10 |
 | 2026-12-26 15:00 | RATS | not alerted | time | 24.0h | -$0.55 |
 | 2026-12-26 14:25 | WLCCC | not alerted | stop | 0.6h | -$3.14 |
-| 2026-12-26 12:55 | TECH | alerted | time | 24.0h | -$0.22 |
 
 ## Side-by-side tests: would a stricter rule lose less?
 The same paper trade as above, but each rule skips the coins it would not have bought. Only coins logged since 2026-12-22 09:10 UTC count, because these rules were found by looking at earlier data and the earlier coins would flatter them. A coin counts once it has had its full 24 hours: trades that hit a stop or a target close early while slow ones are still running, so counting trades as they close would skew the early numbers. Phone alerts are not changed by any of this.
 
 | Rule | Bought: trades | Bought: avg per trade | Skipped: trades | Skipped: avg per trade | Chance the gap is luck |
 |---|---|---|---|---|---|
-| Buy everything (what the bot does) | 183 | -$0.21 | - | - | - |
-| Skip coins under 2 days old | 121 | +$0.00 | 62 | -$0.62 | 22% |
-| Skip coins already up 100%+ the day before | 118 | -$0.11 | 65 | -$0.39 | 38% |
-| Skip both kinds | 106 | -$0.14 | 77 | -$0.30 | 41% |
+| Buy everything (what the bot does) | 184 | -$0.20 | - | - | - |
+| Skip coins under 2 days old | 122 | +$0.02 | 62 | -$0.62 | 20% |
+| Skip coins already up 100%+ the day before | 119 | -$0.10 | 65 | -$0.39 | 35% |
+| Skip both kinds | 107 | -$0.13 | 77 | -$0.30 | 41% |
 
-Trades counted so far: 183. Newer ones still in their first day, not counted yet: 38. A rule is working if its 'Bought' column loses less than its 'Skipped' column and the luck number is small (under about 5%). Three rules are tried at once, so one small number on its own can still be luck, and with fewer than about 50 trades on a side any gap is a hint, not a result. Even a rule that works only makes money if its 'Bought' column is above $0.00.
+Trades counted so far: 184. Newer ones still in their first day, not counted yet: 37. A rule is working if its 'Bought' column loses less than its 'Skipped' column and the luck number is small (under about 5%). Three rules are tried at once, so one small number on its own can still be luck, and with fewer than about 50 trades on a side any gap is a hint, not a result. Even a rule that works only makes money if its 'Bought' column is above $0.00.
 Holder numbers (top-holder share, insider share, creator share, locked liquidity) are also being logged in candidates_log.csv for coins that reach the safety check. We will look at them once there are enough.
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 163 | -1% (159) | -2% (158) | -9% (146) | 35% | 14 |
+| Alerted (passed safety) | 163 | -1% (159) | -2% (158) | -9% (147) | 35% | 14 |
 | Alerted, first alert per coin only | 86 | -0% (82) | -4% (82) | -15% (78) | 29% | 14 |
 | Failed safety (not alerted) | 10 | +2% (10) | +3% (10) | -39% (10) | 50% | 4 |
-| Other candidates (not alerted) | 231 | -0% (223) | -4% (224) | -10% (210) | 39% | 27 |
+| Other candidates (not alerted) | 231 | -0% (224) | -4% (224) | -10% (210) | 39% | 27 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 103 | -0% (99) | -7% (98) | -15% (91) | 37% | 15 |
+| Score under 40 | 103 | -0% (100) | -7% (98) | -15% (91) | 37% | 15 |
 | Score 40-60 | 118 | -0% (115) | -0% (116) | -7% (110) | 39% | 12 |
-| Score 60+ | 183 | -0% (178) | -2% (178) | -9% (165) | 36% | 18 |
+| Score 60+ | 183 | -0% (178) | -2% (178) | -9% (166) | 37% | 18 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
 
 | Group | Rows (24h done) | Median best point | Median worst point | Hit +50% | Hit +100% | Hit -30% | Hit -50% |
 |---|---|---|---|---|---|---|---|
-| Alerted (passed safety) | 141 | +14% | -19% | 16% | 6% | 37% | 14% |
+| Alerted (passed safety) | 142 | +14% | -19% | 15% | 6% | 37% | 14% |
 | Alerted, first alert per coin only | 73 | +17% | -32% | 25% | 10% | 52% | 27% |
 | Other candidates (not alerted) | 202 | +22% | -25% | 27% | 13% | 41% | 27% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
 |---|---|---|---|---|---|
-| Alerted (passed safety) | Hold 24h | 141 | -9% | -12% | -100% |
-| Alerted (passed safety) | Stop at -30% | 141 | -11% | -7% | -97% |
-| Alerted (passed safety) | Take profit at +100% | 141 | -8% | -8% | -100% |
-| Alerted (passed safety) | Stop -30% + take profit +100% | 141 | -10% | -4% | -97% |
+| Alerted (passed safety) | Hold 24h | 142 | -9% | -12% | -100% |
+| Alerted (passed safety) | Stop at -30% | 142 | -11% | -7% | -97% |
+| Alerted (passed safety) | Take profit at +100% | 142 | -8% | -8% | -100% |
+| Alerted (passed safety) | Stop -30% + take profit +100% | 142 | -9% | -4% | -97% |
 | Alerted, first alert per coin only | Hold 24h | 73 | -15% | -21% | -100% |
 | Alerted, first alert per coin only | Stop at -30% | 73 | -30% | -11% | -97% |
 | Alerted, first alert per coin only | Take profit at +100% | 73 | -13% | -14% | -100% |
@@ -87,7 +87,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
 | DexScreener lists | 197 | 76 | 185 | -7% | -8% | 44% |
-| GeckoTerminal trending only | 204 | 85 | 179 | -12% | -14% | 31% |
+| GeckoTerminal trending only | 204 | 85 | 180 | -12% | -14% | 31% |
 | Found by both | 3 | 2 | 2 | -36% | -36% | 50% |
 
 ## Safety check coverage
