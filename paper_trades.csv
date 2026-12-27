@@ -1,4 +1,7 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-27 08:17,2026-12-26 18:30,PQA,bsc,alerted,0.00009931,target,0.000248275,13.8,15.00,yes,https://dexscreener.com/bsc/0x8374fc2b6e182bea715d4af2764d965dd7e9cad1
+2026-12-27 08:15,2026-12-26 08:15,HELP,solana,not alerted,0.001424,time,0.001243,24.0,-1.27,no,https://dexscreener.com/solana/htzpycxwlnomgpn4fn18bbxivged99xsvwvhdqvhcq44
+2026-12-27 08:15,2026-12-26 08:15,AT,bsc,not alerted,0.05185,time,0.05354,24.0,0.33,yes,https://dexscreener.com/bsc/0x0022f0dcd574a1e646250eebd086781823434504
 2026-12-27 07:45,2026-12-26 07:45,ZOGE,solana,not alerted,0.001745,time,0.001759,24.0,0.08,yes,https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
 2026-12-27 07:15,2026-12-26 07:15,AgenC,solana,not alerted,0.002094,time,0.001914,24.0,-0.86,no,https://dexscreener.com/solana/bumh6yebpbvah4by4otgjuvzq9cvh6dqpgrzvxfdmwc1
 2026-12-27 07:00,2026-12-26 07:00,SKYAI,bsc,repeat alert,0.09159,time,0.1154,24.0,2.60,yes,https://dexscreener.com/bsc/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5
