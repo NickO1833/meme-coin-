@@ -46,12 +46,12 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 | Alerted (passed safety) | 165 | -0% (162) | -2% (161) | -9% (150) | 35% | 15 |
 | Alerted, first alert per coin only | 86 | -0% (84) | -4% (84) | -15% (79) | 29% | 15 |
 | Failed safety (not alerted) | 10 | +2% (10) | +3% (10) | -39% (10) | 50% | 4 |
-| Other candidates (not alerted) | 238 | -1% (232) | -4% (228) | -11% (213) | 38% | 28 |
+| Other candidates (not alerted) | 238 | -1% (232) | -4% (229) | -11% (213) | 38% | 28 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 107 | -1% (106) | -7% (100) | -16% (93) | 37% | 16 |
+| Score under 40 | 107 | -1% (106) | -7% (101) | -16% (93) | 37% | 16 |
 | Score 40-60 | 121 | -0% (117) | -1% (118) | -7% (111) | 39% | 12 |
 | Score 60+ | 185 | -0% (181) | -2% (181) | -9% (169) | 36% | 19 |
 
