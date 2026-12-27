@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-27 19:20 UTC. 453 candidates logged, 183 alerted (93 distinct coins, 90 repeats)._
+_Updated 2026-12-27 19:21 UTC. 453 candidates logged, 183 alerted (93 distinct coins, 90 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 161 | 52 | 32% | -$75.58 | -$0.47 | +$15.00 | -$9.72 | 17 |
 | Alerted, first alert per coin only | 83 | 22 | 27% | -$41.08 | -$0.49 | +$15.00 | -$9.72 | 5 |
-| Other candidates (not alerted) | 240 | 81 | 34% | -$122.57 | -$0.51 | +$15.00 | -$10.00 | 22 |
+| Other candidates (not alerted) | 241 | 81 | 34% | -$125.69 | -$0.52 | +$15.00 | -$10.00 | 21 |
 
-Check against the old sell point (+$10): on the 401 trades that are closed under both rules, the current rule made -$198.15 and the old one -$118.75.
+Check against the old sell point (+$10): on the 402 trades that are closed under both rules, the current rule made -$201.27 and the old one -$121.87.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-27 19:21 | $1 | not alerted | stop | 13.9h | -$3.12 |
 | 2026-12-27 19:15 | noice | not alerted | time | 24.0h | -$0.99 |
 | 2026-12-27 18:35 | LITT | alerted | time | 24.0h | +$5.86 |
 | 2026-12-27 18:10 | PQA | not alerted | time | 24.0h | +$1.73 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-27 16:00 | Pyon | not alerted | stop | 1.4h | -$3.13 |
 | 2026-12-27 16:00 | 领头羊 | alerted | time | 24.0h | -$1.22 |
 | 2026-12-27 15:45 | AT | alerted | time | 24.0h | -$0.04 |
-| 2026-12-27 15:16 | BIRB | not alerted | time | 24.0h | -$0.67 |
 
 ## Side-by-side tests: would a stricter rule lose less?
 The same paper trade as above, but each rule skips the coins it would not have bought. Only coins logged since 2026-12-22 09:10 UTC count, because these rules were found by looking at earlier data and the earlier coins would flatter them. A coin counts once it has had its full 24 hours: trades that hit a stop or a target close early while slow ones are still running, so counting trades as they close would skew the early numbers. Phone alerts are not changed by any of this.
