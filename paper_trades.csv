@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-28 19:45,2026-12-27 19:45,BNKR,base,not alerted,0.0002021,time,0.0001931,24.0,-0.45,no,https://dexscreener.com/base/0xaec085e5a5ce8d96a7bdd3eb3a62445d4f6ce703
 2026-12-28 18:30,2026-12-27 18:30,CARDS,solana,failed safety,0.1629,time,0.1452,24.0,-1.09,no,https://dexscreener.com/solana/hnhpjpjgbg2kwnimtnw8cvbhvk1hfog3rc3kjnyc23td
 2026-12-28 18:15,2026-12-28 17:00,PERC,solana,not alerted,0.0001191,stop,8.105e-05,1.3,-3.19,no,https://dexscreener.com/solana/53crovxnrgucw9jpnmphnrrehr5ecsdujshm7u7m7fzv
 2026-12-28 17:10,2026-12-27 17:10,BABYZOGE,solana,not alerted,0.00009288,time,9.208e-05,24.0,-0.09,no,https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp
