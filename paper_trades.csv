@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-28 13:35,2026-12-28 13:05,CLAVICULAR,solana,not alerted,0.0002946,stop,0.0001607,0.5,-4.55,no,https://dexscreener.com/solana/gvrv7blrtsn57sldk2h223dpkpz3r4becspwg4vnyum
 2026-12-28 13:30,2026-12-28 01:10,BABYZOGE,solana,alerted,0.0001043,stop,6.984e-05,12.3,-3.30,no,https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp
 2026-12-28 12:30,2026-12-27 12:30,E,solana,alerted,0.0009694,time,0.0009821,24.0,0.13,yes,https://dexscreener.com/solana/4d1m9qzn4pjpp7tdddklkoakqknxbruztsjszmrvvg6x
 2026-12-28 10:25,2026-12-27 10:25,ZOGE,solana,repeat alert,0.001727,time,0.00162,24.0,-0.62,no,https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
