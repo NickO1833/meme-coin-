@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-28 20:45 UTC. 505 candidates logged, 205 alerted (102 distinct coins, 103 repeats)._
+_Updated 2026-12-28 20:47 UTC. 505 candidates logged, 205 alerted (102 distinct coins, 103 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 187 | 55 | 29% | -$116.64 | -$0.62 | +$15.00 | -$9.72 | 13 |
 | Alerted, first alert per coin only | 94 | 24 | 26% | -$50.80 | -$0.54 | +$15.00 | -$9.72 | 3 |
-| Other candidates (not alerted) | 272 | 82 | 30% | -$188.70 | -$0.69 | +$15.00 | -$10.00 | 20 |
+| Other candidates (not alerted) | 273 | 82 | 30% | -$192.08 | -$0.70 | +$15.00 | -$10.00 | 19 |
 
-Check against the old sell point (+$10): on the 459 trades that are closed under both rules, the current rule made -$305.33 and the old one -$216.55.
+Check against the old sell point (+$10): on the 460 trades that are closed under both rules, the current rule made -$308.72 and the old one -$219.93.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-28 20:47 | Hedwig | not alerted | stop | 6.0h | -$3.39 |
 | 2026-12-28 20:35 | CBUCKS | repeat alert | time | 24.0h | -$0.89 |
 | 2026-12-28 20:30 | SKYAI | not alerted | stop | 13.0h | -$3.03 |
 | 2026-12-28 20:15 | BNKR | alerted | time | 24.0h | -$0.67 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-28 18:15 | PERC | not alerted | stop | 1.3h | -$3.19 |
 | 2026-12-28 17:10 | BABYZOGE | not alerted | time | 24.0h | -$0.09 |
 | 2026-12-28 17:00 | doginme | repeat alert | time | 24.0h | -$0.66 |
-| 2026-12-28 17:00 | Pilly | not alerted | time | 24.0h | -$2.65 |
 
 ## Side-by-side tests: would a stricter rule lose less?
 The same paper trade as above, but each rule skips the coins it would not have bought. Only coins logged since 2026-12-22 09:10 UTC count, because these rules were found by looking at earlier data and the earlier coins would flatter them. A coin counts once it has had its full 24 hours: trades that hit a stop or a target close early while slow ones are still running, so counting trades as they close would skew the early numbers. Phone alerts are not changed by any of this.
@@ -46,13 +46,13 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 | Alerted (passed safety) | 205 | -1% (202) | -2% (199) | -10% (186) | 32% | 19 |
 | Alerted, first alert per coin only | 102 | -0% (100) | -3% (100) | -14% (94) | 29% | 17 |
 | Failed safety (not alerted) | 14 | +2% (14) | +6% (13) | -11% (11) | 45% | 4 |
-| Other candidates (not alerted) | 286 | -1% (280) | -4% (278) | -11% (262) | 34% | 33 |
+| Other candidates (not alerted) | 286 | -1% (281) | -4% (279) | -11% (262) | 34% | 33 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 130 | -1% (129) | -7% (126) | -17% (117) | 32% | 19 |
-| Score 40-60 | 145 | -0% (141) | -1% (141) | -8% (134) | 35% | 13 |
+| Score under 40 | 130 | -1% (129) | -7% (127) | -17% (117) | 32% | 19 |
+| Score 40-60 | 145 | -1% (142) | -1% (141) | -8% (134) | 35% | 13 |
 | Score 60+ | 230 | -0% (226) | -2% (223) | -10% (208) | 33% | 24 |
 
 ## 3. Price path and paper exit rules
