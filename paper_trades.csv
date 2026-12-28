@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-28 15:30,2026-12-27 15:30,4ZKORE,bsc,not alerted,0.0002502,time,0.0002435,24.0,-0.27,no,https://dexscreener.com/bsc/0x941d1ee5d293202fb342c3b801eccac43eb1f059
 2026-12-28 14:20,2026-12-27 14:20,QUOTRON,ink,not alerted,4506.53,time,4486.86,24.0,-0.04,no,https://dexscreener.com/ink/0x2edb48a4d01bf1cccd40410c6ed38efdc955bc8d8e8e73c535b7236611df4a5a
 2026-12-28 14:10,2026-12-27 14:10,WIRED,ink,not alerted,10206.81,time,9303.18,24.0,-0.89,no,https://dexscreener.com/ink/0x63a8a790907aa6e9e956c843a671f4221fe9c39ad383bd5690909ddfe0094bce
 2026-12-28 14:00,2026-12-27 14:00,SENTRY,ink,not alerted,0.007643,time,0.007511,24.0,-0.17,no,https://dexscreener.com/ink/0x646984d72c4442f3c1e645020039bc2a8d7edb1e3683245b7b39c264ea8994af
