@@ -1,4 +1,7 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-28 17:00,2026-12-27 17:00,doginme,base,repeat alert,0.00005374,time,5.018e-05,24.0,-0.66,no,https://dexscreener.com/base/0xade9bcd4b968ee26bed102dd43a55f6a8c2416df
+2026-12-28 17:00,2026-12-27 17:00,Pilly,solana,not alerted,0.0008924,time,0.0006562,24.0,-2.65,no,https://dexscreener.com/solana/vyvcaus1vbxvnjvsrlgvz6uh2rs2iqjttztlqwkgz9d
+2026-12-28 17:00,2026-12-28 05:15,486,solana,not alerted,0.0002841,stop,0.0001988,11.8,-3.00,no,https://dexscreener.com/solana/gkh1tqpmvuby3zswpspbbptktrfkh4tkykaabqw944km
 2026-12-28 16:50,2026-12-28 13:00,BONNIE,solana,not alerted,0.0004310,stop,0.0001894,3.8,-5.61,no,https://dexscreener.com/solana/hlx3vjxy2qk9r172qdkhgoldr1n1tdfduo4yarypdsmm
 2026-12-28 16:15,2026-12-27 16:15,doginme,base,not alerted,0.00005651,time,5.005e-05,24.0,-1.14,no,https://dexscreener.com/base/0xade9bcd4b968ee26bed102dd43a55f6a8c2416df
 2026-12-28 16:00,2026-12-27 16:00,pippin,solana,alerted,0.01270,time,0.01021,24.0,-1.96,no,https://dexscreener.com/solana/8wwcnqdzjcy5pt7akhupafknv2txca9sq6ybkgzlbvdt
