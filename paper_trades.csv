@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-28 14:10,2026-12-27 14:10,WIRED,ink,not alerted,10206.81,time,9303.18,24.0,-0.89,no,https://dexscreener.com/ink/0x63a8a790907aa6e9e956c843a671f4221fe9c39ad383bd5690909ddfe0094bce
 2026-12-28 14:00,2026-12-27 14:00,SENTRY,ink,not alerted,0.007643,time,0.007511,24.0,-0.17,no,https://dexscreener.com/ink/0x646984d72c4442f3c1e645020039bc2a8d7edb1e3683245b7b39c264ea8994af
 2026-12-28 13:35,2026-12-28 13:05,CLAVICULAR,solana,not alerted,0.0002946,stop,0.0001607,0.5,-4.55,no,https://dexscreener.com/solana/gvrv7blrtsn57sldk2h223dpkpz3r4becspwg4vnyum
 2026-12-28 13:30,2026-12-28 01:10,BABYZOGE,solana,alerted,0.0001043,stop,6.984e-05,12.3,-3.30,no,https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp
