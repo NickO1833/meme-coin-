@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-28 04:46,2026-12-28 04:35,TAOTAO,bsc,not alerted,0.0004048,stop,0.0002413,0.2,-4.04,no,https://dexscreener.com/bsc/0x9297ff6ebb337c1631e33563f780db567d772433
 2026-12-28 04:30,2026-12-27 04:30,XDP,base,repeat alert,0.01127,time,0.01137,24.0,0.09,yes,https://dexscreener.com/base/0x2df380544b88adb3ad0a94100dcc45fd705aae2d
 2026-12-28 04:20,2026-12-27 20:20,POPCZ,bsc,not alerted,0.0001074,stop,7.422e-05,8.0,-3.09,no,https://dexscreener.com/bsc/0xa2fcd5f78e8fad0940b30f3815e20b44ae1b4d74
 2026-12-28 04:00,2026-12-28 03:15,LOOKSMAX,solana,not alerted,0.0005238,stop,0.000342,0.8,-3.47,no,https://dexscreener.com/solana/awiirvwxxrjxmdrmdzk3dbxj73zfmsqgk5pcp5zf8uw8
