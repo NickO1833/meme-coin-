@@ -1,21 +1,23 @@
 # Screener results
-_Updated 2026-12-28 07:00 UTC. 478 candidates logged, 195 alerted (100 distinct coins, 95 repeats)._
+_Updated 2026-12-28 07:05 UTC. 478 candidates logged, 195 alerted (100 distinct coins, 95 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 173 | 53 | 31% | -$102.85 | -$0.59 | +$15.00 | -$9.72 | 17 |
-| Alerted, first alert per coin only | 86 | 22 | 26% | -$48.75 | -$0.57 | +$15.00 | -$9.72 | 9 |
-| Other candidates (not alerted) | 254 | 82 | 32% | -$154.44 | -$0.61 | +$15.00 | -$10.00 | 21 |
+| Alerted, all alerts | 174 | 53 | 30% | -$106.38 | -$0.61 | +$15.00 | -$9.72 | 16 |
+| Alerted, first alert per coin only | 87 | 22 | 25% | -$52.28 | -$0.60 | +$15.00 | -$9.72 | 8 |
+| Other candidates (not alerted) | 255 | 82 | 32% | -$157.51 | -$0.62 | +$15.00 | -$10.00 | 20 |
 
-Check against the old sell point (+$10): on the 427 trades that are closed under both rules, the current rule made -$257.29 and the old one -$177.89.
+Check against the old sell point (+$10): on the 429 trades that are closed under both rules, the current rule made -$263.89 and the old one -$184.49.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-28 07:05 | OpiumBird | not alerted | stop | 16.8h | -$3.08 |
+| 2026-12-28 07:05 | OpiumBird | alerted | stop | 15.6h | -$3.53 |
 | 2026-12-28 05:40 | $1 | alerted | stop | 0.4h | -$3.30 |
 | 2026-12-28 04:55 | SKYAI | repeat alert | stop | 21.7h | -$3.04 |
 | 2026-12-28 04:55 | 4ZKORE | alerted | stop | 13.1h | -$3.20 |
@@ -24,8 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-28 04:20 | POPCZ | not alerted | stop | 8.0h | -$3.09 |
 | 2026-12-28 04:00 | LOOKSMAX | not alerted | stop | 0.8h | -$3.47 |
 | 2026-12-28 03:30 | CLAUDIA | repeat alert | time | 24.0h | -$0.95 |
-| 2026-12-28 03:30 | TESTNET | not alerted | stop | 7.0h | -$3.01 |
-| 2026-12-28 03:15 | XDP | not alerted | time | 24.0h | +$0.57 |
 
 ## Side-by-side tests: would a stricter rule lose less?
 The same paper trade as above, but each rule skips the coins it would not have bought. Only coins logged since 2026-12-22 09:10 UTC count, because these rules were found by looking at earlier data and the earlier coins would flatter them. A coin counts once it has had its full 24 hours: trades that hit a stop or a target close early while slow ones are still running, so counting trades as they close would skew the early numbers. Phone alerts are not changed by any of this.
@@ -46,13 +46,13 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 | Alerted (passed safety) | 195 | -0% (192) | -2% (187) | -9% (170) | 34% | 18 |
 | Alerted, first alert per coin only | 100 | -0% (98) | -3% (95) | -13% (88) | 30% | 16 |
 | Failed safety (not alerted) | 13 | +2% (13) | +3% (12) | -39% (10) | 50% | 4 |
-| Other candidates (not alerted) | 270 | -0% (262) | -4% (263) | -11% (243) | 37% | 31 |
+| Other candidates (not alerted) | 270 | -0% (263) | -4% (263) | -11% (243) | 37% | 31 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
 | Score under 40 | 120 | -0% (118) | -7% (117) | -16% (109) | 35% | 18 |
-| Score 40-60 | 139 | -0% (134) | -1% (135) | -7% (124) | 38% | 12 |
+| Score 40-60 | 139 | -0% (135) | -1% (135) | -7% (124) | 38% | 12 |
 | Score 60+ | 219 | -0% (215) | -2% (210) | -9% (190) | 35% | 23 |
 
 ## 3. Price path and paper exit rules
