@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-28 05:40,2026-12-28 05:15,$1,ethereum,alerted,0.001734,stop,0.001162,0.4,-3.30,no,https://dexscreener.com/ethereum/0xc92a9accbf8ddac331fbb6254e795d591ea69ce7529715fac7ecc496a45c83da
 2026-12-28 04:55,2026-12-27 07:15,SKYAI,bsc,repeat alert,0.1157,stop,0.08058,21.7,-3.04,no,https://dexscreener.com/bsc/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5
 2026-12-28 04:55,2026-12-27 15:50,4ZKORE,bsc,alerted,0.0002774,stop,0.0001885,13.1,-3.20,no,https://dexscreener.com/bsc/0x941d1ee5d293202fb342c3b801eccac43eb1f059
 2026-12-28 04:46,2026-12-28 04:35,TAOTAO,bsc,not alerted,0.0004048,stop,0.0002413,0.2,-4.04,no,https://dexscreener.com/bsc/0x9297ff6ebb337c1631e33563f780db567d772433
