@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-28 16:15,2026-12-27 16:15,doginme,base,not alerted,0.00005651,time,5.005e-05,24.0,-1.14,no,https://dexscreener.com/base/0xade9bcd4b968ee26bed102dd43a55f6a8c2416df
 2026-12-28 16:00,2026-12-27 16:00,pippin,solana,alerted,0.01270,time,0.01021,24.0,-1.96,no,https://dexscreener.com/solana/8wwcnqdzjcy5pt7akhupafknv2txca9sq6ybkgzlbvdt
 2026-12-28 15:45,2026-12-27 15:45,pippin,solana,not alerted,0.01210,time,0.01019,24.0,-1.58,no,https://dexscreener.com/solana/8wwcnqdzjcy5pt7akhupafknv2txca9sq6ybkgzlbvdt
 2026-12-28 15:30,2026-12-27 15:30,4ZKORE,bsc,not alerted,0.0002502,time,0.0002435,24.0,-0.27,no,https://dexscreener.com/bsc/0x941d1ee5d293202fb342c3b801eccac43eb1f059
