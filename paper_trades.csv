@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-28 21:15,2026-12-27 21:15,RUSH,solana,failed safety,77.34,time,112.49,24.0,4.54,yes,https://dexscreener.com/solana/afdizll2m716apcv8gu4azel3jxfpt7wwfgjvwnu3rnm
 2026-12-28 21:00,2026-12-27 21:00,PIE,solana,not alerted,1.32,time,1.18,24.0,-1.06,no,https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v
 2026-12-28 20:47,2026-12-28 14:45,Hedwig,solana,not alerted,0.0001497,stop,9.901e-05,6.0,-3.39,no,https://dexscreener.com/solana/b6kc6jobredbvvn8w58j7vr1bifmdwp6whvpe2n5fz2q
 2026-12-28 20:35,2026-12-27 20:35,CBUCKS,solana,repeat alert,0.003464,time,0.003156,24.0,-0.89,no,https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb
