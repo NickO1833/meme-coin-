@@ -1,21 +1,23 @@
 # Screener results
-_Updated 2026-12-28 04:50 UTC. 472 candidates logged, 193 alerted (99 distinct coins, 94 repeats)._
+_Updated 2026-12-28 04:55 UTC. 472 candidates logged, 193 alerted (99 distinct coins, 94 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 170 | 53 | 31% | -$93.31 | -$0.55 | +$15.00 | -$9.72 | 18 |
-| Alerted, first alert per coin only | 84 | 22 | 26% | -$42.25 | -$0.50 | +$15.00 | -$9.72 | 10 |
+| Alerted, all alerts | 172 | 53 | 31% | -$99.55 | -$0.58 | +$15.00 | -$9.72 | 16 |
+| Alerted, first alert per coin only | 85 | 22 | 26% | -$45.46 | -$0.53 | +$15.00 | -$9.72 | 9 |
 | Other candidates (not alerted) | 254 | 82 | 32% | -$154.44 | -$0.61 | +$15.00 | -$10.00 | 17 |
 
-Check against the old sell point (+$10): on the 424 trades that are closed under both rules, the current rule made -$247.75 and the old one -$168.35.
+Check against the old sell point (+$10): on the 426 trades that are closed under both rules, the current rule made -$253.99 and the old one -$174.59.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-28 04:55 | SKYAI | repeat alert | stop | 21.7h | -$3.04 |
+| 2026-12-28 04:55 | 4ZKORE | alerted | stop | 13.1h | -$3.20 |
 | 2026-12-28 04:46 | TAOTAO | not alerted | stop | 0.2h | -$4.04 |
 | 2026-12-28 04:30 | XDP | repeat alert | time | 24.0h | +$0.09 |
 | 2026-12-28 04:20 | POPCZ | not alerted | stop | 8.0h | -$3.09 |
@@ -24,8 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-28 03:30 | TESTNET | not alerted | stop | 7.0h | -$3.01 |
 | 2026-12-28 03:15 | XDP | not alerted | time | 24.0h | +$0.57 |
 | 2026-12-28 02:45 | SAIRI | not alerted | time | 24.0h | -$1.25 |
-| 2026-12-28 00:55 | SOLC | repeat alert | stop | 8.2h | -$3.18 |
-| 2026-12-28 00:50 | TAPP | not alerted | stop | 7.1h | -$3.06 |
 
 ## Side-by-side tests: would a stricter rule lose less?
 The same paper trade as above, but each rule skips the coins it would not have bought. Only coins logged since 2026-12-22 09:10 UTC count, because these rules were found by looking at earlier data and the earlier coins would flatter them. A coin counts once it has had its full 24 hours: trades that hit a stop or a target close early while slow ones are still running, so counting trades as they close would skew the early numbers. Phone alerts are not changed by any of this.
