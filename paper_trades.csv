@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-28 20:15,2026-12-27 20:15,BNKR,base,alerted,0.0002071,time,0.0001933,24.0,-0.67,no,https://dexscreener.com/base/0xaec085e5a5ce8d96a7bdd3eb3a62445d4f6ce703
 2026-12-28 20:15,2026-12-28 13:15,SKYAI,bsc,repeat alert,0.08282,stop,0.0579,7.0,-3.01,no,https://dexscreener.com/bsc/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5
 2026-12-28 19:45,2026-12-27 19:45,BNKR,base,not alerted,0.0002021,time,0.0001931,24.0,-0.45,no,https://dexscreener.com/base/0xaec085e5a5ce8d96a7bdd3eb3a62445d4f6ce703
 2026-12-28 18:30,2026-12-27 18:30,CARDS,solana,failed safety,0.1629,time,0.1452,24.0,-1.09,no,https://dexscreener.com/solana/hnhpjpjgbg2kwnimtnw8cvbhvk1hfog3rc3kjnyc23td
