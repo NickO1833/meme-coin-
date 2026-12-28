@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-28 00:45 UTC. 462 candidates logged, 187 alerted (95 distinct coins, 92 repeats)._
+_Updated 2026-12-28 00:50 UTC. 462 candidates logged, 187 alerted (95 distinct coins, 92 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 167 | 52 | 31% | -$89.27 | -$0.53 | +$15.00 | -$9.72 | 15 |
 | Alerted, first alert per coin only | 84 | 22 | 26% | -$42.25 | -$0.50 | +$15.00 | -$9.72 | 6 |
-| Other candidates (not alerted) | 247 | 81 | 33% | -$137.08 | -$0.55 | +$15.00 | -$10.00 | 20 |
+| Other candidates (not alerted) | 248 | 81 | 33% | -$140.14 | -$0.57 | +$15.00 | -$10.00 | 19 |
 
-Check against the old sell point (+$10): on the 414 trades that are closed under both rules, the current rule made -$226.35 and the old one -$146.96.
+Check against the old sell point (+$10): on the 415 trades that are closed under both rules, the current rule made -$229.41 and the old one -$150.02.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-28 00:50 | TAPP | not alerted | stop | 7.1h | -$3.06 |
 | 2026-12-28 00:30 | CLAUDIA | not alerted | time | 24.0h | -$0.82 |
 | 2026-12-28 00:25 | JOB | not alerted | stop | 5.7h | -$3.03 |
 | 2026-12-28 00:20 | SOLC | not alerted | stop | 9.6h | -$3.05 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-27 23:50 | ZCAT | repeat alert | stop | 8.6h | -$3.45 |
 | 2026-12-27 23:45 | three | not alerted | time | 24.0h | -$0.58 |
 | 2026-12-27 23:40 | TWO | not alerted | stop | 18.9h | -$3.04 |
-| 2026-12-27 23:20 | AgenC | repeat alert | stop | 14.8h | -$3.05 |
 
 ## Side-by-side tests: would a stricter rule lose less?
 The same paper trade as above, but each rule skips the coins it would not have bought. Only coins logged since 2026-12-22 09:10 UTC count, because these rules were found by looking at earlier data and the earlier coins would flatter them. A coin counts once it has had its full 24 hours: trades that hit a stop or a target close early while slow ones are still running, so counting trades as they close would skew the early numbers. Phone alerts are not changed by any of this.
@@ -46,12 +46,12 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 | Alerted (passed safety) | 187 | -0% (185) | -2% (183) | -9% (166) | 34% | 18 |
 | Alerted, first alert per coin only | 95 | -0% (93) | -4% (93) | -13% (87) | 30% | 16 |
 | Failed safety (not alerted) | 12 | +2% (12) | +1% (11) | -39% (10) | 50% | 4 |
-| Other candidates (not alerted) | 263 | -0% (258) | -4% (258) | -10% (239) | 37% | 31 |
+| Other candidates (not alerted) | 263 | -0% (258) | -4% (259) | -10% (239) | 37% | 31 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 117 | -0% (116) | -7% (113) | -16% (107) | 36% | 18 |
+| Score under 40 | 117 | -0% (116) | -7% (114) | -16% (107) | 36% | 18 |
 | Score 40-60 | 135 | -0% (132) | -1% (134) | -7% (122) | 38% | 12 |
 | Score 60+ | 210 | -0% (207) | -2% (205) | -9% (186) | 35% | 23 |
 
