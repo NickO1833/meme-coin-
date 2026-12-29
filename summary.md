@@ -1,21 +1,22 @@
 # Screener results
-_Updated 2026-12-29 04:15 UTC. 520 candidates logged, 211 alerted (106 distinct coins, 105 repeats)._
+_Updated 2026-12-29 04:20 UTC. 520 candidates logged, 211 alerted (106 distinct coins, 105 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 191 | 58 | 30% | -$117.77 | -$0.62 | +$15.00 | -$9.72 | 15 |
+| Alerted, all alerts | 192 | 58 | 30% | -$120.87 | -$0.63 | +$15.00 | -$9.72 | 14 |
 | Alerted, first alert per coin only | 96 | 25 | 26% | -$52.52 | -$0.55 | +$15.00 | -$9.72 | 5 |
 | Other candidates (not alerted) | 279 | 84 | 30% | -$195.97 | -$0.70 | +$15.00 | -$10.00 | 22 |
 
-Check against the old sell point (+$10): on the 470 trades that are closed under both rules, the current rule made -$313.74 and the old one -$224.95.
+Check against the old sell point (+$10): on the 471 trades that are closed under both rules, the current rule made -$316.84 and the old one -$228.05.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-29 04:20 | TWO | repeat alert | stop | 11.3h | -$3.10 |
 | 2026-12-29 03:45 | CLAUDIA | repeat alert | time | 24.0h | +$0.42 |
 | 2026-12-29 03:45 | PCT | not alerted | stop | 2.4h | -$3.36 |
 | 2026-12-29 03:30 | CLAUDIA | not alerted | time | 24.0h | +$0.52 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-28 23:15 | TWO | not alerted | stop | 15.5h | -$3.09 |
 | 2026-12-28 22:15 | TROLL | alerted | time | 24.0h | +$1.59 |
 | 2026-12-28 21:15 | RUSH | failed safety | time | 24.0h | +$4.54 |
-| 2026-12-28 21:00 | PIE | not alerted | time | 24.0h | -$1.06 |
 
 ## Side-by-side tests: would a stricter rule lose less?
 The same paper trade as above, but each rule skips the coins it would not have bought. Only coins logged since 2026-12-22 09:10 UTC count, because these rules were found by looking at earlier data and the earlier coins would flatter them. A coin counts once it has had its full 24 hours: trades that hit a stop or a target close early while slow ones are still running, so counting trades as they close would skew the early numbers. Phone alerts are not changed by any of this.
@@ -43,17 +43,17 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 211 | -1% (208) | -3% (206) | -10% (193) | 32% | 22 |
+| Alerted (passed safety) | 211 | -1% (209) | -3% (207) | -10% (193) | 32% | 22 |
 | Alerted, first alert per coin only | 106 | -0% (104) | -4% (103) | -15% (99) | 28% | 20 |
 | Failed safety (not alerted) | 15 | +2% (15) | +4% (14) | -11% (13) | 46% | 4 |
-| Other candidates (not alerted) | 294 | -1% (285) | -5% (287) | -11% (265) | 34% | 33 |
+| Other candidates (not alerted) | 294 | -1% (287) | -5% (287) | -11% (265) | 34% | 33 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 134 | -1% (130) | -7% (130) | -17% (117) | 32% | 19 |
+| Score under 40 | 134 | -1% (132) | -7% (130) | -17% (117) | 32% | 19 |
 | Score 40-60 | 149 | -1% (145) | -1% (146) | -8% (137) | 35% | 13 |
-| Score 60+ | 237 | -1% (233) | -2% (231) | -10% (217) | 33% | 27 |
+| Score 60+ | 237 | -1% (234) | -2% (232) | -10% (217) | 33% | 27 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
