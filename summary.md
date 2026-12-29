@@ -1,21 +1,22 @@
 # Screener results
-_Updated 2026-12-29 02:10 UTC. 514 candidates logged, 210 alerted (106 distinct coins, 104 repeats)._
+_Updated 2026-12-29 02:15 UTC. 514 candidates logged, 210 alerted (106 distinct coins, 104 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
 
 | Group | Closed trades | Wins | Win rate | Total P&L | Avg per trade | Best | Worst | Still open |
 |---|---|---|---|---|---|---|---|---|
-| Alerted, all alerts | 188 | 56 | 30% | -$115.05 | -$0.61 | +$15.00 | -$9.72 | 17 |
-| Alerted, first alert per coin only | 95 | 25 | 26% | -$49.22 | -$0.52 | +$15.00 | -$9.72 | 6 |
+| Alerted, all alerts | 189 | 56 | 30% | -$118.36 | -$0.63 | +$15.00 | -$9.72 | 16 |
+| Alerted, first alert per coin only | 96 | 25 | 26% | -$52.52 | -$0.55 | +$15.00 | -$9.72 | 5 |
 | Other candidates (not alerted) | 277 | 83 | 30% | -$193.13 | -$0.70 | +$15.00 | -$10.00 | 19 |
 
-Check against the old sell point (+$10): on the 465 trades that are closed under both rules, the current rule made -$308.17 and the old one -$219.39.
+Check against the old sell point (+$10): on the 466 trades that are closed under both rules, the current rule made -$311.48 and the old one -$222.70.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-29 02:15 | GOLDPHANT | alerted | stop | 10.7h | -$3.31 |
 | 2026-12-29 01:30 | PEPEX | failed safety | time | 24.0h | -$1.43 |
 | 2026-12-28 23:15 | TWO | not alerted | stop | 15.5h | -$3.09 |
 | 2026-12-28 22:15 | TROLL | alerted | time | 24.0h | +$1.59 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-28 20:35 | CBUCKS | repeat alert | time | 24.0h | -$0.89 |
 | 2026-12-28 20:30 | SKYAI | not alerted | stop | 13.0h | -$3.03 |
 | 2026-12-28 20:15 | BNKR | alerted | time | 24.0h | -$0.67 |
-| 2026-12-28 20:15 | SKYAI | repeat alert | stop | 7.0h | -$3.01 |
 
 ## Side-by-side tests: would a stricter rule lose less?
 The same paper trade as above, but each rule skips the coins it would not have bought. Only coins logged since 2026-12-22 09:10 UTC count, because these rules were found by looking at earlier data and the earlier coins would flatter them. A coin counts once it has had its full 24 hours: trades that hit a stop or a target close early while slow ones are still running, so counting trades as they close would skew the early numbers. Phone alerts are not changed by any of this.
