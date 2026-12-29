@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-29 08:00 UTC. 527 candidates logged, 214 alerted (107 distinct coins, 107 repeats)._
+_Updated 2026-12-29 08:05 UTC. 527 candidates logged, 214 alerted (107 distinct coins, 107 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -43,7 +43,7 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 214 | -1% (210) | -3% (210) | -10% (195) | 32% | 23 |
+| Alerted (passed safety) | 214 | -1% (211) | -3% (210) | -10% (195) | 32% | 23 |
 | Alerted, first alert per coin only | 107 | -0% (104) | -3% (106) | -16% (100) | 28% | 21 |
 | Failed safety (not alerted) | 15 | +2% (15) | +6% (15) | -11% (13) | 46% | 4 |
 | Other candidates (not alerted) | 298 | -1% (293) | -5% (289) | -11% (272) | 35% | 34 |
@@ -53,7 +53,7 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 |---|---|---|---|---|---|---|
 | Score under 40 | 135 | -1% (134) | -7% (130) | -17% (122) | 33% | 20 |
 | Score 40-60 | 152 | -1% (149) | -1% (148) | -8% (139) | 36% | 13 |
-| Score 60+ | 240 | -1% (235) | -2% (236) | -10% (219) | 33% | 28 |
+| Score 60+ | 240 | -1% (236) | -2% (236) | -10% (219) | 33% | 28 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
