@@ -1,4 +1,6 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-29 07:05,2026-12-28 19:45,MEOWZILLA,solana,not alerted,0.002821,stop,0.001772,11.3,-3.72,no,https://dexscreener.com/solana/cx6rbzrxjmy7wuenxzyuq9stqdnafebr4ruampdrrlyf
+2026-12-29 07:05,2026-12-28 21:15,MEOWZILLA,solana,alerted,0.002902,stop,0.001772,9.8,-3.89,no,https://dexscreener.com/solana/cx6rbzrxjmy7wuenxzyuq9stqdnafebr4ruampdrrlyf
 2026-12-29 06:45,2026-12-28 06:45,three,solana,repeat alert,0.0007140,time,0.0007071,24.0,-0.10,no,https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z
 2026-12-29 06:40,2026-12-28 06:40,three,solana,not alerted,0.0007014,time,0.0007051,24.0,0.05,yes,https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z
 2026-12-29 06:30,2026-12-28 06:30,HELP,solana,not alerted,0.0006562,time,0.0007062,24.0,0.76,yes,https://dexscreener.com/solana/htzpycxwlnomgpn4fn18bbxivged99xsvwvhdqvhcq44
