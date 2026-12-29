@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-29 13:40 UTC. 536 candidates logged, 218 alerted (110 distinct coins, 108 repeats)._
+_Updated 2026-12-29 13:45 UTC. 536 candidates logged, 218 alerted (110 distinct coins, 108 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 197 | 60 | 30% | -$127.30 | -$0.65 | +$15.00 | -$9.72 | 16 |
 | Alerted, first alert per coin only | 97 | 25 | 26% | -$56.42 | -$0.58 | +$15.00 | -$9.72 | 8 |
-| Other candidates (not alerted) | 290 | 89 | 31% | -$212.42 | -$0.73 | +$15.00 | -$10.00 | 20 |
+| Other candidates (not alerted) | 291 | 90 | 31% | -$197.42 | -$0.68 | +$15.00 | -$10.00 | 19 |
 
-Check against the old sell point (+$10): on the 487 trades that are closed under both rules, the current rule made -$339.72 and the old one -$250.93.
+Check against the old sell point (+$10): on the 488 trades that are closed under both rules, the current rule made -$324.72 and the old one -$240.93.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-29 13:45 | Max | not alerted | target | 10.7h | +$15.00 |
 | 2026-12-29 12:45 | ELSA | not alerted | time | 24.0h | +$0.41 |
 | 2026-12-29 12:30 | ZOGE | repeat alert | time | 24.0h | +$0.29 |
 | 2026-12-29 10:25 | ZOGE | not alerted | time | 24.0h | +$0.17 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-29 07:55 | SOLC | repeat alert | stop | 4.7h | -$3.03 |
 | 2026-12-29 07:05 | MEOWZILLA | not alerted | stop | 11.3h | -$3.72 |
 | 2026-12-29 07:05 | MEOWZILLA | alerted | stop | 9.8h | -$3.89 |
-| 2026-12-29 06:45 | three | repeat alert | time | 24.0h | -$0.10 |
 
 ## Side-by-side tests: would a stricter rule lose less?
 The same paper trade as above, but each rule skips the coins it would not have bought. Only coins logged since 2026-12-22 09:10 UTC count, because these rules were found by looking at earlier data and the earlier coins would flatter them. A coin counts once it has had its full 24 hours: trades that hit a stop or a target close early while slow ones are still running, so counting trades as they close would skew the early numbers. Phone alerts are not changed by any of this.
