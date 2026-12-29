@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-29 06:40,2026-12-28 06:40,three,solana,not alerted,0.0007014,time,0.0007051,24.0,0.05,yes,https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z
 2026-12-29 06:30,2026-12-28 06:30,HELP,solana,not alerted,0.0006562,time,0.0007062,24.0,0.76,yes,https://dexscreener.com/solana/htzpycxwlnomgpn4fn18bbxivged99xsvwvhdqvhcq44
 2026-12-29 06:30,2026-12-28 15:45,OpiumBird,solana,not alerted,0.0007009,stop,0.0004529,14.7,-3.54,no,https://dexscreener.com/solana/2aqy8fqfvxeajat1fqkpgbbzqedcjp9ivcggxvfydvdl
 2026-12-29 06:00,2026-12-28 06:00,$1,solana,not alerted,0.0007758,time,0.0008888,24.0,1.46,yes,https://dexscreener.com/solana/hzlxx6sovixoqb2kydgt1gweckz9oornv8n3xn6uvfez
