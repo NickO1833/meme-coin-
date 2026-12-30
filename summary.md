@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-30 18:35 UTC. 590 candidates logged, 240 alerted (118 distinct coins, 122 repeats)._
+_Updated 2026-12-30 18:40 UTC. 590 candidates logged, 240 alerted (118 distinct coins, 122 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -46,12 +46,12 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 | Alerted (passed safety) | 240 | -1% (238) | -3% (234) | -9% (223) | 34% | 25 |
 | Alerted, first alert per coin only | 118 | -0% (116) | -4% (116) | -13% (112) | 30% | 23 |
 | Failed safety (not alerted) | 16 | +2% (16) | +7% (16) | -4% (16) | 50% | 5 |
-| Other candidates (not alerted) | 334 | -1% (329) | -5% (329) | -11% (309) | 34% | 38 |
+| Other candidates (not alerted) | 334 | -1% (329) | -5% (330) | -11% (309) | 34% | 38 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 153 | -1% (152) | -7% (150) | -17% (139) | 33% | 23 |
+| Score under 40 | 153 | -1% (152) | -8% (151) | -17% (139) | 33% | 23 |
 | Score 40-60 | 168 | -1% (165) | -2% (166) | -7% (157) | 36% | 14 |
 | Score 60+ | 269 | -1% (266) | -3% (263) | -9% (252) | 35% | 31 |
 
