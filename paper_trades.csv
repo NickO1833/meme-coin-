@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-30 15:35,2026-12-30 09:53,FIDEL,solana,alerted,0.0001182,stop,8.17e-05,5.7,-3.09,no,https://dexscreener.com/solana/yrbx4c9hthd3balkdlwofu8udg12jjkgqx79e5fkp79
 2026-12-30 15:06,2026-12-30 03:25,WOFL,solana,not alerted,0.0001771,stop,0.0001229,11.7,-3.06,no,https://dexscreener.com/solana/dfvc4dg3wqbkntwearrvfznckqxjhwun55cyscbfw3ot
 2026-12-30 14:50,2026-12-30 08:15,MEME2027,solana,not alerted,0.00008995,stop,1.563e-06,6.6,-9.83,no,https://dexscreener.com/solana/3xtpdub3b8bicjwpbqaybw9y2iuqrombjltosy4hweeh
 2026-12-30 14:50,2026-12-30 13:30,MEME2027,solana,alerted,0.00008761,stop,1.563e-06,1.3,-9.82,no,https://dexscreener.com/solana/3xtpdub3b8bicjwpbqaybw9y2iuqrombjltosy4hweeh
