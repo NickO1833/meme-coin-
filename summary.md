@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-30 22:00 UTC. 600 candidates logged, 243 alerted (119 distinct coins, 124 repeats)._
+_Updated 2026-12-30 22:05 UTC. 600 candidates logged, 243 alerted (119 distinct coins, 124 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -8,14 +8,15 @@ Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as
 |---|---|---|---|---|---|---|---|---|
 | Alerted, all alerts | 223 | 69 | 31% | -$135.22 | -$0.61 | +$15.00 | -$9.82 | 15 |
 | Alerted, first alert per coin only | 112 | 30 | 27% | -$61.87 | -$0.55 | +$15.00 | -$9.82 | 2 |
-| Other candidates (not alerted) | 329 | 101 | 31% | -$252.81 | -$0.77 | +$15.00 | -$10.00 | 20 |
+| Other candidates (not alerted) | 330 | 101 | 31% | -$255.83 | -$0.78 | +$15.00 | -$10.00 | 19 |
 
-Check against the old sell point (+$10): on the 552 trades that are closed under both rules, the current rule made -$388.02 and the old one -$271.28.
+Check against the old sell point (+$10): on the 553 trades that are closed under both rules, the current rule made -$391.05 and the old one -$274.31.
 
 Last 10 closed trades (all of them are in paper_trades.csv):
 
 | Closed (UTC) | Coin | Group | Exit | Held | P&L |
 |---|---|---|---|---|---|
+| 2026-12-30 22:05 | QUANT | not alerted | stop | 14.8h | -$3.03 |
 | 2026-12-30 21:30 | PLAY | alerted | time | 24.0h | -$2.62 |
 | 2026-12-30 20:15 | ZEC | not alerted | time | 24.0h | +$1.25 |
 | 2026-12-30 20:00 | CLINK | not alerted | time | 24.0h | -$1.69 |
@@ -25,7 +26,6 @@ Last 10 closed trades (all of them are in paper_trades.csv):
 | 2026-12-30 17:00 | baton | not alerted | time | 24.0h | -$1.85 |
 | 2026-12-30 16:25 | BABYZOGE | repeat alert | time | 24.0h | +$0.27 |
 | 2026-12-30 16:15 | Punch | not alerted | time | 24.0h | +$0.83 |
-| 2026-12-30 15:35 | KINK | not alerted | time | 24.0h | -$1.59 |
 
 ## Side-by-side tests: would a stricter rule lose less?
 The same paper trade as above, but each rule skips the coins it would not have bought. Only coins logged since 2026-12-22 09:10 UTC count, because these rules were found by looking at earlier data and the earlier coins would flatter them. A coin counts once it has had its full 24 hours: trades that hit a stop or a target close early while slow ones are still running, so counting trades as they close would skew the early numbers. Phone alerts are not changed by any of this.
@@ -43,7 +43,7 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 243 | -1% (240) | -3% (238) | -9% (225) | 33% | 25 |
+| Alerted (passed safety) | 243 | -1% (240) | -3% (239) | -9% (225) | 33% | 25 |
 | Alerted, first alert per coin only | 119 | -0% (117) | -4% (118) | -14% (114) | 30% | 23 |
 | Failed safety (not alerted) | 17 | +2% (17) | +7% (16) | -4% (16) | 50% | 5 |
 | Other candidates (not alerted) | 340 | -1% (333) | -5% (333) | -11% (311) | 34% | 38 |
@@ -53,7 +53,7 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 |---|---|---|---|---|---|---|
 | Score under 40 | 155 | -1% (154) | -7% (153) | -17% (139) | 33% | 23 |
 | Score 40-60 | 172 | -1% (167) | -2% (167) | -7% (159) | 36% | 14 |
-| Score 60+ | 273 | -1% (269) | -3% (267) | -9% (254) | 34% | 31 |
+| Score 60+ | 273 | -1% (269) | -3% (268) | -9% (254) | 34% | 31 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
