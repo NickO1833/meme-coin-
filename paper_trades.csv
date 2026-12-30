@@ -1,4 +1,6 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-30 09:00,2026-12-29 09:00,PEPIUS,ethereum,failed safety,0.001632,time,0.001929,24.0,1.82,yes,https://dexscreener.com/ethereum/0x40ed3cc60990a980aaac337724adad49f1570ef702be8c035df68deea6b26d4a
+2026-12-30 09:00,2026-12-29 09:00,$1,solana,not alerted,0.0008895,time,0.000842,24.0,-0.53,no,https://dexscreener.com/solana/hzlxx6sovixoqb2kydgt1gweckz9oornv8n3xn6uvfez
 2026-12-30 08:30,2026-12-29 08:30,灭霸,bsc,alerted,0.0001281,time,0.0001901,24.0,4.84,yes,https://dexscreener.com/bsc/0x047a442439e0338b786e16d8caff2fc2b61721fe
 2026-12-30 08:15,2026-12-29 08:15,BANK,bsc,not alerted,0.02319,time,0.01706,24.0,-2.64,no,https://dexscreener.com/bsc/0xee6ff918a1f68b5d2fdecb14b367fa2eb5c6951c
 2026-12-30 07:15,2026-12-29 07:15,2027,solana,alerted,0.001552,time,0.001356,24.0,-1.26,no,https://dexscreener.com/solana/rd3cuubavp1v43qhggsqunfbpsdnbu8a7iykyvm5cdn
