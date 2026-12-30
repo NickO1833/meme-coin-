@@ -1,4 +1,6 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-30 01:15,2026-12-29 01:15,ELSA,base,alerted,0.08879,time,0.09528,24.0,0.73,yes,https://dexscreener.com/base/0x83f3aca29bc79b048b99c56013475570acc97ccf
+2026-12-30 01:15,2026-12-29 01:15,RIVER,bsc,alerted,1.43,time,1.65,24.0,1.54,yes,https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980
 2026-12-30 00:30,2026-12-29 00:30,RIVER,bsc,not alerted,1.41,time,1.66,24.0,1.77,yes,https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980
 2026-12-30 00:15,2026-12-29 13:30,SKYAI,bsc,not alerted,0.03215,stop,0.02223,10.8,-3.09,no,https://dexscreener.com/bsc/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5
 2026-12-29 23:55,2026-12-28 23:55,PEPAD,solana,alerted,0.0003049,time,0.0003017,24.0,-0.10,no,https://dexscreener.com/solana/5q6p8ocuwhdubjqdbakcospwznefd6qzzv9cy8mycdsb
