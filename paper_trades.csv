@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-30 20:15,2026-12-29 20:15,ZEC,solana,not alerted,847.0029,time,952.6,24.0,1.25,yes,https://dexscreener.com/solana/gthkh8s82zr8gtsfz1duu6wfdxhy59wpmshxzg5zjipm
 2026-12-30 20:00,2026-12-29 20:00,CLINK,ethereum,not alerted,0.0001578,time,0.0001312,24.0,-1.69,no,https://dexscreener.com/ethereum/0x4ab12a1f74001fdf95930b6a3d48139606487e143778c6686eae3e42609c5181
 2026-12-30 19:45,2026-12-30 12:35,QUINNIE,solana,not alerted,0.0001739,stop,0.0001158,7.2,-3.34,no,https://dexscreener.com/solana/eqfvjhtrrzkcvqxcjxkyniucazn1tuthbnzzpjjrpaz6
 2026-12-30 17:30,2026-12-29 17:30,baton,solana,repeat alert,0.006484,time,0.005301,24.0,-1.82,no,https://dexscreener.com/solana/cb7zrgplhji3th7htxykeqbxvnjppetvckxuwakbuhxu
