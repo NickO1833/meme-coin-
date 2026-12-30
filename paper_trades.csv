@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-30 01:35,2026-12-29 20:10,CLINK,ethereum,alerted,0.0002010,stop,0.0001402,5.4,-3.02,no,https://dexscreener.com/ethereum/0x4ab12a1f74001fdf95930b6a3d48139606487e143778c6686eae3e42609c5181
 2026-12-30 01:15,2026-12-29 01:15,ELSA,base,alerted,0.08879,time,0.09528,24.0,0.73,yes,https://dexscreener.com/base/0x83f3aca29bc79b048b99c56013475570acc97ccf
 2026-12-30 01:15,2026-12-29 01:15,RIVER,bsc,alerted,1.43,time,1.65,24.0,1.54,yes,https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980
 2026-12-30 00:30,2026-12-29 00:30,RIVER,bsc,not alerted,1.41,time,1.66,24.0,1.77,yes,https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980
