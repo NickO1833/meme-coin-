@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2026-12-30 14:20 UTC. 584 candidates logged, 237 alerted (117 distinct coins, 120 repeats)._
+_Updated 2026-12-30 14:25 UTC. 584 candidates logged, 237 alerted (117 distinct coins, 120 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -43,8 +43,8 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 ## 1. Did alerted coins beat the rest, and did safety checks help?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Alerted (passed safety) | 237 | -1% (233) | -3% (231) | -9% (219) | 33% | 25 |
-| Alerted, first alert per coin only | 117 | -0% (114) | -4% (114) | -14% (111) | 30% | 23 |
+| Alerted (passed safety) | 237 | -1% (233) | -3% (232) | -9% (219) | 33% | 25 |
+| Alerted, first alert per coin only | 117 | -0% (114) | -4% (115) | -14% (111) | 30% | 23 |
 | Failed safety (not alerted) | 16 | +2% (16) | +7% (16) | -4% (16) | 50% | 5 |
 | Other candidates (not alerted) | 331 | -1% (325) | -5% (326) | -11% (303) | 34% | 37 |
 
@@ -53,7 +53,7 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 |---|---|---|---|---|---|---|
 | Score under 40 | 152 | -1% (150) | -7% (148) | -18% (136) | 32% | 22 |
 | Score 40-60 | 166 | -1% (163) | -2% (165) | -7% (155) | 35% | 14 |
-| Score 60+ | 266 | -1% (261) | -3% (260) | -9% (247) | 34% | 31 |
+| Score 60+ | 266 | -1% (261) | -3% (261) | -9% (247) | 34% | 31 |
 
 ## 3. Price path and paper exit rules
 How far coins ran and sagged during their first 24h, and what simple exit rules would have returned on paper. Only rows logged since path tracking began, and only once their 24h window is complete.
