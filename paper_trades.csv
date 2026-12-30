@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-30 04:00,2026-12-29 04:00,CLAUDIA,solana,not alerted,0.007217,time,0.007479,24.0,0.36,yes,https://dexscreener.com/solana/fe7bpdycs74gqicuf14hwgumtopkv1d9mdyvx5btohfr
 2026-12-30 03:15,2026-12-29 03:15,JOB,solana,not alerted,0.00003641,time,4.394e-05,24.0,2.07,yes,https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8
 2026-12-30 03:15,2026-12-29 03:15,LOOKSMAX,solana,not alerted,0.0001961,time,0.0001669,24.0,-1.49,no,https://dexscreener.com/solana/awiirvwxxrjxmdrmdzk3dbxj73zfmsqgk5pcp5zf8uw8
 2026-12-30 01:35,2026-12-29 20:10,CLINK,ethereum,alerted,0.0002010,stop,0.0001402,5.4,-3.02,no,https://dexscreener.com/ethereum/0x4ab12a1f74001fdf95930b6a3d48139606487e143778c6686eae3e42609c5181
