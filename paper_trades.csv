@@ -1,4 +1,7 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2026-12-31 20:45,2026-12-30 20:45,ANSEM,solana,failed safety,0.01643,time,0.01582,24.0,-0.37,no,https://dexscreener.com/solana/fnzky6x7entq1er3d225dqyt7ybfka4pskbmqhb8l3cc
+2026-12-31 20:45,2026-12-30 20:45,STONK,solana,alerted,0.06882,time,0.06345,24.0,-0.78,no,https://dexscreener.com/solana/zxtpi4btawx3mgdapoezkmd1hxx8cdecfrqxmwvsclx
+2026-12-31 20:45,2026-12-30 20:45,mimbo,solana,not alerted,0.0001316,time,0.000117,24.0,-1.11,no,https://dexscreener.com/solana/gfwecnvyvhpfzhf5yevpdpj18uzkdxxvuqhugbv3ig3d
 2026-12-31 20:03,2026-12-30 20:03,three,solana,repeat alert,0.0008747,time,0.001295,24.0,4.81,yes,https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z
 2026-12-31 20:00,2026-12-30 20:00,three,solana,not alerted,0.0007545,time,0.001295,24.0,7.16,yes,https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z
 2026-12-31 19:45,2026-12-30 19:45,AGT,bsc,not alerted,0.03166,time,0.03541,24.0,1.18,yes,https://dexscreener.com/bsc/0xd3cffc6b02a34dfc72f1350339031043a854599f
