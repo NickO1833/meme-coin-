@@ -1,4 +1,6 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2027-01-01 19:15,2027-01-01 06:30,KINS,solana,not alerted,0.001060,target,0.00265,12.8,15.00,yes,https://dexscreener.com/solana/f42tznkpavq1vucrl6ymhc6yqvpt84fwwgzbntv2wb3w
+2027-01-01 19:15,2027-01-01 10:00,KINS,solana,alerted,0.001118,target,0.002795,9.3,15.00,yes,https://dexscreener.com/solana/f42tznkpavq1vucrl6ymhc6yqvpt84fwwgzbntv2wb3w
 2027-01-01 19:00,2027-01-01 07:15,SIR,solana,not alerted,0.0007811,target,0.00195275,11.8,15.00,yes,https://dexscreener.com/solana/dwwglxadcraq819qxn3dpy8xc3wwjfqm9hdamo3qvf4p
 2027-01-01 18:45,2027-01-01 01:00,Max,solana,repeat alert,0.003564,stop,0.002426,17.7,-3.19,no,https://dexscreener.com/solana/3muadn4xzimwhbuj3ehebrzpukupampf14sk1zwzdjoj
 2027-01-01 18:25,2026-12-31 18:25,HUSS,solana,not alerted,0.0005180,time,0.00056,24.0,0.81,yes,https://dexscreener.com/solana/ffnwws4z2rrf3vxcwmtbzc1ajywoutpsc7x4m68ecfcx
