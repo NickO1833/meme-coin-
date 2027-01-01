@@ -1,5 +1,5 @@
 # Screener results
-_Updated 2027-01-01 05:15 UTC. 649 candidates logged, 266 alerted (126 distinct coins, 140 repeats)._
+_Updated 2027-01-01 05:20 UTC. 649 candidates logged, 266 alerted (126 distinct coins, 140 repeats)._
 
 ## Paper trades: $10 on every coin
 Rule: buy $10 of the coin at the price when it is logged. Sell it all as soon as the trade is up $15 (the coin's price is 2.5x what you paid, counted at exactly +$15), or if it has fallen 30% (counted at the price seen on the scan that caught it), or after 24 hours at that price, whichever comes first. A win is any trade that ends above $0. No fees or slippage. On Dec 21 the sell point was moved from +$10 (price doubled) to +$15; every trade, old ones included, is scored under the current rule.
@@ -32,12 +32,12 @@ The same paper trade as above, but each rule skips the coins it would not have b
 
 | Rule | Bought: trades | Bought: avg per trade | Skipped: trades | Skipped: avg per trade | Chance the gap is luck |
 |---|---|---|---|---|---|
-| Buy everything (what the bot does) | 425 | -$0.62 | - | - | - |
-| Skip coins under 2 days old | 309 | -$0.33 | 116 | -$1.42 | 1% |
-| Skip coins already up 100%+ the day before | 307 | -$0.39 | 118 | -$1.24 | 3% |
-| Skip both kinds | 282 | -$0.30 | 143 | -$1.26 | 1% |
+| Buy everything (what the bot does) | 426 | -$0.63 | - | - | - |
+| Skip coins under 2 days old | 309 | -$0.33 | 117 | -$1.43 | 1% |
+| Skip coins already up 100%+ the day before | 307 | -$0.39 | 119 | -$1.26 | 2% |
+| Skip both kinds | 282 | -$0.30 | 144 | -$1.28 | 1% |
 
-Trades counted so far: 425. Newer ones still in their first day, not counted yet: 41. A rule is working if its 'Bought' column loses less than its 'Skipped' column and the luck number is small (under about 5%). Three rules are tried at once, so one small number on its own can still be luck, and with fewer than about 50 trades on a side any gap is a hint, not a result. Even a rule that works only makes money if its 'Bought' column is above $0.00.
+Trades counted so far: 426. Newer ones still in their first day, not counted yet: 40. A rule is working if its 'Bought' column loses less than its 'Skipped' column and the luck number is small (under about 5%). Three rules are tried at once, so one small number on its own can still be luck, and with fewer than about 50 trades on a side any gap is a hint, not a result. Even a rule that works only makes money if its 'Bought' column is above $0.00.
 Holder numbers (top-holder share, insider share, creator share, locked liquidity) are also being logged in candidates_log.csv for coins that reach the safety check. We will look at them once there are enough.
 
 ## 1. Did alerted coins beat the rest, and did safety checks help?
@@ -46,12 +46,12 @@ Holder numbers (top-holder share, insider share, creator share, locked liquidity
 | Alerted (passed safety) | 266 | -1% (263) | -3% (260) | -8% (248) | 34% | 26 |
 | Alerted, first alert per coin only | 126 | -0% (124) | -4% (124) | -15% (120) | 29% | 24 |
 | Failed safety (not alerted) | 17 | +2% (17) | +7% (17) | -4% (17) | 47% | 5 |
-| Other candidates (not alerted) | 366 | -1% (360) | -5% (360) | -11% (343) | 34% | 42 |
+| Other candidates (not alerted) | 366 | -1% (360) | -5% (360) | -11% (344) | 34% | 42 |
 
 ## 2. Does a higher score mean better outcomes?
 | Group | Rows | 1h median (n) | 6h median (n) | 24h median (n) | 24h up | 24h lost 80%+ |
 |---|---|---|---|---|---|---|
-| Score under 40 | 163 | -1% (161) | -7% (161) | -17% (156) | 32% | 26 |
+| Score under 40 | 163 | -1% (161) | -7% (161) | -17% (157) | 32% | 26 |
 | Score 40-60 | 190 | -1% (187) | -2% (186) | -7% (174) | 36% | 15 |
 | Score 60+ | 296 | -1% (292) | -3% (290) | -8% (278) | 35% | 32 |
 
@@ -62,7 +62,7 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 |---|---|---|---|---|---|---|---|
 | Alerted (passed safety) | 243 | +13% | -17% | 16% | 7% | 36% | 15% |
 | Alerted, first alert per coin only | 115 | +16% | -31% | 27% | 13% | 50% | 28% |
-| Other candidates (not alerted) | 335 | +18% | -25% | 22% | 9% | 41% | 29% |
+| Other candidates (not alerted) | 336 | +19% | -25% | 22% | 9% | 42% | 29% |
 
 | Group | Exit rule (paper) | Rows | Median | Mean | Worst |
 |---|---|---|---|---|---|
@@ -74,10 +74,10 @@ How far coins ran and sagged during their first 24h, and what simple exit rules 
 | Alerted, first alert per coin only | Stop at -30% | 115 | -30% | -5% | -98% |
 | Alerted, first alert per coin only | Take profit at +100% | 115 | -12% | -9% | -100% |
 | Alerted, first alert per coin only | Stop -30% + take profit +100% | 115 | -15% | -1% | -98% |
-| Other candidates (not alerted) | Hold 24h | 335 | -11% | -12% | -100% |
-| Other candidates (not alerted) | Stop at -30% | 335 | -14% | -5% | -99% |
-| Other candidates (not alerted) | Take profit at +100% | 335 | -9% | -11% | -100% |
-| Other candidates (not alerted) | Stop -30% + take profit +100% | 335 | -13% | -6% | -99% |
+| Other candidates (not alerted) | Hold 24h | 336 | -11% | -12% | -100% |
+| Other candidates (not alerted) | Stop at -30% | 336 | -15% | -5% | -99% |
+| Other candidates (not alerted) | Take profit at +100% | 336 | -9% | -11% | -100% |
+| Other candidates (not alerted) | Stop -30% + take profit +100% | 336 | -13% | -6% | -99% |
 
 Caveat: prices are sampled only when a scan runs, so peaks and dips between scans are missed. Peaks are understated and a stop can be jumped over, so these results lean optimistic. Stops fill at the price first seen beyond the line, not at the line; take-profits fill at exactly +100%. Costs and slippage are ignored.
 
@@ -87,7 +87,7 @@ Whether coins found through GeckoTerminal's trending lists behave differently fr
 | Source | Coins logged | Alerted | 24h measured | 24h median | 24h mean | 24h up |
 |---|---|---|---|---|---|---|
 | DexScreener lists | 280 | 110 | 262 | -6% | -11% | 40% |
-| GeckoTerminal trending only | 363 | 154 | 340 | -11% | -12% | 30% |
+| GeckoTerminal trending only | 363 | 154 | 341 | -11% | -12% | 30% |
 | Found by both | 6 | 2 | 6 | -27% | -32% | 17% |
 
 ## Safety check coverage
