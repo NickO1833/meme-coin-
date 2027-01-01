@@ -1,4 +1,6 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2027-01-01 11:05,2026-12-31 13:25,KIT,base,not alerted,0.0001010,stop,6.707e-05,21.7,-3.36,no,https://dexscreener.com/base/0xfd33a23e775f46699156519b7dab46b9b44dce6932ffe00bbb14606a2dac2281
+2027-01-01 11:05,2026-12-31 14:35,KIT,base,alerted,0.00009601,stop,6.707e-05,20.5,-3.01,no,https://dexscreener.com/base/0xfd33a23e775f46699156519b7dab46b9b44dce6932ffe00bbb14606a2dac2281
 2027-01-01 09:30,2026-12-31 09:30,SKYAI,bsc,repeat alert,0.01839,time,0.01519,24.0,-1.74,no,https://dexscreener.com/bsc/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5
 2027-01-01 09:25,2026-12-31 23:30,2027,solana,not alerted,0.0004420,stop,0.000308,9.9,-3.03,no,https://dexscreener.com/solana/rd3cuubavp1v43qhggsqunfbpsdnbu8a7iykyvm5cdn
 2027-01-01 09:00,2026-12-31 09:00,SKYAI,bsc,not alerted,0.01783,time,0.01522,24.0,-1.46,no,https://dexscreener.com/bsc/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5
