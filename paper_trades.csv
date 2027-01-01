@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2027-01-01 03:05,2027-01-01 00:00,三羊开泰,bsc,not alerted,0.0002556,target,0.000639,3.1,15.00,yes,https://dexscreener.com/bsc/0x1dfeda122c3a2affe6fb1363c6c66fd1fbaa92f1
 2027-01-01 02:15,2026-12-31 17:30,ZMASK,solana,not alerted,0.00008108,stop,5.581e-05,8.7,-3.12,no,https://dexscreener.com/solana/5flphffhbntbwgzbhbfz2dbiwxvztatxnrsamhvcgksu
 2027-01-01 01:45,2026-12-31 01:45,USELESS,solana,not alerted,0.1120,time,0.09579,24.0,-1.45,no,https://dexscreener.com/solana/q2sphpduwfmg7m7wwrqklrn619caucfrsmhvjffodsp
 2027-01-01 01:30,2026-12-31 01:30,Punch,solana,repeat alert,0.0009238,time,0.0008882,24.0,-0.39,no,https://dexscreener.com/solana/a6khmifzn9am7vkbtvp4fzny9bco2jp63r9dphaw1vrq
