@@ -1,4 +1,5 @@
 closed_utc,opened_utc,coin,chain,group,entry_price,exit,exit_price,hours_held,pnl_usd,profit,url
+2027-01-02 09:30,2027-01-01 09:30,SKYAI,bsc,not alerted,0.01519,time,0.01825,24.0,2.01,yes,https://dexscreener.com/bsc/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5
 2027-01-02 08:30,2027-01-01 08:30,three,solana,repeat alert,0.001083,time,0.0008755,24.0,-1.92,no,https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z
 2027-01-02 08:28,2027-01-01 23:24,ZOGE,solana,repeat alert,0.001740,stop,0.001097,9.1,-3.70,no,https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye
 2027-01-02 06:30,2027-01-01 06:30,CLAUDIA,solana,repeat alert,0.005885,time,0.005651,24.0,-0.40,no,https://dexscreener.com/solana/fe7bpdycs74gqicuf14hwgumtopkv1d9mdyvx5btohfr
